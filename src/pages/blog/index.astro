@@ -5,6 +5,7 @@ import SiteHeader from "../../components/SiteHeader.astro";
 import Footer from "../../components/Footer.astro";
 import PostCard from "../../components/PostCard.astro";
 import ToolCard from "../../components/ToolCard.astro";
+import TopicIndex from "../../components/TopicIndex.astro";
 import { tools } from "../../lib/tools";
 import { articleUrl, getArticles, getGuides, guideUrl } from "../../lib/site";
 
@@ -64,6 +65,11 @@ const jsonLd = [
           </section>
         )
       }
+
+      <section class="mb-16 space-y-8" aria-labelledby="topics-heading">
+        <h2 id="topics-heading" class="eyebrow">Browse by topic</h2>
+        <TopicIndex />
+      </section>
 
       <section class="mb-16 space-y-6" aria-labelledby="tools-heading">
         <h2 id="tools-heading" class="eyebrow">Free tools</h2>

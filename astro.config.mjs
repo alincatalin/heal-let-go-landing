@@ -20,6 +20,9 @@ export default defineConfig({
     "/blog/articles/ai-breakup-coach-2026": "/blog/articles/what-is-heal/",
     "/blog/articles/urge-to-text-ex-survival-guide": "/blog/articles/what-to-do-instead-of-texting-your-ex/",
     "/blog/articles/no-contact-hardest-thing": "/blog/articles/no-contact-rule-guide/",
+    // Folder URLs Google tries from article paths (were 404s in Search Console)
+    "/blog/articles": "/blog/",
+    "/blog/guides": "/blog/",
     // Stray URL that shows up in Search Console
     "/blog/articles/should-i-text-your-ex": "/blog/articles/should-i-text-my-ex/",
   },
