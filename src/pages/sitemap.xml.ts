@@ -25,10 +25,10 @@ export async function GET(context: APIContext) {
     ...articles.map((p) => ({ loc: articleUrl(p), lastmod: day(p.data.updated ?? p.data.date) })),
     ...tools.map((t) => ({ loc: t.href, lastmod: t.updated })),
     { loc: "/app-to-stop-texting-your-ex/", lastmod: "2026-11-06" },
-    { loc: "/about/" },
-    { loc: "/privacy/" },
-    { loc: "/terms/" },
-    { loc: "/delete-account/" },
+    { loc: "/about/", lastmod: "2026-10-29" },
+    { loc: "/privacy/", lastmod: "2026-11-30" },
+    { loc: "/terms/", lastmod: "2026-11-30" },
+    { loc: "/delete-account/", lastmod: "2026-11-30" },
   ];
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>

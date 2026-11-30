@@ -45,8 +45,8 @@ const imageUrl = new URL(image, Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Heal" />
-    <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {/* noindex pages (the 404) get no canonical: a canonical to /404/ sent Google to a URL that 404s. */}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />

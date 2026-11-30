@@ -1,0 +1,30 @@
+---
+import { articleUrl, getArticles } from "../lib/site";
+import { articlesByTopic } from "../lib/topics";
+
+interface Props {
+  headingLevel?: "h2" | "h3";
+}
+const { headingLevel = "h3" } = Astro.props;
+const Heading = headingLevel;
+const topics = articlesByTopic(await getArticles());
+---
+
+<div class="grid gap-10 text-left md:grid-cols-3">
+  {
+    topics.map((topic) => (
+      <nav aria-label={`${topic.name} articles`} class="space-y-4">
+        <Heading class="text-2xl leading-snug">
+          <a href={topic.hub} class="transition-colors hover:text-lavender">{topic.name}</a>
+        </Heading>
+        <ul class="space-y-2 text-[15px] leading-snug">
+          {topic.posts.map((post) => (
+            <li>
+              <a href={articleUrl(post)} class="text-ink-soft transition-colors hover:text-lavender">{post.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    ))
+  }
+</div>
