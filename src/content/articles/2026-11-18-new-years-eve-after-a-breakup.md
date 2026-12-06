@@ -4,7 +4,7 @@ slug: "new-years-eve-after-a-breakup"
 date: "2026-11-18"
 category: "Breakup Healing"
 readTime: "6 min"
-excerpt: "New Year's Eve after a breakup, planned around the hard parts: going out or staying in, the midnight kiss, drinks and your phone, and what to do at 12:01 when you want to text them."
+excerpt: "New Year's Eve after a breakup: going out or staying in, the midnight kiss, drinks and your phone, and what to do at 12:01 when you want to text them."
 answer: "Decide your New Year's Eve plan before the day, and pick one that fits how you feel, not how the night is supposed to look. Archive the chat with your ex before you leave, keep drinks in check, and plan 12:01: hand your phone to a friend, step outside, or write the message somewhere it can't send."
 author: "Heal Team"
 keywords: "new years eve after breakup, new year's eve after a breakup, new years eve alone after breakup, single on new years eve after breakup, texting ex on new years eve, new years eve without him, how to spend new years eve after a breakup"
@@ -52,7 +52,7 @@ Either is fine. Pick the one that matches how you actually feel, not how the nig
 
 There's no rule that you have to see the year in. Going to bed at 10:30 and waking up early on January 1 is a perfectly good plan.
 
-If you want this written down for each hard day of the season, the free [Holiday Survival Plan](/tools/holiday-plan/) builds a short plan for every day you pick, including New Year's Eve.
+If you want this written down for each hard day of the season, the free [Holiday Survival Plan](/tools/holiday-plan/) builds a short plan for every day you pick, including New Year's Eve. For what comes after midnight, our [new year after a breakup](/blog/articles/new-year-after-a-breakup/) plan covers the first four weeks of January.
 
 ## What Do I Do About the Midnight Kiss?
 

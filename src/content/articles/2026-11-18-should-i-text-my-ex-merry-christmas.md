@@ -4,7 +4,7 @@ slug: "should-i-text-my-ex-merry-christmas"
 date: "2026-11-18"
 category: "Texting Your Ex"
 readTime: "5 min"
-excerpt: "Whether to text your ex Merry Christmas or Happy New Year, by situation: what the text is really for, what to do if they text you first, and how to get through Christmas Eve and midnight without sending it."
+excerpt: "Should you text your ex Merry Christmas or Happy New Year? A yes-or-no by situation, what to do if they text first, and how to get through midnight."
 answer: "Usually not, if you're in no contact or still hoping to get back together, because a holiday text tends to restart a conversation you'll spend the day waiting on. If you share kids or have been friendly for a long time, a short \"Merry Christmas, hope it's a good one\" is fine. Write it somewhere it can't send first and decide in the morning."
 author: "Heal Team"
 keywords: "should i text my ex merry christmas, should i text my ex happy new year, texting ex on christmas, merry christmas text to ex, happy new year text to ex, ex texted me merry christmas, should i reply to my ex merry christmas, no contact christmas text"
@@ -63,7 +63,7 @@ Missing an ex isn't only sadness. In a brain-imaging study of people who'd recen
 
 ## What Do I Do With the Urge on the Day?
 
-Plan it before the day, not at 11pm on Christmas Eve.
+Plan it before the day, not at 11pm on Christmas Eve. If you're spending the day on your own, our guide to [Christmas alone after a breakup](/blog/articles/christmas-alone-after-breakup/) plans it hour by hour.
 
 1. **Decide now.** "I'm not texting them over the holidays" is easier to keep if you decided in early December.
 2. **Write it where it can't send.** The free [unsent text tool](/tools/unsent-text/?occasion=christmas) gives you a chat that looks real but never delivers. Get the whole message out, not just the first line.

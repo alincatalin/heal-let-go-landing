@@ -1,10 +1,10 @@
 ---
-title: "New Year After a Breakup: A \"New Year, New Me\" Plan That Sticks"
+title: "New Year After a Breakup: A Fresh-Start Plan That Sticks"
 slug: "new-year-after-a-breakup"
 date: "2026-11-18"
 category: "Breakup Healing"
 readTime: "7 min"
-excerpt: "Starting the new year after a breakup: why January 1 feels like a fresh start, which resolutions actually hold, and a four-week plan that doesn't ask you to become a new person overnight."
+excerpt: "Starting the new year after a breakup: why January 1 feels like a fresh start, which resolutions hold, and a four-week plan that doesn't ask for a new you."
 answer: "Use the new year as a fresh start, but make it small. Pick one or two goals framed as things you'll do, not things you'll stop, like \"text a friend when I want to text him\" instead of \"don't text him.\" Plan the first four weeks, tell one person, and count progress by days, not by how you feel on January 1."
 author: "Heal Team"
 keywords: "new year after breakup, new year new me after breakup, starting the new year after a breakup, new year resolutions after a breakup, new year single after breakup, fresh start after breakup, how to start the new year after a breakup"
@@ -91,7 +91,7 @@ If you want a printed version of your reasons, the [reasons not to text them](/t
 
 That's normal, and it doesn't mean the plan isn't working.
 
-The holidays pack a lot of reminders into a few weeks: couples everywhere, family asking questions, midnight on New Year's Eve. If you've just got through that, January 1 might be the most tired you've felt in months. If you're dreading the night itself, our [Christmas and New Year after a breakup](/holidays/) page has a free tool or guide for each of the hard days.
+The holidays pack a lot of reminders into a few weeks: couples everywhere, family asking questions, midnight on New Year's Eve. If you've just got through that, January 1 might be the most tired you've felt in months. If you're dreading the night itself, our [Christmas and New Year after a breakup](/holidays/) page has a free tool or guide for each of the hard days. For the night itself, see [New Year's Eve after a breakup](/blog/articles/new-years-eve-after-a-breakup/).
 
 Don't use the first day of the year as a scorecard. Use it as day one of a count. Early January can even feel lighter for some people, simply because the holiday cues stop. If you want to look back before you look forward, [Breakup Year Wrapped](/tools/year-wrapped/) turns your year into one card: days since it ended, days without texting, and your word for the year.
 
