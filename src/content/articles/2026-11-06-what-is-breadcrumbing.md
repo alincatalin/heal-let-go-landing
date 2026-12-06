@@ -1,10 +1,10 @@
 ---
-title: "What Is Breadcrumbing? Signs, Examples and What to Do"
+title: "Breadcrumbing Meaning: Signs, Examples and What to Do"
 slug: "what-is-breadcrumbing"
 date: "2026-10-28"
 category: "Breakup Terms"
 readTime: "4 min"
-excerpt: "Breadcrumbing is when someone keeps you interested with small bits of attention but never commits. What it means, how to spot it, why it hurts and how to stop waiting."
+excerpt: "Breadcrumbing means keeping you hooked with small bits of attention but never committing. Real examples, the signs to spot it and how to stop waiting."
 answer: "Breadcrumbing is when someone keeps you interested with small, occasional bits of attention, like a random text, a like or a late night message, without any intention of a real relationship. It keeps you hoping and waiting. Exes often do it after a breakup. The way out is to stop responding to the crumbs."
 term: "Breadcrumbing"
 author: "Heal Team"

@@ -4,7 +4,7 @@ slug: "christmas-alone-after-breakup"
 date: "2026-11-13"
 category: "Breakup Healing"
 readTime: "7 min"
-excerpt: "Christmas alone after a breakup, planned hour by hour: being alone versus lonely, filling the quiet hours, volunteering, social media, and the urge to text them."
+excerpt: "Christmas alone after a breakup, planned hour by hour: alone versus lonely, filling the quiet hours, volunteering, social media and the urge to text them."
 answer: "To spend Christmas alone after a breakup, plan the day in blocks before it arrives: a walk in the morning, a call at lunch, a film and a proper dinner. Fill the quiet late afternoon on purpose, mute your ex and their friends, and write any message to them somewhere it can't send."
 author: "Heal Team"
 keywords: "christmas alone after breakup, alone for the holidays after a breakup, spending the holidays alone, spending christmas alone after a breakup, alone on christmas after breakup, how to spend christmas alone"
@@ -52,7 +52,7 @@ Here's a sample. Swap anything that doesn't fit you.
 
 Book the lunch call now, not on the morning. "Can I call you around 1 on Christmas?" is an easy text to send in early December and a hard one to send on the day.
 
-If you want this written down for every day you're dreading, from Christmas Eve to New Year's, see our guide to [the holidays after a breakup](/blog/articles/holidays-after-a-breakup/).
+If you want this written down for every day you're dreading, from Christmas Eve to New Year's, see our guide to [the holidays after a breakup](/blog/articles/holidays-after-a-breakup/). And if the hardest part is wondering whether to send one "Merry Christmas", we answered that in [should I text my ex Merry Christmas](/blog/articles/should-i-text-my-ex-merry-christmas/).
 
 ## Why Are the Quiet Hours the Hardest?
 

@@ -1,5 +1,5 @@
 ---
-title: "Rebound Relationships: Signs, Stages and Do They Last?"
+title: "Rebound Relationship: Meaning, Signs, Stages, Do They Last?"
 slug: "rebound-relationship"
 date: "2026-11-28"
 category: "Breakup Healing"

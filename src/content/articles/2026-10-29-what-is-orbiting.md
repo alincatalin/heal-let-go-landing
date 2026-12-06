@@ -1,10 +1,10 @@
 ---
-title: "What Is Orbiting? Meaning, Signs and What to Do"
+title: "Orbiting Meaning: Why Your Ex Still Watches Your Stories"
 slug: "what-is-orbiting"
 date: "2026-10-29"
 category: "Breakup Terms"
 readTime: "5 min"
-excerpt: "Orbiting is when someone stops talking to you but keeps watching your stories and liking your posts. What it means, why exes do it, why it hurts and how to step out of their orbit."
+excerpt: "Orbiting means someone stops talking to you but keeps watching your stories and liking your posts. The signs, why exes do it and how to step out of their orbit."
 answer: "Orbiting is when someone ends contact with you, often without explaining, but keeps following you on social media. They watch your stories, like your posts and sometimes react, yet never message. It keeps you guessing whether they still care. The way out is to mute or remove them and stop reading meaning into views."
 term: "Orbiting"
 author: "Heal Team"
