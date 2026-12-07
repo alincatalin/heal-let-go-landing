@@ -112,7 +112,7 @@ Ask yourself what you used to do before them, what you gave up for the relations
 
 Healing is slow enough that you can't see it day to day. On a bad Tuesday at week five, it feels like nothing has changed. Something has.
 
-Keep track: days without contact, days you didn't check their profile, nights you slept through. Our free [no contact counter](/tools/no-contact-counter/) shows what day you're on and what usually comes next. In Heal, the [no contact tracker](https://apps.apple.com/app/id6754834593) counts every day, and a slip resets your streak but never your total. The coach and SOS button are there for the moments in between.
+Keep track: days without contact, days you didn't check their profile, nights you slept through. Our free [no contact counter](/tools/no-contact-counter/) shows what day you're on and what usually comes next. In Heal, the [no contact tracker](https://apps.apple.com/app/id6754834593) counts every day, and a slip resets your streak but never your total. The coach and SOS button are there for the moments in between. Comparing options? See the [best breakup apps for 2027](/blog/articles/best-breakup-apps/).
 
 ## What Not to Do After a Breakup
 

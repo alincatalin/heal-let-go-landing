@@ -1,13 +1,14 @@
 ---
-title: "The Best Breakup Apps in 2026 (Honest Comparison)"
+title: "The Best Breakup Apps for 2027 (Honest Comparison)"
 slug: "best-breakup-apps"
 date: "2026-10-15"
-updated: "2026-11-18"
+updated: "2026-12-14"
 category: "Breakup Healing"
 readTime: "9 min"
-excerpt: "Six breakup apps compared on features, price and who they suit, from no contact trackers to AI coaches. Prices checked November 18, 2026."
+excerpt: "The best breakup apps for 2027 compared on features, price and who they suit, from no contact trackers to AI coaches, plus which fits your New Year goal."
+answer: "The best breakup app is the one you'll open in the minute before you text your ex. Heal is built for that moment, with unsent texts, an SOS button and a no contact tracker. For a free counter, No Contact App has one in the browser; for community, Let it Go; for an AI chat, Breakup Buddy. Try the free tier or trial first."
 author: "Heal Team"
-keywords: "best breakup apps, breakup app, get over him app, get over him app free, breakup recovery app, heartbreak app"
+keywords: "best breakup apps, best breakup apps 2027, best app to get over a breakup, apps to help get over a breakup, breakup app, get over him app, get over him app free, breakup recovery app, heartbreak app"
 cluster: "getting-over"
 cta:
   title: "Try the one built for the urge to text"
@@ -19,9 +20,9 @@ appBox:
   button: "Try Heal free for 7 days"
 ---
 
-The best breakup app depends on what you need most: a no contact tracker, someone to talk to at 2am, or a way to stop texting your ex. Below, six apps are compared on what they do, what they cost and who they suit. One of them is ours, so we've tried hard to be fair to the rest.
+The best breakup app depends on what you need most: a no contact tracker, someone to talk to at 2am, or a way to stop texting your ex. Below, six apps are compared on what they do, what they cost and who they suit, plus which one fits the goal you're setting for 2027. One of them is ours, so we've tried hard to be fair to the rest.
 
-> **Prices and features as of November 18, 2026.** Everything below comes from each app's US App Store listing (and Google Play where the app is on Android) as it read on that day. Apps change prices often, many show different offers on the paywall inside the app, and prices differ by country. Check the store page before you subscribe. We'll re-check and update the date when we do.
+> **Prices as of November 18, 2026; listings re-checked December 7, 2026.** Prices come from each app's US App Store listing (and Google Play where the app is on Android) on November 18. On December 7 we re-read the listings: the features below still match, but the App Store web pages no longer show the in-app price list, so we couldn't re-confirm every price. Heal's prices are from its own listing on December 7. Apps change prices often and show different offers inside the app, so check the paywall before you subscribe.
 
 ## Breakup Apps at a Glance
 
@@ -59,7 +60,7 @@ Heal is our app, built around one situation: it's late, you're on your own, and 
 - **No contact tracker.** Every day without contact, laid out on a calendar. A slip restarts your streak, but your total stays and the slip shows up next to the days around it.
 - **AI coach, private journal and a phase-by-phase path** that shows what's normal where you are.
 
-**Price:** free to download with a 7-day trial of everything, then $12.99 a month or $124.99 a year (the App Store also lists a $89.99 yearly offer). A free tier stays after the trial, with 5 coach messages a day.
+**Price:** free to download with a 7-day trial of everything, then $12.99 a month or $124.99 a year for Heal+. A free tier stays after the trial, with 5 coach messages a day; Heal+ gives 25x more, plus Streak Protection.
 
 **Worth knowing:** Heal costs more than a basic tracker. If you mainly want a day counter, a cheaper or free one will do. Heal is worth it if texting them, or wanting to, is the thing you keep getting stuck on.
 
@@ -127,6 +128,20 @@ Newer apps come out every month. These five are worth knowing about but didn't m
 
 We compare Heal with Let Them Go in detail in [Let Them Go app vs Heal](/blog/articles/heal-vs-let-them-go-app/).
 
+## Which Breakup App Fits Your 2027 Goal?
+
+Most people pick a breakup app in the same week they set a goal for the new year. Match the app to the goal, not the other way round.
+
+| Your goal for January | What you need from an app | Good fit |
+| --- | --- | --- |
+| Stop texting my ex | Something to open in the minute before you send | Heal (unsent texts + SOS) |
+| Reach 30, 60 or 90 days of no contact | A counter that doesn't punish one slip | Heal, No Contact Tracker, No Contact App |
+| Talk it through instead of bottling it up | A coach or chat that's there at night | Breakup Buddy, Heal's coach |
+| Feel less alone | Other people going through it | Let it Go |
+| Spend nothing | A free counter or free tier | No Contact App's web counter, Let it Go, Heal's free tier |
+
+Whatever the app, a plan helps you keep the goal past the first week. Our [30-day breakup recovery plan](/blog/articles/breakup-recovery-plan/) gives each week a focus and each day a minimum, and the free [2027 Reset Plan](/tools/new-year-reset/) builds four weeks from four questions. If your goal is to feel like yourself again, start with our [breakup glow up](/blog/articles/breakup-glow-up/) guide.
+
 ## Which Breakup App Is Right for You?
 
 - **You keep texting them, or nearly do:** Heal.
@@ -160,6 +175,9 @@ At Heal, your journal and unsent texts are private to you, and unsent texts neve
 **What is the best app to get over a breakup?**
 It depends on what you struggle with most. For the urge to text your ex, Heal is built for that moment. For a free option, Let it Go keeps its tracker, journal and community free, and Heal has a free tier. Try the free tier or trial first, since the right app is the one you'll actually open.
 
+**What is the best breakup app for 2027?**
+The one that matches your goal for the new year. If it's to stop texting your ex, Heal is built for that moment, with unsent texts, an SOS button and a no contact tracker. If you want a free counter, No Contact App has one in the browser; for community, Let it Go.
+
 **Is there a free app to get over him?**
 Yes. Let it Go's tracker, journal, affirmations and community are free, and Heal is free to download with a 7-day trial and a free tier after it. Most others have a short trial or a paywall soon after you sign up.
 
@@ -176,4 +194,4 @@ No. Breakup apps help with daily habits and hard moments, but they aren't therap
 
 - Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. *Psychological Science*, 8(3), 162 to 166.
 - Marshall, T. C. (2012). Facebook surveillance of former romantic partners. *Cyberpsychology, Behavior, and Social Networking*, 15(10), 521 to 526.
-- App details, ratings and in-app purchase prices from each app's US App Store listing, checked November 18, 2026. No Contact App's free web counter from nocontact.app, checked the same day.
+- App details, ratings and in-app purchase prices from each app's US App Store listing, checked November 18, 2026; listings re-read December 7, 2026 (the web listings no longer show in-app prices). Heal's prices from its listing on December 7, 2026. No Contact App's free web counter from nocontact.app, checked November 18.

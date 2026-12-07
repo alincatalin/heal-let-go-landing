@@ -105,7 +105,7 @@ The Today card has one task: "Write the three things you want more of this year 
 
 Later, the urge hits anyway. You tap SOS, breathe for a minute, read your reasons, and then type what you wanted to send into a chat that never delivers. The coach answers instead of them. You go to bed on day 19, and wake up on day 20.
 
-That's what "new year, new me" looks like in real life. Not a different person. The same person, with a few more days behind them.
+That's what "new year, new me" looks like in real life. Not a different person. The same person, with a few more days behind them. If you're choosing an app to start the year with, our [best breakup apps for 2027](/blog/articles/best-breakup-apps/) compares six of them honestly.
 
 ## FAQ: New Year After a Breakup
 
