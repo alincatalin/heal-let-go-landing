@@ -71,7 +71,7 @@ Dating while you're still deep in it can turn into a [rebound relationship](/blo
 
 After a breakup, people's sense of who they are tends to become less clear, and that confusion adds to the distress ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)). When you date from that place, you're more likely to shape yourself around the new person, or pick someone who fills the gap your ex left rather than someone who fits you.
 
-Taking time to rebuild your own routines, friendships and interests means that when you meet someone, there's a "you" for them to meet. In a study that followed young adults after a breakup, reflecting on the breakup over several weeks rebuilt people's sense of self and reduced loneliness ([Larson and Sbarra, 2015](https://doi.org/10.1177/1948550614563085)).
+Taking time to rebuild your own routines, friendships and interests means that when you meet someone, there's a "you" for them to meet. That's the real [breakup glow up](/blog/articles/breakup-glow-up/): inside first, outside second. In a study that followed young adults after a breakup, reflecting on the breakup over several weeks rebuilt people's sense of self and reduced loneliness ([Larson and Sbarra, 2015](https://doi.org/10.1177/1948550614563085)).
 
 Counting your days without contact helps too. Heal's [no contact tracker](https://apps.apple.com/app/id6754834593) shows your streak and milestones. When the number is in the dozens and you barely look at it anymore, that tells you something.
 
