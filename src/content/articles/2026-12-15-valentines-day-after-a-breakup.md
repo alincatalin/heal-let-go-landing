@@ -1,5 +1,5 @@
 ---
-title: "Valentine's Day After a Breakup: How to Get Through It"
+title: "Valentine's Day After a Breakup: How to Spend It Single"
 slug: "valentines-day-after-a-breakup"
 date: "2026-12-15"
 category: "Breakup Healing"
@@ -7,7 +7,7 @@ readTime: "7 min"
 excerpt: "Valentine's Day after a breakup: why it hits hard, a plan for February 14 whether you go out or stay in, and what to do if you want to text your ex."
 answer: "Plan Valentine's Day before it arrives, so it isn't an empty day full of couples. Pick one thing for the evening, with friends or on your own, mute the apps that will be full of hearts, and archive the chat with your ex the night before. If you want to text them, write it somewhere it can't send and decide on February 15."
 author: "Heal Team"
-keywords: "valentines day after a breakup, valentine's day after breakup, how to get through valentine's day after a breakup, valentines day single after breakup, should i text my ex on valentine's day, first valentine's day after breakup, valentine's day alone after breakup, galentine's day ideas"
+keywords: "valentines day after a breakup, single on valentines day, valentine's day after breakup, how to get through valentine's day after a breakup, valentines day single after breakup, should i text my ex on valentine's day, first valentine's day after breakup, valentine's day alone after breakup, galentine's day ideas"
 cluster: "getting-over"
 tool: "reasons-not-to-text"
 cta:
@@ -70,10 +70,11 @@ You don't have to reply, on the day or at all. A vague "thinking of you" on Febr
 
 Not sure which it is? The two-minute [is my ex hoovering me quiz](/tools/is-my-ex-hoovering-me/) helps you tell, and our guide to [what to do when your ex texts you](/blog/articles/my-ex-texted-me/) has replies for each situation.
 
-## Ideas for Valentine's Day When You're Newly Single
+## Single on Valentine's Day? Ideas for Your First One
 
 - Cook the meal you never made because they didn't like it.
 - Book a class you'd never have done as a couple.
+- Host a Galentine's or Palentine's night on the 13th: one dish each, phones in a bowl.
 - Send three friends a note about why you're glad they're in your life.
 - Write a letter to the version of you from last Valentine's Day. Our [breakup journal prompts](/blog/articles/breakup-journal-prompts/) have more starts.
 - Buy yourself the flowers. No card needed.
