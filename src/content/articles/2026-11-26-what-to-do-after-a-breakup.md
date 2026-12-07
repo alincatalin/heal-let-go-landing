@@ -38,6 +38,8 @@ Here's the whole checklist at a glance:
 | Weeks 2 to 4 | Pick up one old hobby. See a friend twice a week. Make a "why it ended" list | Rebuilds the parts of you that were yours |
 | Month 2 to 3 | Try something new. Change one thing in your space. Notice what you don't miss | You start building a life that isn't about them |
 
+Want this as a day-by-day schedule with a minimum for bad days? Follow the [30-day breakup recovery plan](/blog/articles/breakup-recovery-plan/).
+
 ## Day 1: The First 24 Hours
 
 The first day is about protection, not healing.
