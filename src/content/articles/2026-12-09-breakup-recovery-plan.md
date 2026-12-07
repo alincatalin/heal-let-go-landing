@@ -1,5 +1,5 @@
 ---
-title: "Breakup Recovery Plan: 30 Days, One Small Step a Day"
+title: "Breakup Recovery Plan: How to Recover From a Breakup in 30 Days"
 slug: "breakup-recovery-plan"
 date: "2026-12-09"
 category: "Breakup Healing"
@@ -7,7 +7,7 @@ readTime: "9 min"
 excerpt: "A 30-day breakup recovery plan you can start any day, or on January 1: one focus per week, a daily minimum for bad days, and a way to see progress."
 answer: "A good breakup recovery plan is short, specific and forgiving. Plan 30 days in four weekly focuses: cut contact and cover the basics, get it out of your head, rebuild routines and people, then look forward. Give each day one small task and a minimum for bad days, and count the days so you can see progress you can't feel yet."
 author: "Heal Team"
-keywords: "breakup recovery plan, 30 day breakup recovery plan, breakup recovery program, breakup recovery timeline, breakup plan, breakup recovery checklist, how to recover from a breakup, breakup healing plan, new year breakup recovery"
+keywords: "breakup recovery, breakup recovery plan, how to recover from a breakup, 30 day breakup recovery plan, breakup recovery program, breakup recovery timeline, breakup plan, breakup recovery checklist, breakup healing plan, new year breakup recovery"
 cluster: "getting-over"
 tool: "no-contact-challenge"
 cta:
