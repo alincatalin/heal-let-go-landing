@@ -103,7 +103,7 @@ If you want to mark the year, try writing a short list before bed: three things 
 
 Go easy on yourself. Don't open the morning by checking whether they posted, and don't make the first day of the year a test of whether you're over them.
 
-Get outside, eat something proper, and if you want a fresh start, start small. The free [2027 Reset Plan](/tools/new-year-reset/) gives you four weeks of small steps for January, built from four quick questions. And if you want to look back first, [Breakup Year Wrapped](/tools/year-wrapped/) turns your year into one card for your story.
+Get outside, eat something proper, and if you want a fresh start, start small. The free [2027 Reset Plan](/tools/new-year-reset/) gives you four weeks of small steps for January, built from four quick questions. And if you want to look back first, [Breakup Year Wrapped](/tools/year-wrapped/) turns your year into one card for your story. Need words for the caption? Pick one of our [60 New Year quotes after a breakup](/blog/articles/new-year-quotes-after-a-breakup/).
 
 If the night brings up more than you can carry, please reach out. If you're struggling to cope or feel unsafe, talk to a doctor or therapist, or find a local helpline at [findahelpline.com](https://findahelpline.com).
 

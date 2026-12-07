@@ -97,7 +97,7 @@ The same answer as Christmas, with two extra things to watch.
 - **The time.** "Happy New Year" texts often go out after midnight, after a few drinks. Alcohol narrows your attention to what's in front of you and pushes out the bigger picture ([Steele and Josephs, 1990](https://doi.org/10.1037/0003-066X.45.8.921)). What's in front of you is your phone.
 - **The meaning.** "New year" feels like a fresh start, so a Happy New Year text can sound like "can we start over?" even if you don't mean it that way.
 
-If you want the new year to be a fresh start, make it your own. The free [2027 Reset Plan](/tools/new-year-reset/) gives you four small weeks to begin January with, without them.
+If you want the new year to be a fresh start, make it your own. The free [2027 Reset Plan](/tools/new-year-reset/) gives you four small weeks to begin January with, without them. And if you need to say something at midnight, say it to yourself: here are [60 New Year quotes after a breakup](/blog/articles/new-year-quotes-after-a-breakup/) to post instead of texting them.
 
 ## What Might It Look Like in Heal?
 
