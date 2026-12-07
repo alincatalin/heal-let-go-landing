@@ -41,7 +41,7 @@ A simple test: if they didn't reply at all, would your day be ruined? If yes, th
 
 Because it's a day you used to plan for. The gift, the dinner, the little rituals that were only yours. Now the date arrives with nowhere to put any of that.
 
-It's also one of the few days when reaching out feels allowed. It's polite, and it's only one line. That's exactly why it's tempting, and why it's worth slowing down.
+It's also one of the few days when reaching out feels allowed. It's polite, and it's only one line. That's exactly why it's tempting, and why it's worth slowing down. The same pull shows up on [Valentine's Day after a breakup](/blog/articles/valentines-day-after-a-breakup/).
 
 ## What If They Texted Me on My Birthday?
 
