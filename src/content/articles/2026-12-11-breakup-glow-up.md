@@ -1,5 +1,5 @@
 ---
-title: "Breakup Glow Up: A Real Plan, Not Just a New Haircut"
+title: "Glow Up After a Breakup: A Real Plan, Not a New Haircut"
 slug: "breakup-glow-up"
 date: "2026-12-11"
 category: "Breakup Healing"
@@ -7,7 +7,7 @@ readTime: "8 min"
 excerpt: "How to glow up after a breakup for real: sleep, body, mind, people and your phone, a 4-week plan for the new year, and why it isn't about making them jealous."
 answer: "A breakup glow up is the change people see after you rebuild your life around yourself instead of your ex. The lasting kind comes from the inside out: regular sleep, daily movement, people who know you, things that were yours before the relationship, and no checking their profiles. The outside change, like a haircut or new clothes, is the bonus, not the plan."
 author: "Heal Team"
-keywords: "breakup glow up, glow up after breakup, how to glow up after a breakup, how to improve yourself after a breakup, self improvement after a breakup, breakup glow up plan, new year glow up after breakup, how to become a better version of yourself after a breakup"
+keywords: "glow up after breakup, breakup glow up, how to glow up after a breakup, how to improve yourself after a breakup, self improvement after a breakup, breakup glow up plan, new year glow up after breakup, how to become a better version of yourself after a breakup"
 cluster: "getting-over"
 tool: "new-year-reset"
 cta:
