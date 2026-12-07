@@ -1,5 +1,5 @@
 ---
-title: "The Best Breakup Apps for 2027 (Honest Comparison)"
+title: "Best Breakup Apps for 2027: Which Breakup App Helps?"
 slug: "best-breakup-apps"
 date: "2026-10-15"
 updated: "2026-12-14"
@@ -8,7 +8,7 @@ readTime: "9 min"
 excerpt: "The best breakup apps for 2027 compared on features, price and who they suit, from no contact trackers to AI coaches, plus which fits your New Year goal."
 answer: "The best breakup app is the one you'll open in the minute before you text your ex. Heal is built for that moment, with unsent texts, an SOS button and a no contact tracker. For a free counter, No Contact App has one in the browser; for community, Let it Go; for an AI chat, Breakup Buddy."
 author: "Heal Team"
-keywords: "best breakup apps, best breakup apps 2027, best app to get over a breakup, apps to help get over a breakup, breakup app, get over him app, get over him app free, breakup recovery app, heartbreak app"
+keywords: "breakup app, best breakup apps, best breakup apps 2027, best app to get over a breakup, apps to help get over a breakup, get over him app, get over him app free, breakup recovery app, heartbreak app"
 cluster: "getting-over"
 cta:
   title: "Try the one built for the urge to text"
