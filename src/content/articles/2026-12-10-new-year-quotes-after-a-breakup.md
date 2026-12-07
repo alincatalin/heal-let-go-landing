@@ -1,5 +1,5 @@
 ---
-title: "New Year Quotes After a Breakup: 60 Lines for a Fresh Start"
+title: "Breakup Quotes for the New Year: 60 Moving On Lines"
 slug: "new-year-quotes-after-a-breakup"
 date: "2026-12-10"
 category: "Breakup Healing"
@@ -7,7 +7,7 @@ readTime: "7 min"
 excerpt: "60 original New Year quotes and captions after a breakup: letting go, fresh starts, midnight, strength, a little humour, and what to send your ex instead."
 answer: "The best New Year quotes after a breakup are short, honest and about you, not your ex: lines like \"New year, same me, fewer people I'd text at 2am.\" Use one as a caption, a lock screen or the first line in your journal. If the quote is really a message for your ex, write it somewhere it can't send."
 author: "Heal Team"
-keywords: "new year quotes after breakup, new year breakup quotes, new year wishes after breakup, happy new year breakup quotes, new year captions after breakup, new year new me breakup quotes, quotes about starting the new year single, happy new year to my ex"
+keywords: "inspirational breakup quotes, moving on quotes after a breakup, moving on quotes, new year quotes after breakup, new year breakup quotes, new year wishes after breakup, happy new year breakup quotes, new year captions after breakup, new year new me breakup quotes, quotes about starting the new year single, happy new year to my ex"
 cluster: "getting-over"
 tool: "year-wrapped"
 cta:
@@ -30,7 +30,7 @@ Because naming a feeling takes some of its power away. In a brain-imaging study 
 
 A good line does the same thing. It puts words on something you couldn't quite say. And the new year adds its own push: people are more likely to go after their goals after a "fresh start" date like January 1 ([Dai, Milkman and Riis, 2014](https://doi.org/10.1287/mnsc.2014.1901)).
 
-## New Year Quotes About Letting Go
+## Moving On Quotes for the New Year
 
 1. "I'm not bringing last year's heartbreak into this year's plans."
 2. "Some people are a chapter. This year I'm writing a new one."
