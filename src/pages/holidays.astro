@@ -14,7 +14,7 @@ import { appStorePage } from "../lib/store";
 const site = Astro.site!.toString();
 const url = new URL("/holidays/", site).toString();
 const description =
-  "Christmas and New Year after a breakup: free tools and guides for every hard day, from the family questions to Christmas alone, New Year's Eve and a fresh start in January.";
+  "Christmas, New Year and Valentine's Day after a breakup: free tools and guides for every hard day, from Christmas alone to midnight and a fresh start.";
 
 const articles = await getArticles();
 const post = (slug: string) => articles.find((a) => a.id === slug);
@@ -56,7 +56,7 @@ const stages = [
     title: "New Year's Eve",
     text: "Plan where you'll be at midnight and what you'll do at 12:01. Archive the chat before you leave, and look back on the year you got through.",
     tools: [tool("year-wrapped"), tool("reasons-not-to-text")],
-    posts: ["new-years-eve-after-a-breakup"],
+    posts: ["new-years-eve-after-a-breakup", "new-year-quotes-after-a-breakup", "one-year-after-a-breakup"],
   },
   {
     id: "january",
@@ -66,7 +66,23 @@ const stages = [
     title: "A fresh start",
     text: "Not a new person by January 2. Four small weeks, one or two goals you'll do rather than avoid, and a count you can watch grow.",
     tools: [tool("new-year-reset"), tool("no-contact-counter")],
-    posts: ["new-year-after-a-breakup", "no-contact-rule-guide"],
+    posts: [
+      "new-year-after-a-breakup",
+      "breakup-recovery-plan",
+      "breakup-glow-up",
+      "best-breakup-apps",
+      "no-contact-rule-guide",
+    ],
+  },
+  {
+    id: "valentines",
+    when: "February 1 to 14",
+    start: "02-01",
+    end: "02-14",
+    title: "Valentine's Day",
+    text: "The next date on the calendar. Decide now what you'll do on the 14th, and what you'll do if their name lights up your phone.",
+    tools: [tool("reasons-not-to-text"), tool("unsent-text")],
+    posts: ["valentines-day-after-a-breakup"],
   },
 ].map((s) => ({ ...s, posts: s.posts.map(post).filter((p) => p !== undefined) }));
 
@@ -92,6 +108,11 @@ const faq = [
       "Keep it small. Choose one or two goals framed as things you'll do, like texting a friend instead of your ex, plan the first four weeks, and count progress in days. The free 2027 Reset Plan builds a four-week plan from four questions.",
   },
   {
+    question: "How do I get through Valentine's Day after a breakup?",
+    answer:
+      "Plan the day before it arrives: something with friends or something that's only yours, the chat with your ex archived, and a plan for the moment you want to text them. Valentine's Day tends to bring up the same pull as Christmas, so the same tools help: write the text where it can't send and read your reasons first.",
+  },
+  {
     question: "Are these holiday tools free?",
     answer:
       "Yes. Every tool on this page is free, with no account and no email, and runs in your browser. They're made by the team behind Heal, a breakup app for iPhone and Android.",
@@ -99,7 +120,7 @@ const faq = [
 ];
 
 const allPosts = stages.flatMap((s) => s.posts);
-const allTools = stages.flatMap((s) => s.tools);
+const allTools = [...new Set(stages.flatMap((s) => s.tools))];
 const jsonLd = [
   {
     "@context": "https://schema.org",
