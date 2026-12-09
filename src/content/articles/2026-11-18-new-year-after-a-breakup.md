@@ -69,7 +69,7 @@ Four things make the difference between a resolution and a plan.
 3. **Tell one person.** Not a public post. One friend who'll ask "how's it going?" in week two.
 4. **Expect it to take a while.** In a study of people building a new daily habit, it took 66 days on average for the habit to feel automatic, with a wide range from person to person, and missing a single day didn't undo the progress ([Lally and colleagues, 2010](https://doi.org/10.1002/ejsp.674)). If you slip on January 9, you haven't failed the year.
 
-If you want this done for you, the free [2027 Reset Plan](/tools/new-year-reset/) asks four quick questions and gives you a four-week plan for January, one small step at a time.
+If you want this done for you, the free [2027 Reset Plan](/tools/new-year-reset/) asks four quick questions and gives you a four-week plan for January, one small step at a time. If you'd rather have every day laid out, our [30-day breakup recovery plan](/blog/articles/breakup-recovery-plan/) gives each week a focus and each day a minimum for the bad ones.
 
 ## What Might the First Week Look Like?
 
