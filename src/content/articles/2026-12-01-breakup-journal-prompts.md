@@ -135,6 +135,8 @@ After a breakup, people's sense of who they are often gets blurry ([Slotter et a
 49. How have I changed since the breakup?
 50. A letter to myself one year from now.
 
+Starting a journal on January 1? Open it with a line from our [New Year quotes after a breakup](/blog/articles/new-year-quotes-after-a-breakup/) and write about why it hit.
+
 ## Make It a Daily Habit
 
 A prompt a day for a month is a gentle way to keep moving. Pair it with a no contact count: our free [30-day no contact challenge](/tools/no-contact-challenge/) gives you a small task each day, and Heal's tracker counts the days for you. Many people find that, looking back over a month of entries, they can see progress they never felt in the moment.
