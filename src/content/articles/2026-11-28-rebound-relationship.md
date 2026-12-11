@@ -101,7 +101,7 @@ There's no rule that says you must wait three months or six months. Ask yourself
 - **If my ex texted tonight, what would I do?**
 - **Am I okay being alone, even if I don't love it?**
 
-If the honest answers point to "I want someone so I don't have to feel this", give it more time. Our guide to [dating after a breakup](/blog/articles/dating-after-a-breakup/) covers how to tell when you're ready, and [how long it takes to get over a breakup](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/) gives you a realistic timeline.
+If the honest answers point to "I want someone so I don't have to feel this", give it more time, and put that energy into a [breakup glow up](/blog/articles/breakup-glow-up/) that's for you. Our guide to [dating after a breakup](/blog/articles/dating-after-a-breakup/) covers how to tell when you're ready, and [how long it takes to get over a breakup](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/) gives you a realistic timeline.
 
 ## If Your Ex Is the One Rebounding
 

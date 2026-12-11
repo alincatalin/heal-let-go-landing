@@ -123,7 +123,7 @@ Once the basics are steadier, add things that remind you who you are without the
 - Rearranging your room so it feels like yours again
 - Learning to cook one meal you love
 
-Breakups often blur your sense of who you are. Rebuilding it, one small thing at a time, is part of [getting over a breakup](/blog/articles/how-to-get-over-a-breakup/). And if you're facing the holidays alone this year, our free [holiday survival plan](/tools/holiday-plan/) helps you plan the hard days.
+Breakups often blur your sense of who you are. Rebuilding it, one small thing at a time, is part of [getting over a breakup](/blog/articles/how-to-get-over-a-breakup/), and it's what a real [breakup glow up](/blog/articles/breakup-glow-up/) is made of. And if you're facing the holidays alone this year, our free [holiday survival plan](/tools/holiday-plan/) helps you plan the hard days.
 
 ## FAQ: Self-Care After a Breakup
 
