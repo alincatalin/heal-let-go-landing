@@ -91,7 +91,7 @@ You have three good options:
 2. **Move to low contact.** If you share friends, work or kids, you might settle into polite, brief contact on practical things only.
 3. **Close the door.** Unfollow, delete what's left, and stop counting. Not out of anger, but because you don't need the count anymore.
 
-Whatever you choose, mark the milestone. A meal, a trip, something new. Ninety days of choosing yourself is worth celebrating.
+Whatever you choose, mark the milestone. A meal, a trip, something new. Ninety days of choosing yourself is worth celebrating. And when the next big date comes, here's what [one year after a breakup](/blog/articles/one-year-after-a-breakup/) usually looks like.
 
 ## FAQ: 3 Months of No Contact
 

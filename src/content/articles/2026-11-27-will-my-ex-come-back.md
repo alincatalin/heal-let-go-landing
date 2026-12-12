@@ -68,7 +68,7 @@ This doesn't mean you have to give up hope by force. It means putting the hope o
 1. **Decide that your life goes on either way.** Make plans for the next month that don't depend on them.
 2. **Stop looking for signs.** Mute their profiles. Ask mutual friends not to pass on news.
 3. **Write the question down instead of asking it.** "Is there any chance?" "Do you miss me?" Put it in an [unsent letter](/blog/articles/unsent-letter-to-ex/) or Heal's [unsent chat](https://apps.apple.com/app/id6754834593), where it can't send. The urge usually passes once the words are out.
-4. **Set a check-in date with yourself.** In 60 or 90 days, ask: do I still want this person, or did I want the waiting to end? Our [how long should no contact last](/tools/how-long-no-contact/) calculator can help you pick the date.
+4. **Set a check-in date with yourself.** In 60 or 90 days, ask: do I still want this person, or did I want the waiting to end? If you've been waiting much longer, read [one year after a breakup](/blog/articles/one-year-after-a-breakup/). Our [how long should no contact last](/tools/how-long-no-contact/) calculator can help you pick the date.
 5. **Remind yourself why it ended.** Write five real moments that didn't work. Read them when the "what if" starts.
 6. **Fill the gap with people.** Text a friend instead of opening their profile.
 
