@@ -1,13 +1,14 @@
 ---
-title: "How Long Does It Take to Get Over a Breakup? A Realistic Timeline"
+title: "How Long Does It Take to Get Over a Breakup? (By Length)"
 slug: "how-long-does-it-take-to-get-over-a-breakup"
 date: "2026-11-24"
+updated: "2026-12-13"
 category: "Breakup Healing"
 readTime: "10 min"
-excerpt: "How long it really takes to get over a breakup, week by week: what research shows, what slows healing down, what speeds it up, and signs you're getting there."
+excerpt: "How long it takes to get over a breakup, week by week and by relationship length (1, 2, 3, 5 or 10 years): what research shows and what slows healing down."
 answer: "There's no fixed number, but it's usually shorter than it feels. In one study that tracked students after a breakup, distress fell steadily over the first ten weeks and was lower than they had predicted. Many people feel a real shift within one to three months. Contact with your ex, checking their profiles and replaying it all slow it down."
 author: "Heal Team"
-keywords: "how long does it take to get over a breakup, how long to get over a breakup, how long does it take to get over someone, how long does it take to get over an ex, breakup recovery timeline, how long does a breakup hurt, how long should it take to get over a breakup, when will I stop hurting after a breakup"
+keywords: "how long does it take to get over a breakup, how long to get over a breakup, how long does it take to get over a 2 year relationship, how long to get over a 1 year relationship, how long to get over a 3 year relationship, how long to get over a 5 year relationship, how long to get over a 10 year relationship, how long does it take to get over someone, how long does it take to get over an ex, breakup recovery timeline, how long does a breakup hurt, how long should it take to get over a breakup, when will I stop hurting after a breakup"
 cluster: "getting-over"
 tool: "how-long-no-contact"
 cta:
@@ -54,6 +55,25 @@ Length matters less than these things:
 - **How much of your identity was "us".** People whose sense of who they are got blurrier after a breakup were more distressed ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)).
 - **Your attachment style.** In a survey of more than 5,000 people, those high in attachment anxiety were more preoccupied with the ex, more distressed, and more likely to try to get back together ([Davis et al., 2003](https://doi.org/10.1177/0146167203252884)).
 - **Whether you saw it coming.** Being blindsided adds shock to the grief.
+
+## How Long to Get Over a 1, 2, 3, 5 or 10 Year Relationship
+
+No study gives a number of months per year together, so treat these as typical ranges, not rules. What changes with length isn't only how much it hurts. It's how much of your life has to be rebuilt: routines, friends, a home, a picture of the future.
+
+| How long you were together | What usually takes the time | A common range to feel a real shift | What helps most at this length |
+| --- | --- | --- | --- |
+| Under 6 months, or a situationship | The hope of what it could have been | A few weeks to a couple of months | Grieve the hope as well as the person. See [getting over a situationship](/blog/articles/how-to-get-over-a-situationship/) |
+| About 1 year | Daily habits: who you text, weekend plans | A few weeks to a few months | No contact and filling evenings |
+| 2 to 3 years | Shared friends, routines, the first round of "firsts" without them | A few months, with dates that sting for longer | Plan the first birthday, holiday and anniversary ahead |
+| 5 years | A shared home, finances, pets, a future you'd planned | Several months, often up to a year before dates stop hurting | Sort logistics in one go, then step back |
+| 10 years or more, or a marriage | Your identity as part of "us", family, sometimes kids | Often a year or more before life feels rebuilt | Rebuild who you are; see [getting over a long-term relationship](/blog/articles/how-to-get-over-a-long-term-relationship/) |
+
+Two things move these ranges more than the number of years:
+
+- **Contact.** A two-year relationship with weekly "just checking in" texts can take longer to get over than a five-year one with clean no contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
+- **How much of "you" was "us."** People whose sense of self got blurrier after a breakup were more distressed, whatever the length ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)).
+
+If you're coming up on the anniversary and still feel it, here's what's normal [one year after a breakup](/blog/articles/one-year-after-a-breakup/).
 
 ## What Makes It Take Longer
 
@@ -110,6 +130,15 @@ There's no reliable average, because studies measure different things. What they
 
 **How long does it take to get over a 1-year relationship?**
 Often a few weeks to a few months. Shorter relationships can still hurt a lot, especially if you were very invested or it ended suddenly. How you handle contact matters more than the length.
+
+**How long does it take to get over a 2 year relationship?**
+Often a few months to feel a real shift, with harder days around the first birthday, holidays and anniversary without them. Two years is usually long enough for shared routines and friends, so plan those gaps rather than waiting for them to hurt.
+
+**How long does it take to get over a 3 or 5 year relationship?**
+Usually several months, and up to a year before the anniversaries stop stinging. The longer part is often practical: a shared home, money or pets. Sort those in as few conversations as you can, then step back.
+
+**How long does it take to get over a 10 year relationship?**
+Often a year or more before life feels rebuilt, because your identity, family and plans were tied up in it. Many people still feel noticeably better within a few months. Working on who you are now matters more than counting the months.
 
 **How long does it take to get over a long-term relationship?**
 Usually longer, because your routines, friends and plans were shared. Many people feel noticeably better within a few months, with harder days around anniversaries for a year or more.
