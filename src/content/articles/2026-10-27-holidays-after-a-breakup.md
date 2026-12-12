@@ -143,7 +143,7 @@ Heal can't make Christmas feel normal this year. It can be the thing you open in
 
 Often the season itself is the hard part, and January feels lighter simply because the cues stop. The Christmas songs disappear from the supermarket and people go back to work.
 
-That doesn't mean you'll be done grieving by then. But each holiday you get through without him is one you'll never have to do for the first time again.
+That doesn't mean you'll be done grieving by then. But each holiday you get through without him is one you'll never have to do for the first time again. The next date on the calendar is February 14; here's how to get through [Valentine's Day after a breakup](/blog/articles/valentines-day-after-a-breakup/).
 
 If you want to know what's normal along the way, our [no contact day by day guide](/blog/articles/no-contact-day-by-day/) covers days 1 to 30, and the [no contact rule guide](/blog/articles/no-contact-rule-guide/) covers the rest.
 
