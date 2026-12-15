@@ -43,6 +43,8 @@ It happens in dating, in situationships and very often after a breakup, when an 
 - When you ask what this is, they change the subject or say they're "not ready"
 - You feel more anxious after hearing from them, not less
 
+Watch for it on special days. A vague "thinking of you" on your birthday or [Valentine's Day](/blog/articles/valentines-day-after-a-breakup/), after weeks of nothing, is one of the most common breadcrumbs.
+
 ## Breadcrumbing vs Ghosting vs Orbiting
 
 | | What they do | What it does to you |
