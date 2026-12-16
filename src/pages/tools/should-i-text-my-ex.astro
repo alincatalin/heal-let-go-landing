@@ -267,8 +267,8 @@ const jsonLd = [
                 ))}
               </ul>
               {(r.id === "wait" || r.id === "sleep") && (
-                <a href="/tools/unsent-text/" class="btn btn-primary w-full justify-center sm:w-auto">
-                  <PenLine /> Write it where it can't send
+                <a href="/tools/unsent-text/?from=quiz" data-tool-cta="quiz-result" class="btn btn-primary w-full justify-center sm:w-auto">
+                  <PenLine /> Write it without sending
                 </a>
               )}
               {r.id === "sleep" && (
@@ -276,10 +276,14 @@ const jsonLd = [
                   <CalendarPlus /> Remind me in 48 hours
                 </button>
               )}
-              <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="tool">
+              <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="quiz-result">
                 <p class="text-[15px] font-semibold text-ink">{r.cta}</p>
                 <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">{r.ctaText}</p>
-                <StoreButtons matchDevice class="mt-4" />
+                <StoreButtons
+                  matchDevice
+                  actionLabel={r.id === "ok" ? "Get support after sending" : r.id === "practical" ? "Journal in Heal" : "Write it in Heal"}
+                  class="mt-4"
+                />
               </div>
               <div class="flex flex-wrap gap-2">
                 <button type="button" data-restart class="btn btn-quiet h-10 px-3 text-sm">
@@ -426,7 +430,11 @@ const jsonLd = [
       );
     }
     document.getElementById("quiz")!.scrollIntoView({ behavior: "smooth", block: "start" });
-    (window as unknown as { umami?: Umami }).umami?.track("Tool Completed", { tool: "should-i-text-my-ex", result });
+    (window as unknown as { umami?: Umami }).umami?.track("Tool Completed", {
+      tool: "should-i-text-my-ex",
+      result,
+      ...(new URLSearchParams(location.search).get("from") === "article" ? { entry: "article" } : {}),
+    });
   }
 
   form.addEventListener("change", () => {

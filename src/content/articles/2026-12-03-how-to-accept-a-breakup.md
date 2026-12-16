@@ -69,6 +69,8 @@ Hope matters a lot here. In a University of Victoria study of 231 young adults a
 7. **Give your days a new shape.** The evenings that were theirs need something else in them. A class, a standing call with a friend, a walk. Acceptance gets easier when the gap fills.
 8. **Count forward, not back.** Track the days since you last reached out. A growing number is proof that you can live with it being over.
 
+<div class="not-prose my-5"><a href="/tools/no-contact-challenge/" class="btn btn-primary" data-tool-cta="after-acceptance-advice">Take one step today</a></div>
+
 ## How Do You Accept That Someone Doesn't Want You?
 
 This is the sharpest part. It's not just that the relationship ended. It's that they chose to leave.

@@ -57,6 +57,14 @@ Answer honestly. Most people won't tick all ten, but seven or more is a good sig
 
 If you're under five, that's not a failure. It means your energy is better spent on healing right now. Our [breakup recovery timeline](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/) shows what usually comes next.
 
+**A quick readiness check.** Ask yourself three questions before you make a plan.
+
+- Am I looking forward to meeting this person in particular?
+- Can I spend an evening with them without checking what my ex is doing?
+- Would I be comfortable taking things slowly or ending the date early?
+
+If you’re unsure, try a short daytime date or give yourself more time.
+
 ## Signs You're Not Ready Yet
 
 - You're redownloading apps after a hard night

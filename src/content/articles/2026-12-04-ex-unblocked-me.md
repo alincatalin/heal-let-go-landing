@@ -40,6 +40,8 @@ Before you read anything into it, or type anything, here's what an unblock usual
 
 Notice that only a few of those involve wanting you back. An unblock is a small, private action, and most of the reasons are about their own comfort.
 
+<div class="not-prose my-5"><a href="/tools/should-i-text-my-ex/" class="btn btn-primary" data-tool-cta="after-unblock-explanation">Should I reach out?</a></div>
+
 ## What Does It Mean If They Unblocked Me but Didn't Text?
 
 **It usually means they're not ready, or not planning, to start a conversation.** If they wanted to talk, the unblock would likely come with a message.

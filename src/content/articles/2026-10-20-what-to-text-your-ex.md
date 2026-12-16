@@ -61,6 +61,8 @@ A few you can copy.
 
 Notice what's missing. No emoji, no "lol," nothing that invites a longer chat. You can be warm in person one day. Right now a short text protects you from a conversation you aren't ready for.
 
+<div class="not-prose my-5"><a href="/tools/unsent-text/" class="btn btn-primary" data-tool-cta="after-logistics-example">Draft your version privately</a></div>
+
 ## How Do I Text My Ex to Get My Stuff Back?
 
 Name the things, offer a time, and make the handover easy. If you can, suggest a way that doesn't need you both in the same room.

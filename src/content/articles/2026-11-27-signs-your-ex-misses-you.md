@@ -101,6 +101,8 @@ The better question isn't "do they miss me?" It's "what do I want, whether or no
 4. **Mute or hide your stories from them** if the views keep pulling you in.
 5. **If they reach out directly**, use [my ex texted me: should I text back?](/blog/articles/my-ex-texted-me/) to decide whether and how to reply.
 
+<div class="not-prose my-5"><a href="/tools/should-i-text-my-ex/" class="btn btn-primary" data-tool-cta="after-signs">Decide whether to reach out</a></div>
+
 ## FAQ: Signs Your Ex Misses You
 
 **Does my ex miss me if they watch my stories?**

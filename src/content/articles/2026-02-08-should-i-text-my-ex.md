@@ -24,6 +24,8 @@ appBox:
 
 Short answer: **Probably not right now.**
 
+<div class="not-prose my-5"><a href="/tools/should-i-text-my-ex/?from=article" class="btn btn-primary" data-tool-cta="after-short-answer">Take the 2-minute quiz</a></div>
+
 Longer answer: It depends on why you want to text them, what you hope to get back, and whether you're ready for any response (or no response at all).
 
 If you're reading this at 2am with your phone in your hand and your ex's name pulled up, take a breath. You're not weak. You're not crazy. And you're definitely not alone.
@@ -32,7 +34,7 @@ The urge to text your ex is one of the most universal experiences after a breaku
 
 This guide will help you figure out whether texting is the right move, what actually happens when you reach out, and what to do instead when the craving feels unbearable.
 
-Short on time? Take our [2-minute should I text my ex quiz](/tools/should-i-text-my-ex/) for a quick, honest answer, or get it out of your head first with our [unsent text tool](/tools/unsent-text/), a chat that never sends.
+Already know what you want to say? [Write it without sending](/tools/unsent-text/).
 
 ___
 

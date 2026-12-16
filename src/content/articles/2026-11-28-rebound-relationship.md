@@ -109,6 +109,8 @@ Seeing your ex with someone new, fast, hurts in a specific way. It feels like pr
 
 You don't need to watch it happen. Mute them, ask friends not to pass on updates, and resist the urge to check. Our guide on [how to stop checking your ex's Instagram](/blog/articles/stop-checking-ex-instagram/) helps. When you want to send them something about it, write it in Heal's [unsent chat](https://apps.apple.com/app/id6754834593) instead. Their rebound doesn't change what you need: time, distance and care.
 
+<div class="not-prose my-5"><a href="/tools/unsent-text/" class="btn btn-primary" data-tool-cta="after-ex-rebound">Write down what you’re tempted to say</a></div>
+
 ## FAQ: Rebound Relationships
 
 **How long do rebound relationships last?**
