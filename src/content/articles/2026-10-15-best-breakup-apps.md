@@ -39,6 +39,8 @@ We left star ratings out. They change week to week and mostly reflect how long a
 
 Weighing Heal against one app in particular? See [Get Over Him app vs Heal](/blog/articles/heal-vs-get-over-him-app/) and [Let Them Go app vs Heal](/blog/articles/heal-vs-let-them-go-app/).
 
+<div class="not-prose my-5"><a href="/no-contact-app/#free" class="btn btn-primary" data-tool-cta="after-comparison">See what’s free in Heal</a></div>
+
 ## How We Compared Them
 
 We looked at each app's App Store listing, pricing and what reviewers say about it, and asked five questions:

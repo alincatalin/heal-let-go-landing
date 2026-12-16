@@ -155,13 +155,13 @@ const jsonLd = [
           Doing no contact? This one counts. See where you are on the{" "}
           <a href="/tools/no-contact-counter/" class="text-lavender underline underline-offset-4">no contact counter</a>.
         </p>
-        <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="tool">
-          <p class="text-[15px] font-semibold text-ink">Want something to write back?</p>
+        <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="unsent-result">
+          <p class="text-[15px] font-semibold text-ink">Save your reasons for next time</p>
           <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">
-            In the Heal app, this chat looks like theirs and an AI coach replies instead of them, so the words don't just
-            sit there. There's an SOS button for nights like this, and you can start free.
+            Keep your own reasons for waiting in Heal, ready when the urge comes back.
+            You can write another unsent message, talk it through with Coach or open SOS.
           </p>
-          <StoreButtons matchDevice class="mt-4" />
+          <StoreButtons matchDevice actionLabel="Keep my reasons in Heal" class="mt-4" />
         </div>
         <button type="button" data-restart class="btn btn-quiet h-10 px-3 text-sm">
           <RotateCcw /> Write another
@@ -271,6 +271,7 @@ const jsonLd = [
       tool: "unsent-text",
       result,
       ...(occasion ? { occasion } : {}),
+      ...(new URLSearchParams(location.search).get("from") === "quiz" ? { entry: "quiz" } : {}),
     });
 
   const form = document.getElementById("chat-form") as HTMLFormElement;

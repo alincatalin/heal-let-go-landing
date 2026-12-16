@@ -72,6 +72,10 @@ This doesn't mean you have to give up hope by force. It means putting the hope o
 5. **Remind yourself why it ended.** Write five real moments that didn't work. Read them when the "what if" starts.
 6. **Fill the gap with people.** Text a friend instead of opening their profile.
 
+<div class="not-prose my-5"><a href="/tools/unsent-text/" class="btn btn-primary" data-tool-cta="after-waiting-advice">Make a plan for tonight</a></div>
+
+If tonight feels hard, write what you want to say, then use the ten-minute pause.
+
 ## If They Do Come Back
 
 If your ex reaches out, take your time. You don't owe an instant reply.

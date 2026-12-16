@@ -167,13 +167,13 @@ const inputClass =
         <canvas id="card" width="1080" height="1920" class="hidden" aria-hidden="true"></canvas>
 
         <div class="card-raised space-y-4 p-6 md:p-8" data-cta="tool">
-          <p class="eyebrow text-lavender">Keep the count on your phone</p>
+          <p id="app-milestone" class="eyebrow text-lavender">Keep the count on your phone</p>
           <p class="text-[17px] leading-relaxed text-ink-soft">
             This page counts days. The hard part is the minute you want to text them. Heal keeps your count on a
             calendar (a slip restarts the streak but keeps your total), and when the urge hits there's an SOS button
             and a chat that looks like theirs but never sends. Free on iPhone and Android.
           </p>
-          <StoreButtons matchDevice />
+          <StoreButtons matchDevice actionLabel="Track my milestones" />
         </div>
       </section>
 
@@ -300,6 +300,7 @@ const inputClass =
     const next = milestones.find((m) => m.day > day);
     const prev = [...milestones].reverse().find((m) => m.day <= day);
     const stage = prev ?? milestones[0];
+    $("app-milestone").textContent = next ? `Next milestone · ${next.label}` : "Keep the count on your phone";
 
     $("r-eyebrow").textContent = day === 0 ? "No contact starts today" : "Day of no contact";
     $("r-day").textContent = String(day);

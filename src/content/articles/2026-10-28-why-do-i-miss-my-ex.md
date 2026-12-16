@@ -123,6 +123,8 @@ You can't make it stop on command. You can make it smaller, and you can stop fee
 
 It also helps to know what's normal and when. Our [no contact day by day guide](/blog/articles/no-contact-day-by-day/) walks through what each stage of the first month tends to feel like.
 
+<div class="not-prose my-5"><a href="/tools/unsent-text/" class="btn btn-primary" data-tool-cta="after-missing-them-advice">Write what you miss</a></div>
+
 ## Does Missing Them Mean I Should Get Back Together?
 
 Not on its own. Missing is a feeling made of all the things above, and every one of them shows up after breakups that were right as well as ones that weren't.

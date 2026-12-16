@@ -1,5 +1,5 @@
 // Umami custom events (loaded in Base.astro); they show up under Events in the Umami dashboard.
-export type AnalyticsEvent = "Store Click" | "Tool Completed" | "Email Signup";
+export type AnalyticsEvent = "Store Click" | "Tool Completed" | "Tool CTA Click" | "Email Signup";
 
 type Umami = { track: (event: string, data?: Record<string, string>) => void };
 
@@ -15,6 +15,16 @@ export function trackStoreClicks(doc: Document) {
   doc.addEventListener("click", (event) => {
     const link = (event.target as Element | null)?.closest<HTMLAnchorElement>("a[href]");
     if (!link) return;
+    const result = link.closest<HTMLElement>("[data-result]")?.dataset.result;
+    const toolPlacement = link.dataset.toolCta;
+    if (toolPlacement) {
+      track("Tool CTA Click", {
+        placement: toolPlacement,
+        destination: new URL(link.href).pathname,
+        ...(result ? { result } : {}),
+      });
+      return;
+    }
     const store = link.href.startsWith("https://apps.apple.com/")
       ? "ios"
       : link.href.startsWith("https://play.google.com/store/")
@@ -24,8 +34,14 @@ export function trackStoreClicks(doc: Document) {
     const placement = link.closest<HTMLElement>("[data-cta]")?.dataset.cta ?? "button";
     const { storeSource, storeCampaign } = doc.body.dataset;
     const source = link.dataset.source ?? storeSource;
+    const from = new URLSearchParams(doc.location.search).get("from");
+    const entry = storeCampaign === "unsent-text" && from === "quiz" ? "quiz"
+      : storeCampaign === "should-i-text-my-ex" && from === "article" ? "article"
+      : undefined;
     track("Store Click", {
       store,
+      ...(result ? { result } : {}),
+      ...(entry ? { entry } : {}),
       placement,
       ...(source ? { source } : {}),
       ...(storeCampaign ? { page: storeCampaign } : {}),

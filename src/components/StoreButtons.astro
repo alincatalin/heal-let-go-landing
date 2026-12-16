@@ -7,10 +7,11 @@ interface Props {
   stacked?: boolean;
   /** On phones, show only the button for the visitor's store. */
   matchDevice?: boolean;
+  actionLabel?: string;
   /** On a dusk background, the second button turns light so both stay readable. */
   onDusk?: boolean;
 }
-const { class: className = "", stacked = false, matchDevice = false, onDusk = false } = Astro.props;
+const { class: className = "", stacked = false, matchDevice = false, actionLabel, onDusk = false } = Astro.props;
 ---
 
 <div class:list={["flex flex-col gap-3 w-full max-w-full", !stacked && "sm:flex-row sm:w-auto", className]} data-match-device={matchDevice ? "" : undefined}>
@@ -22,7 +23,7 @@ const { class: className = "", stacked = false, matchDevice = false, onDusk = fa
     class:list={["btn btn-lg w-full sm:w-auto", onDusk ? "bg-ink text-night hover:bg-white" : "btn-primary"]}
   >
     <Apple />
-    Download on the App Store
+    {actionLabel ? `${actionLabel} · App Store` : "Download on the App Store"}
   </a>
   <a
     href={PLAY_STORE_URL}
@@ -32,6 +33,6 @@ const { class: className = "", stacked = false, matchDevice = false, onDusk = fa
     class:list={["btn btn-lg w-full sm:w-auto", onDusk ? "border border-white/30 bg-white/10 text-white hover:bg-white/20" : "btn-secondary"]}
   >
     <Play />
-    Get it on Google Play
+    {actionLabel ? `${actionLabel} · Google Play` : "Get it on Google Play"}
   </a>
 </div>

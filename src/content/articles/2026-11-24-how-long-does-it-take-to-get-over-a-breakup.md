@@ -43,6 +43,8 @@ A realistic picture for most people:
 
 These ranges stretch for long relationships, marriages, living together, shared kids or a breakup you didn't see coming. They shrink when there's no contact and lots of support.
 
+<div class="not-prose my-5"><a href="/tools/new-year-reset/#reset-weeks" class="btn btn-primary" data-tool-cta="after-recovery-timeline">Find your next step</a></div>
+
 ## Is There a Rule, Like Half the Length of the Relationship?
 
 No. The "half the time you were together" rule is popular, but there's no research behind it. By that math, a six-year relationship would take three years to get over, and that isn't what most people experience.

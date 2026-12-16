@@ -64,6 +64,8 @@ Day 3 is the peak for most people, but it isn't the only hard day. These are the
 
 For the full timeline, see [no contact day by day](/blog/articles/no-contact-day-by-day/).
 
+<div class="not-prose my-5"><a href="/tools/no-contact-counter/" class="btn btn-primary" data-tool-cta="after-hardest-days">See what to expect on your day</a></div>
+
 ## An Hour-by-Hour Survival Guide for Day 3
 
 When you're in the thick of no contact withdrawal, thinking about "getting through this week" feels impossible. So don't think about the week. Think about the next hour.

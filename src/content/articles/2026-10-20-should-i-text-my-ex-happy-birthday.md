@@ -37,6 +37,8 @@ Here's the honest version, by situation.
 
 A simple test: if they didn't reply at all, would your day be ruined? If yes, the text isn't really a birthday wish. It's a question.
 
+<div class="not-prose my-5"><a href="/tools/unsent-text/" class="btn btn-primary" data-tool-cta="after-birthday-advice">Write the birthday message without sending</a></div>
+
 ## Why Does Their Birthday Hit So Hard?
 
 Because it's a day you used to plan for. The gift, the dinner, the little rituals that were only yours. Now the date arrives with nowhere to put any of that.
