@@ -24,6 +24,8 @@ Last year at midnight you knew exactly who you'd be kissing. This year you're no
 
 New Year's Eve is short, but it packs a lot into one night: couples, countdowns, drinks, and a whole year of photos coming up in your memories. Here's how to plan it so it doesn't plan you.
 
+If “Happy New Year” lights up your phone at midnight, [work through whether you want to reply](/tools/my-ex-texted-me/) before opening the conversation.
+
 ## Why Is New Year's Eve So Hard After a Breakup?
 
 Because it's built around the things that hurt most right now.

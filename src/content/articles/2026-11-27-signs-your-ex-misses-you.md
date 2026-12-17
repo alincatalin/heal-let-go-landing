@@ -26,6 +26,8 @@ It's hard not to read into it. You want to know: do they miss me? Do they want m
 
 This guide goes through the common signs, what each one usually means, and why, even when the answer is "yes, they miss you", it might not change what you should do.
 
+If they actually wrote “I miss you,” [think through what you want to say back](/tools/my-ex-texted-me/).
+
 ## How Can You Tell If Your Ex Misses You?
 
 **You can see signs that they're thinking about you. You can't see whether they want the relationship back.** Story views, a text on your birthday or questions to mutual friends all mean you're on their mind. They don't tell you whether they've changed, or whether anything that ended it is different.

@@ -25,6 +25,8 @@ A heart on your story. "Haha this reminded me of you" at 11pm. A voice note, the
 
 That's breadcrumbing.
 
+If another check-in just arrived, [choose a response that fits your boundary](/tools/my-ex-texted-me/).
+
 ## What Does Breadcrumbing Mean?
 
 Breadcrumbing means leaving a trail of small signs of interest, like crumbs, so the other person keeps following without anything real at the end.

@@ -15,6 +15,16 @@ export interface Tool {
 
 export const tools: Tool[] = [
   {
+    href: "/tools/my-ex-texted-me/",
+    group: "now",
+    useWhen: "An ex just got in touch and the reader wants help deciding whether to reply, wait or hold a boundary.",
+    updated: "2026-12-17",
+    name: "My Ex Texted Me",
+    label: "Reply decision tool",
+    blurb: "Choose what they sent and what you want. Get a next step and words you can use if you decide to answer.",
+    cta: "Think through my reply",
+  },
+  {
     href: "/tools/no-contact-counter/",
     group: "track",
     useWhen: "Someone is doing no contact and asks what day they're on, how long it's been, or what day X of no contact feels like.",
