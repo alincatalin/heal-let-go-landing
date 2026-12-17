@@ -3,6 +3,7 @@ import { render } from "astro:content";
 import Post from "../../../layouts/Post.astro";
 import { getArticles, getGuides, type Guide } from "../../../lib/site";
 import { relatedArticles } from "../../../lib/related";
+import { toolForPost } from "../../../lib/tools";
 
 export async function getStaticPaths() {
   const guides = await getGuides();
@@ -18,6 +19,6 @@ const { Content } = await render(entry);
 const articles = await getArticles();
 ---
 
-<Post kind="Guide" {...entry.data} cluster={undefined} related={relatedArticles({ id: entry.id, category: entry.data.category }, articles)}>
+<Post kind="Guide" {...entry.data} tool={toolForPost(entry.data.cluster, entry.data.tool)} cluster={undefined} related={relatedArticles({ id: entry.id, category: entry.data.category }, articles)}>
   <Content />
 </Post>

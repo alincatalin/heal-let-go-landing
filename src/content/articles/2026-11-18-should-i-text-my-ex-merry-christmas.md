@@ -24,6 +24,8 @@ It's one line. "Merry Christmas." Polite, harmless, the kind of thing you'd send
 
 Except it isn't going to a coworker, and you've probably rewritten it six times. Here's how to decide.
 
+If they wished you Merry Christmas first, [use the reply tool](/tools/my-ex-texted-me/) to decide whether to acknowledge it or keep your space.
+
 ## Is It Okay to Text My Ex Merry Christmas?
 
 It depends on where you are. Here's the honest version.

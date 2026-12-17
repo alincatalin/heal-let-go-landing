@@ -1,0 +1,90 @@
+---
+import Base from "../../layouts/Base.astro";
+import SiteHeader from "../../components/SiteHeader.astro";
+import StoreButtons from "../../components/StoreButtons.astro";
+import Footer from "../../components/Footer.astro";
+import { appStorePage } from "../../lib/store";
+
+const title = "My Ex Texted Me. Should I Reply? Free Decision Tool";
+const description = "Decide what to do when your ex texts after no contact. Choose the kind of message and your boundary for a practical next step and an example reply.";
+const path = "/tools/my-ex-texted-me/";
+const url = new URL(path, Astro.site).href;
+const scenarios = [
+  ["practical","A practical question about kids, keys or bills"],
+  ["holiday","A Christmas or New Year greeting"],
+  ["miss","“I miss you” or a request to talk"],
+  ["hey","A vague hello or another occasional check-in"],
+] as const;
+const goals = [["space","Keep my distance"],["time","Give myself time"],["open","I'm open to a conversation"]] as const;
+const answers = [
+  ["My ex texted after 30 days of no contact. Do I have to reply?", "Receiving a message doesn't commit you to answering. Think back to why you took space. If that reason still matters, you can leave the message where it is."],
+  ["Should I answer a Merry Christmas or Happy New Year text?", "A greeting can stand on its own. If you want to acknowledge it without starting a conversation, a simple “Thank you. Wishing you well too” is enough."],
+  ["What if they say they miss me, then disappear again?", "Decide whether you would still feel comfortable with your reply if you heard nothing tomorrow. If repeated check-ins leave you unsettled, you can ask for space or leave this one unanswered."],
+];
+const jsonLd = [
+  {"@context":"https://schema.org","@type":"WebApplication",name:"My Ex Texted Me",url,description,applicationCategory:"LifestyleApplication",operatingSystem:"Any",isAccessibleForFree:true},
+  {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[["Home","/"],["Free tools","/tools/"],["My Ex Texted Me",path]].map(([name,href],i)=>({"@type":"ListItem",position:i+1,name,item:new URL(href,Astro.site).href}))},
+  {"@context":"https://schema.org","@type":"FAQPage",mainEntity:answers.map(([name,text])=>({"@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}}))}
+];
+---
+<Base title={title} description={description} jsonLd={jsonLd} storeSource="tool" storeCampaign="my-ex-texted-me" storePage={appStorePage("texting-your-ex")}>
+<SiteHeader />
+<main class="mx-auto max-w-2xl space-y-10 px-5 py-12">
+  <header class="space-y-4">
+    <a class="eyebrow text-lavender" href="/tools/">Free tools</a>
+    <h1 class="text-5xl">My ex texted me. Should I reply?</h1>
+    <p class="lede">If they need an answer about something practical, you can keep it brief. For anything personal, give yourself a moment to decide what you want.</p>
+  </header>
+  <form id="reply-tool" class="space-y-6 rounded-2xl border border-lavender/30 p-5 sm:p-8" hidden>
+    <p>No need to paste their text. Your choices stay in this tab.</p>
+    {([{name:"message",label:"What did they send?",options:scenarios},{name:"goal",label:"What do you want right now?",options:goals}]).map(group=>(
+      <fieldset><legend class="mb-2 text-xl font-semibold">{group.label}</legend>
+      {group.options.map(([value,label])=><label class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-3 hover:bg-lavender/10"><input type="radio" name={group.name} value={value} required />{label}</label>)}</fieldset>
+    ))}
+    <button class="btn btn-primary" type="submit">See my options</button>
+  </form>
+  <section id="reply-result" hidden tabindex="-1" class="space-y-4 rounded-2xl border border-lavender/40 p-6">
+    <h2 class="text-3xl" id="advice"></h2><p id="reason"></p>
+    <blockquote class="border-l-2 border-lavender pl-4" id="example"></blockquote>
+    <div data-cta="result"><p class="mb-3">Want to try out your words first? Write an unsent reply or talk it through with Coach in Heal.</p><StoreButtons matchDevice /></div>
+  </section>
+  <section class="space-y-5">{answers.map(([question,answer])=><div><h2 class="mb-2 text-2xl">{question}</h2><p>{answer}</p></div>)}</section>
+  <p>For more examples, read <a class="underline" href="/blog/articles/my-ex-texted-me/">how to respond when your ex texts</a> or <a class="underline" href="/tools/unsent-text/">write a reply you can leave unsent</a>.</p>
+</main><Footer />
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#reply-tool")!;
+  const result = document.querySelector<HTMLElement>("#reply-result")!;
+  form.hidden = false;
+  form.addEventListener("change", () => { result.hidden = true; });
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const message = data.get("message");
+    const goal = data.get("goal");
+    let advice, reason, example;
+    if (message === "practical") {
+      advice = "Answer the practical part.";
+      reason = "Check whether there's a deadline. One clear detail can settle the arrangement.";
+      example = goal === "time" ? "“I'll check the time and confirm by this evening.”" : goal === "space" ? "“Five works for pickup. Please keep this thread about arrangements.”" : "“Five works for pickup. If you want to catch up, let's choose a separate time.”";
+    } else if (goal === "space") {
+      advice = "You can leave it here.";
+      reason = "You already know you want space. Leaving the message unanswered is one way to keep that boundary.";
+      example = "If you want to say it explicitly: “I'm taking some space. Please give me time without messages.”";
+    } else if (goal === "time") {
+      advice = "Decide when you're ready.";
+      reason = "Close the chat and pick a time to revisit it. Ask yourself how you'd feel tomorrow if they never replied.";
+      example = "If a holding reply would help: “I saw your message. I need time to think.”";
+    } else {
+      advice = "Open only the conversation you want.";
+      reason = "Choose a reply you'd feel comfortable sending even if the conversation ends there.";
+      example = message === "holiday" ? "“Thank you. I hope the holidays are treating you kindly too.”" : message === "miss" ? "“I'm open to hearing you out. What would you like to talk about?”" : "“Hi. Was there something specific you wanted to talk about?”";
+    }
+    document.querySelector("#advice")!.textContent = advice;
+    document.querySelector("#reason")!.textContent = reason;
+    document.querySelector("#example")!.textContent = example;
+    result.hidden = false;
+    result.focus();
+    (window as Window & {umami?: {track(name:string, data:Record<string,string>):void}}).umami?.track("Tool Completed",{tool:"my-ex-texted-me"});
+  });
+</script>
