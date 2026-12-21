@@ -1,0 +1,374 @@
+---
+import { ArrowRight, RotateCcw, ArrowLeft } from "@lucide/astro";
+import Base from "../../layouts/Base.astro";
+import SiteHeader from "../../components/SiteHeader.astro";
+import Footer from "../../components/Footer.astro";
+import MoreTools from "../../components/MoreTools.astro";
+import StoreButtons from "../../components/StoreButtons.astro";
+import { appStorePage } from "../../lib/store";
+
+const title = "How Long to Get Over a Breakup? Free 2-Minute Calculator";
+const description =
+  "How long will it take you to get over your breakup? Answer 6 quick questions and see a realistic range, where you are now, and what is slowing you down.";
+
+// Ranges (in weeks) follow the by-length table in the how-long-does-it-take article. Adders stretch the top of the range.
+const questions = [
+  {
+    id: "length",
+    text: "How long were you together?",
+    options: [
+      { label: "Less than 6 months, or a situationship", min: 3, max: 8 },
+      { label: "About a year", min: 3, max: 16 },
+      { label: "2 to 3 years", min: 8, max: 26 },
+      { label: "About 5 years", min: 16, max: 52 },
+      { label: "10 years or more, or married", min: 26, max: 78 },
+    ],
+  },
+  {
+    id: "since",
+    text: "When did it end?",
+    options: [
+      { label: "This week", weeks: 0 },
+      { label: "2 to 4 weeks ago", weeks: 3 },
+      { label: "1 to 3 months ago", weeks: 8 },
+      { label: "3 to 6 months ago", weeks: 18 },
+      { label: "More than 6 months ago", weeks: 30 },
+    ],
+  },
+  {
+    id: "contact",
+    text: "Are you still in touch with them?",
+    options: [
+      { label: "No, not at all", add: 0 },
+      { label: "Now and then", add: 4, slow: "contact" },
+      { label: "Yes, we still talk a lot", add: 8, slow: "contact" },
+      { label: "We live, work or parent together", add: 4, slow: "shared" },
+    ],
+  },
+  {
+    id: "checking",
+    text: "How often do you check their profiles?",
+    options: [
+      { label: "Never, or I've muted or blocked them", add: 0 },
+      { label: "Sometimes", add: 2, slow: "checking" },
+      { label: "Every day, or more", add: 4, slow: "checking" },
+    ],
+  },
+  {
+    id: "how",
+    text: "How did it end?",
+    options: [
+      { label: "I ended it", add: 0 },
+      { label: "It was mutual", add: 0 },
+      { label: "They ended it, and I saw it coming", add: 2 },
+      { label: "Out of nowhere, I didn't see it coming", add: 4, slow: "shock" },
+    ],
+  },
+  {
+    id: "now",
+    text: "How are you doing day to day?",
+    options: [
+      { label: "Mostly okay, with bad moments", add: 0 },
+      { label: "Up and down every day", add: 0 },
+      { label: "Barely getting through the day", add: 4, slow: "support" },
+    ],
+  },
+];
+
+const faq = [
+  {
+    question: "How long does it take to get over a breakup?",
+    answer:
+      "There is no fixed number, but it is usually shorter than it feels. In a study that tracked students after breakups, distress fell steadily over ten weeks and was lower than they had predicted. Many people feel a real shift within one to three months; long relationships and marriages often take a year or more before life feels rebuilt.",
+  },
+  {
+    question: "Is there a rule, like half the length of the relationship?",
+    answer:
+      "No. The half-the-relationship rule is popular but no research backs it. Length matters because longer relationships leave more routines, shared friends and plans to unwind, but contact with your ex and checking their profiles change the timeline more than any formula.",
+  },
+  {
+    question: "How accurate is this calculator?",
+    answer:
+      "It gives a common range, not a prediction. The ranges come from what breakup research shows about how distress eases over time, adjusted for things that are known to slow recovery, like ongoing contact and checking an ex's social media. Your own path will have good and bad days either way.",
+  },
+  {
+    question: "What makes getting over a breakup take longer?",
+    answer:
+      "Staying in contact, checking their profiles, replaying the breakup, and isolating yourself all keep the hurt going. A sudden breakup can also take longer to absorb. Cutting contact, muting them, and filling your evenings with people and routines are the biggest levers you control.",
+  },
+];
+
+const site = Astro.site!.toString();
+const url = new URL("/tools/how-long-to-get-over-a-breakup/", site).toString();
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "How Long to Get Over a Breakup Calculator",
+    url,
+    description,
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@type": "Organization", "@id": `${site}#organization`, name: "Heal", url: site },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "Free Tools", item: new URL("/tools/", site).toString() },
+      { "@type": "ListItem", position: 3, name: "How Long to Get Over a Breakup?", item: url },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+];
+---
+
+<Base title={title} description={description} jsonLd={jsonLd} storeSource="tool" storeCampaign="how-long-to-get-over-a-breakup" storePage={appStorePage("no-contact")}>
+  <SiteHeader />
+  <main class="relative overflow-hidden">
+    <div class="mx-auto max-w-[44rem] px-4 py-12 sm:px-6 md:py-16">
+      <header class="mb-10 space-y-5 text-center">
+        <p class="eyebrow text-lavender">Free · 6 questions · 2 minutes</p>
+        <h1 class="text-[2.4rem] leading-[1.1] sm:text-5xl">How long will it take to get over your breakup?</h1>
+        <p class="lede">Six quick questions. See a realistic range, where you are right now, and what is slowing you down.</p>
+      </header>
+
+      <div id="calc" class="card-raised scroll-mt-24 p-6 md:p-9">
+        <div class="mb-6 flex items-center justify-between gap-4 text-sm text-ink-muted">
+          <span id="calc-count" aria-live="polite">Question 1 of {questions.length}</span>
+          <button id="calc-back" type="button" class="btn btn-quiet h-9 px-3 text-sm" hidden><ArrowLeft /> Back</button>
+        </div>
+        <div class="mb-8 h-1.5 overflow-hidden rounded-full bg-surface-3" aria-hidden="true">
+          <div id="calc-bar" class="h-full rounded-full bg-[#a48bf7] transition-all duration-300" style={`width: ${100 / questions.length}%`}></div>
+        </div>
+        <form id="calc-form">
+          {
+            questions.map((q, qi) => (
+              <fieldset data-step={qi} hidden={qi > 0} class="space-y-3">
+                <legend class="mb-5 font-display text-2xl leading-snug text-ink md:text-[1.7rem]">{q.text}</legend>
+                {q.options.map((o, oi) => (
+                  <label class="calc-option card card-link flex cursor-pointer items-center gap-4 px-5 py-4 text-[16px] text-ink-soft">
+                    <input
+                      type="radio"
+                      name={q.id}
+                      value={oi}
+                      data-min={"min" in o ? o.min : undefined}
+                      data-max={"max" in o ? o.max : undefined}
+                      data-weeks={"weeks" in o ? o.weeks : undefined}
+                      data-add={"add" in o ? o.add : undefined}
+                      data-slow={"slow" in o ? o.slow : undefined}
+                      class="h-4 w-4 shrink-0 accent-[#a48bf7]"
+                    />
+                    <span>{o.label}</span>
+                  </label>
+                ))}
+              </fieldset>
+            ))
+          }
+        </form>
+
+        <section id="result" hidden class="space-y-5" aria-live="polite">
+          <p class="eyebrow text-lavender">A common range for your situation</p>
+          <h2 id="r-title" class="text-3xl leading-tight md:text-4xl"></h2>
+          <p id="r-stage" class="text-lg text-ink"></p>
+          <p id="r-text" class="text-[17px] leading-relaxed text-ink-soft"></p>
+          <div id="r-slow-wrap" class="space-y-2">
+            <p class="text-[15px] font-semibold text-ink">What is slowing it down</p>
+            <ul id="r-slow" class="space-y-2 text-[15px] text-ink-soft"></ul>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="/tools/no-contact-counter/" class="btn btn-primary">Start counting my days <ArrowRight /></a>
+            <a href="/blog/articles/how-long-does-it-take-to-get-over-a-breakup/" class="btn btn-quiet">Read the full timeline</a>
+          </div>
+          <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="tool">
+            <p class="text-[15px] font-semibold text-ink">See progress on the days you can't feel it</p>
+            <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">
+              Heal counts your days without contact, marks each milestone, and keeps an SOS button one tap away for the
+              nights the pull comes back. Free to start.
+            </p>
+            <StoreButtons matchDevice class="mt-4" />
+          </div>
+          <p class="text-sm text-ink-muted">This is a common range, not a prediction. Bad days inside it are normal.</p>
+          <button type="button" id="restart" class="btn btn-quiet h-10 px-3 text-sm"><RotateCcw /> Start again</button>
+        </section>
+      </div>
+
+      <div class="prose-heal mt-16">
+        <h2>How long does it take to get over a breakup?</h2>
+        <p>
+          Usually less time than it feels like it will. In a study that followed students through breakups, distress fell
+          steadily over the first ten weeks, and at every point people felt better than they had predicted (<a
+            href="https://doi.org/10.1016/j.jesp.2007.07.001">Eastwick et al., 2008</a>). Many people feel a real shift
+          within one to three months. Longer relationships take longer, mostly because there is more to unwind.
+        </p>
+        <table>
+          <thead><tr><th>How long you were together</th><th>A common range to feel a real shift</th></tr></thead>
+          <tbody>
+            <tr><td>Under 6 months, or a situationship</td><td>A few weeks to a couple of months</td></tr>
+            <tr><td>About 1 year</td><td>A few weeks to a few months</td></tr>
+            <tr><td>2 to 3 years</td><td>A few months, with dates that sting for longer</td></tr>
+            <tr><td>About 5 years</td><td>Several months, often up to a year</td></tr>
+            <tr><td>10 years or more, or a marriage</td><td>Often a year or more before life feels rebuilt</td></tr>
+          </tbody>
+        </table>
+
+        <h2>What the calculator weighs</h2>
+        <p>
+          Length sets the starting range. The rest stretches it. People who kept checking an ex's Facebook profile
+          reported more distress and longing and less personal growth after the breakup (<a
+            href="https://doi.org/10.1089/cyber.2012.0125">Marshall, 2012</a>). Sadness and anger ease over weeks, with bad
+          days still mixed in (<a href="https://doi.org/10.1111/j.1350-4126.2005.00112.x">Sbarra and Emery, 2005</a>), so
+          the calculator shows where you are on that curve, not just an end date.
+        </p>
+        <p>
+          You can change most of what slows it down. Start with no contact, and use our{" "}
+          <a href="/tools/how-long-no-contact/">how long should no contact last</a> calculator to pick a number of days. For the
+          week-by-week picture and ranges for 1, 2, 3, 5 and 10 year relationships, read{" "}
+          <a href="/blog/articles/how-long-does-it-take-to-get-over-a-breakup/">how long it takes to get over a breakup</a>.
+        </p>
+
+        <h2>FAQ</h2>
+        {
+          faq.map((item) => (
+            <>
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </>
+          ))
+        }
+
+        <h2>Sources</h2>
+        <ul>
+          <li>Eastwick, P. W., Finkel, E. J., Krishnamurti, T., and Loewenstein, G. (2008). Mispredicting distress following romantic breakup. <em>Journal of Experimental Social Psychology</em>, 44(3), 800 to 807.</li>
+          <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
+          <li>Sbarra, D. A., and Emery, R. E. (2005). The emotional sequelae of nonmarital relationship dissolution. <em>Personal Relationships</em>, 12(2), 213 to 232.</li>
+        </ul>
+      </div>
+
+      <aside class="mt-12 flex gap-4 rounded-[1.25rem] border border-[#f49aa7]/25 bg-[#f49aa7]/[0.06] p-5 text-sm leading-relaxed text-ink-soft">
+        <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#f49aa7]" aria-hidden="true"></span>
+        <span>
+          This calculator is not a substitute for professional help. If you feel unsafe, or you're struggling to get
+          through the day, visit{" "}
+          <a href="https://findahelpline.com" target="_blank" rel="noopener noreferrer" class="text-[#f49aa7] underline underline-offset-4">findahelpline.com</a>{" "}
+          to reach a local helpline.
+        </span>
+      </aside>
+    </div>
+  </main>
+  <MoreTools current="/tools/how-long-to-get-over-a-breakup/" />
+  <Footer />
+</Base>
+
+<script>
+  type Umami = { track: (event: string, data?: Record<string, string>) => void };
+  const form = document.getElementById("calc-form") as HTMLFormElement;
+  const steps = [...form.querySelectorAll<HTMLFieldSetElement>("fieldset[data-step]")];
+  const count = document.getElementById("calc-count")!;
+  const bar = document.getElementById("calc-bar")!;
+  const back = document.getElementById("calc-back")!;
+  const result = document.getElementById("result")!;
+  const $ = (id: string) => document.getElementById(id)!;
+  let current = 0;
+
+  const slowText: Record<string, string> = {
+    contact: "Talking to them keeps the hope and the hurt going. Fewer messages, or none, is the biggest change you can make.",
+    shared: "You can't fully cut contact, so keep it to logistics: one channel, short messages, no small talk.",
+    checking: "Checking their profiles restarts the pull every time. Mute or unfollow them, even just for 30 days.",
+    shock: "A breakup you didn't see coming takes longer to make sense of. That's normal, not a sign you're stuck.",
+    support: "You're having a really hard time. Please talk to someone you trust, or a doctor or counselor, this week.",
+  };
+
+  function span(weeks: number) {
+    if (weeks < 8) return `${Math.max(1, Math.round(weeks))} weeks`;
+    if (weeks < 52) return `${Math.round(weeks / 4.345)} months`;
+    const years = weeks / 52;
+    return years < 1.25 ? "about a year" : `${Math.round(years * 2) / 2} years`;
+  }
+
+  function show(index: number) {
+    current = index;
+    steps.forEach((step, i) => (step.hidden = i !== index));
+    result.hidden = true;
+    form.hidden = false;
+    count.textContent = `Question ${index + 1} of ${steps.length}`;
+    bar.style.width = `${((index + 1) / steps.length) * 100}%`;
+    back.hidden = index === 0;
+  }
+
+  function finish() {
+    const checked = [...form.querySelectorAll<HTMLInputElement>("input:checked")];
+    const pick = (id: string) => checked.find((i) => i.name === id)!;
+    const min = Number(pick("length").dataset.min);
+    const add = checked.reduce((sum, i) => sum + Number(i.dataset.add ?? 0), 0);
+    const max = Number(pick("length").dataset.max) + add;
+    const since = Number(pick("since").dataset.weeks);
+    const slows = [...new Set(checked.map((i) => i.dataset.slow).filter(Boolean) as string[])];
+
+    let stage: string;
+    if (since === 0) stage = "You're in the first days, the hardest part. Just get through each one.";
+    else if (since < 6) stage = "You're in the craving weeks. The pull to reach out is strongest now and eases after the first month.";
+    else if (since < 13) stage = "You're in the up-and-down months. More normal hours each day, with bad days that still hit hard.";
+    else if (since < 26) stage = "You're past the sharpest part. They're on your mind sometimes, not all the time.";
+    else stage = "You're more than six months out. If it still hurts every day, that's worth talking to someone about.";
+
+    let text: string;
+    const left = max - since;
+    if (since >= max) text = "By the usual range you'd expect to feel a shift by now. If you don't, look at what is slowing it down below. Often it's contact, checking, or carrying this alone.";
+    else if (since >= min) text = `You're inside the common range. For many people in your situation, things feel noticeably lighter within the next ${span(left)}.`;
+    else text = `Most people in your situation feel a real shift somewhere between ${span(min)} and ${span(max)} after the breakup. You're ${since === 0 ? "at the very start" : `about ${span(since)} in`}.`;
+
+    $("r-title").textContent = `${span(min)} to ${span(max)}`;
+    $("r-stage").textContent = stage;
+    $("r-text").textContent = text;
+    $("r-slow").replaceChildren(
+      ...slows.map((s) => {
+        const li = document.createElement("li");
+        li.textContent = `• ${slowText[s]}`;
+        return li;
+      }),
+    );
+    $("r-slow-wrap").hidden = slows.length === 0;
+    form.hidden = true;
+    back.hidden = true;
+    count.textContent = "Your result";
+    bar.style.width = "100%";
+    result.hidden = false;
+    $("calc").scrollIntoView({ behavior: "smooth", block: "start" });
+    (window as unknown as { umami?: Umami }).umami?.track("Tool Completed", {
+      tool: "how-long-to-get-over-a-breakup",
+      result: pick("length").value,
+    });
+  }
+
+  form.addEventListener("change", () => {
+    window.setTimeout(() => (current < steps.length - 1 ? show(current + 1) : finish()), 220);
+  });
+  back.addEventListener("click", () => show(Math.max(0, current - 1)));
+  $("restart").addEventListener("click", () => {
+    form.reset();
+    show(0);
+  });
+</script>
+
+<style>
+  .calc-option:has(input:checked) {
+    border-color: rgba(164, 139, 247, 0.55);
+    color: var(--ink);
+  }
+  .calc-option:has(input:focus-visible) {
+    outline: 2px solid var(--lavender-hex);
+    outline-offset: 2px;
+  }
+</style>

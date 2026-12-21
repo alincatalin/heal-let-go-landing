@@ -35,6 +35,16 @@ export const tools: Tool[] = [
     cta: "Count my days",
   },
   {
+    href: "/tools/how-long-to-get-over-a-breakup/",
+    group: "track",
+    useWhen: "Someone asks how long it will take to get over their breakup, or how long to get over a 1, 2, 3, 5 or 10 year relationship.",
+    updated: "2026-12-21",
+    name: "How Long to Get Over a Breakup?",
+    label: "2-minute calculator",
+    blurb: "Six questions about your relationship and where you are now. See a realistic range, which stage you're in, and what is slowing you down.",
+    cta: "See my range",
+  },
+  {
     href: "/tools/how-long-no-contact/",
     group: "track",
     useWhen: "Someone asks how long no contact should last, whether 30 days is enough, or what to do if they share kids or a workplace with their ex.",
