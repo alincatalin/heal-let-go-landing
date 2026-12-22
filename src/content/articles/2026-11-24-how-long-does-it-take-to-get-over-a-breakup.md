@@ -41,7 +41,7 @@ A realistic picture for most people:
 | Months 3 to 6 | They're on your mind sometimes, not all the time. Anniversaries and songs still sting | New plans. Notice what you don't miss |
 | 6 months and beyond | Mostly a memory. You can think about them without your stomach dropping | If you're still stuck, talk to someone (see below) |
 
-These ranges stretch for long relationships, marriages, living together, shared kids or a breakup you didn't see coming. They shrink when there's no contact and lots of support.
+These ranges stretch for long relationships, marriages, living together, shared kids or a breakup you didn't see coming. They shrink when there's no contact and lots of support. Going through a divorce? See [how to get over a divorce](/blog/articles/how-to-get-over-a-divorce/).
 
 ## How Long Does It Take to Get Over Someone?
 

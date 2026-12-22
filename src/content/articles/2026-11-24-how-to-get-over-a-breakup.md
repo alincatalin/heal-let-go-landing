@@ -144,6 +144,8 @@ If you're worried you're the one who made a mistake, give it time before you act
 
 There's no fixed number, but it's usually shorter than it feels. In one study, distress after a breakup fell steadily over ten weeks and was lower than people predicted it would be ([Eastwick et al., 2008](https://doi.org/10.1016/j.jesp.2007.07.001)). Our [breakup recovery timeline](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/) goes week by week, and the [7 stages of a breakup](/blog/articles/7-stages-of-breakup/) explains why it doesn't feel like a straight line.
 
+If it was a marriage, the practical ties (a home, money, kids) usually make it take longer. Here's [how to get over a divorce](/blog/articles/how-to-get-over-a-divorce/).
+
 If you're not functioning after a few weeks (not sleeping, not eating, not working, or feeling hopeless), talk to a doctor or therapist. If you have any thoughts of harming yourself, contact a crisis line now: [findahelpline.com](https://findahelpline.com) lists one for your country, and in the US you can call or text 988.
 
 ## FAQ: How to Get Over a Breakup
