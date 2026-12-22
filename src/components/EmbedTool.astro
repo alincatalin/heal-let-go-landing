@@ -1,0 +1,48 @@
+---
+// "Add this tool to your site" box: an iframe snippet (embed mode hides site chrome) plus a credit link.
+import { tools } from "../lib/tools";
+
+interface Props {
+  current: string; // href of the tool, e.g. /tools/unsent-text/
+}
+const { current } = Astro.props;
+const tool = tools.find((t) => t.href === current);
+const name = tool?.name ?? "Free breakup tool";
+const url = `https://tryheal.app${current}`;
+const snippet = `<iframe src="${url}?embed=1&utm_source=embed&utm_medium=referral" title="${name} by Heal" width="100%" height="760" style="border:0;border-radius:16px;max-width:720px" loading="lazy"></iframe>
+<p>Free tool: <a href="${url}">${name}</a> by Heal</p>`;
+---
+
+<section class="site-chrome mx-auto max-w-3xl px-4 pb-12 sm:px-6" aria-labelledby="embed-tool-heading">
+  <div class="rounded-3xl border border-hairline bg-surface-1/40 p-6">
+    <h2 id="embed-tool-heading" class="text-2xl">Add this tool to your site</h2>
+    <p class="mt-2 text-ink-soft">
+      Free for blogs, therapists, coaches and communities. Copy the code below: the tool runs inside your page, with a small credit to Heal.
+    </p>
+    <textarea
+      class="embed-code mt-4 w-full rounded-2xl border border-hairline bg-night p-3 font-mono text-sm text-ink-soft"
+      rows="6"
+      readonly
+      aria-label={`Embed code for ${name}`}>{snippet}</textarea>
+    <button type="button" class="embed-copy mt-3 rounded-full border border-hairline px-4 py-2 text-sm text-ink hover:border-lavender">
+      Copy embed code
+    </button>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>(".embed-copy").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const area = btn.parentElement?.querySelector<HTMLTextAreaElement>(".embed-code");
+      if (!area) return;
+      try {
+        await navigator.clipboard.writeText(area.value);
+      } catch {
+        area.select();
+        document.execCommand("copy");
+      }
+      btn.textContent = "Copied";
+      setTimeout(() => (btn.textContent = "Copy embed code"), 2000);
+    });
+  });
+</script>

@@ -488,3 +488,16 @@ summary::-webkit-details-marker {
   border-color: rgba(164, 139, 247, 0.55);
   box-shadow: var(--elev-2), inset 0 0 0 1px rgba(164, 139, 247, 0.35), 0 24px 60px -30px rgba(109, 59, 216, 0.6);
 }
+
+/* Embed mode (?embed=1): a tool inside another site's iframe. */
+.embed-credit { display: none; }
+html.embed .site-chrome { display: none !important; }
+html.embed .embed-credit {
+  display: block;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--hairline);
+}
+html.embed .embed-credit a { color: var(--lavender-hex); text-decoration: underline; text-underline-offset: 3px; }

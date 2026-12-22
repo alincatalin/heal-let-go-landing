@@ -73,10 +73,18 @@ const imageUrl = new URL(image, Astro.site);
     {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
 
     <script is:inline>document.documentElement.classList.add("js");</script>
+    <script is:inline>
+      // ?embed=1: tool shown inside another site's iframe. Hide site chrome, open links outside the frame.
+      if (new URLSearchParams(location.search).get("embed") === "1") {
+        document.documentElement.classList.add("embed");
+        var b = document.createElement("base"); b.target = "_blank"; document.head.appendChild(b);
+      }
+    </script>
     <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="7154e013-7126-49fd-bee9-b2a9e1b2cfaa"></script>
   </head>
   <body class="min-h-screen bg-night text-ink font-sans" data-store-source={storeSource} data-store-campaign={storeCampaign} data-store-page={storePage}>
     <slot />
+    <p class="embed-credit">Free tool by <a href="https://tryheal.app/?utm_source=embed&utm_medium=referral" target="_blank" rel="noopener">Heal</a>, the app you open instead of texting your ex.</p>
     <script>
       import { tagStoreLinks } from "../lib/store";
       import { trackStoreClicks } from "../lib/analytics";
