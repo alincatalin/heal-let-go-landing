@@ -1,14 +1,14 @@
 ---
-title: "What Is Limerence? Meaning, Signs and How It Ends"
+title: "Limerence Meaning: What It Is, Signs, Stages and How It Ends"
 slug: "what-is-limerence"
 date: "2026-10-22"
-updated: "2026-10-28"
+updated: "2026-12-22"
 category: "Breakup Terms"
 readTime: "7 min"
-excerpt: "Limerence meaning, in plain words: an involuntary, all-consuming longing for one person. The signs, what causes it, how it differs from love, and how it ends."
+excerpt: "Limerence meaning in plain words: an involuntary, all-consuming longing for one person. Signs, the 3 stages, how it differs from love and infatuation, and how it ends."
 author: "Heal Team"
-keywords: "what is limerence, limerence, limerence meaning, limerence vs love, signs of limerence, limerence after breakup, how to get over limerence, limerent object, limerence definition, limerence symptoms, what causes limerence, how long does limerence last, signs limerence is fading"
-answer: "Limerence is an involuntary, consuming longing for one person. You think about them constantly, you badly need them to feel the same, and your mood rises and falls with every sign that they might. Psychologist Dorothy Tennov coined the word in her 1979 book Love and Limerence. It feels like love, but it runs on uncertainty."
+keywords: "limerence meaning, limerence, what is limerence, define limerence, limerance, limerence definition psychology, stages of limerence, limerence vs infatuation, limerence vs love, signs of limerence, limerence after breakup, how to get over limerence, limerent object, limerence definition, limerence symptoms, what causes limerence, how long does limerence last, signs limerence is fading"
+answer: "Limerence means an involuntary, consuming longing for one person. You think about them constantly, badly need them to feel the same, and your mood rises and falls with every sign that they might. Psychologist Dorothy Tennov coined the word in 1979. It feels like love, but it runs on uncertainty and usually fades once hope does."
 term: "Limerence"
 cluster: "getting-over"
 cta:
@@ -25,7 +25,7 @@ If you've ever reread one text from him forty times trying to decode a full stop
 
 ## What Does Limerence Mean?
 
-**Limerence** (noun, pronounced LIM-er-ence) is a state of intense, often involuntary romantic attachment to one person, usually someone who doesn't clearly return the feelings. It comes with constant thoughts about them and a mood that depends on their response. Someone in that state is **limerent**.
+**Limerence** (noun, pronounced LIM-er-ence) is a state of intense, often involuntary romantic attachment to one person, usually someone who doesn't clearly return the feelings. It comes with constant thoughts about them and a mood that depends on their response. Someone in that state is **limerent**. It's sometimes misspelled "limerance," but the dictionary spelling ends in -ence.
 
 Merriam-Webster gives two senses: the euphoric feeling when you first fall for someone, and "a state of intense often involuntary romantic attachment to a person who does not reciprocate the feelings and that is often characterized by excessive preoccupation and obsessive behaviors" ([Merriam-Webster](https://www.merriam-webster.com/dictionary/limerence)). This page is about the second one, the kind that keeps you up at night.
 
@@ -58,6 +58,18 @@ There's no single cause, and it can happen to anyone. Tennov found that some peo
 
 Some things seem to make people more prone to it. Researchers have linked limerence with anxiety, depression and an anxious attachment style, and with earlier experiences of abandonment or trauma ([Psychology Today](https://www.psychologytoday.com/us/basics/limerence)). Those are links, not proof that one causes the other. If you recognize the anxious pattern, read [anxious attachment after a breakup](/blog/articles/anxious-attachment-breakup/).
 
+## What Are the Stages of Limerence?
+
+Most descriptions follow the course Tennov observed, in three stages ([Cleveland Clinic](https://health.clevelandclinic.org/limerence)):
+
+| Stage | What happens | What it feels like |
+| --- | --- | --- |
+| 1. Infatuation | You sense a connection, real or imagined, and start fantasizing | Like love at first sight |
+| 2. Crystallization | The feeling peaks. You rearrange routines around them and decode everything | Consuming. Your own needs slide |
+| 3. Deterioration | Hope runs out or the relationship proves impossible, and the attachment breaks down | Sadness, anger or resentment, then relief |
+
+A breakup often traps people in stage 2: there's just enough contact, or just enough memory, to keep decoding. Stage 3 starts when the hints stop coming. How long it all takes varies a lot, from weeks to years.
+
 ## How Is Limerence Different From Love?
 
 They overlap, and limerence is often how love starts. The difference is what each needs to keep going.
@@ -75,6 +87,19 @@ Limerence needs doubt. Once you're sure, either way, it usually cools. And it's 
 | How it feels day to day | Highs and crashes | Mostly calm |
 
 A quick check: if he texted you right now, would you feel calm or high? Calm leans toward love.
+
+## Limerence vs Infatuation vs a Crush
+
+These words overlap, and none of them is a clinical diagnosis. The difference is mostly in how much control you have and what keeps it going.
+
+| | Crush | Infatuation | Limerence |
+| --- | --- | --- | --- |
+| How strong | Pleasant, light | Intense, exciting | Consuming, often painful |
+| How voluntary | You can think about something else | Mostly | Not really. Thoughts intrude |
+| What feeds it | Attraction | Novelty | Uncertainty about whether they feel it too |
+| How it usually ends | Fades on its own | Fades as you get to know them | Fades when hope runs out, or turns into love if returned |
+
+Infatuation is also the name of limerence's first stage, which is why the two get confused. Limerence is what infatuation can become when the answer stays unclear.
 
 ## Why Does Limerence Make a Breakup Feel Unbearable?
 
@@ -139,6 +164,12 @@ Yes. A breakup adds the uncertainty it feeds on, so it often gets stronger after
 **How do I stop limerence after a breakup?**
 Take away what feeds it. Stop texting, stop checking their profile and stop asking friends about them, so there's nothing left to decode. Writing down a few real things that didn't work helps when your mind replays only the good parts. More techniques in [how to stop loving someone](/blog/articles/how-to-stop-loving-someone/).
 
+**What are the 3 stages of limerence?**
+Infatuation, crystallization and deterioration. You first sense a connection, then the feeling peaks and takes over your routines, and finally it breaks down when hope runs out or the relationship proves impossible.
+
+**What's the difference between limerence and infatuation?**
+Infatuation is intense early attraction that usually fades as you get to know someone. Limerence is more involuntary and depends on uncertainty: it keeps going while you can't tell if they feel the same, and it fades once you know.
+
 **What is a limerent object?**
 It's Tennov's term for the person you feel limerence for, the one your thoughts and moods revolve around.
 
@@ -150,5 +181,6 @@ No. It isn't in the DSM, the manual used to diagnose mental disorders, and Tenno
 - Tennov, D. (1979). *Love and Limerence: The Experience of Being in Love*. New York: Stein and Day.
 - Willmott, L., and Bentley, E. (2015). Exploring the lived-experience of limerence: A journey toward authenticity. *The Qualitative Report*, 20(1), 20 to 38.
 - Fisher, H. E., Brown, L. L., Aron, A., Strong, G., and Mashek, D. (2010). Reward, addiction, and emotion regulation systems associated with rejection in love. *Journal of Neurophysiology*, 104(1), 51 to 60.
+- Cleveland Clinic. "Limerence: What It Is and How To Get Over It." Health Essentials, accessed December 2026.
 - Merriam-Webster. "Limerence." Merriam-Webster.com Dictionary, accessed October 2026.
 - Psychology Today. "Limerence." Psychology Today Basics, accessed October 2026.
