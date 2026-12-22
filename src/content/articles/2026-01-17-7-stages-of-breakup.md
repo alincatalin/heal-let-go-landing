@@ -1,16 +1,16 @@
 ---
-title: "The 7 Stages of a Breakup and What Each One Is For"
+title: "Stages of a Breakup: The 7 Stages and How Long Each Lasts"
 slug: "7-stages-of-breakup"
 date: "2026-01-17"
 category: "Breakup Healing"
 readTime: "14 min"
-excerpt: "The 7 stages of a breakup, from shock to acceptance: what each one feels like, why they don't come in order, and how long getting over a breakup takes."
-answer: "The 7 stages of a breakup are shock, denial, bargaining, anger, depression, testing and acceptance. They're a vocabulary for what you feel, not a fixed order: most people move back and forth or feel several in one day. There's no fixed timeline, but many people feel a real shift after the first month or two."
+excerpt: "The stages of a breakup, from shock to acceptance: what each of the 7 feels like, how long each one lasts, how they relate to the 5 stages of grief, and what helps."
+answer: "The stages of a breakup are usually described as seven: shock, denial, bargaining, anger, depression, testing and acceptance. Shock and denial tend to last days to weeks, bargaining and sadness weeks to months. They don't come in a fixed order; most people move back and forth. Many feel a real shift within one to three months."
 author: "Heal Team"
-keywords: "7 stages of a breakup, 7 stages of a break up, stages of getting over a break up, breakup stages timeline, stages of heartbreak, breakup grief stages, stages of breakup recovery, stages of moving on"
+keywords: "stages of a breakup, stages of breakup, break up stages, breakup stages, stages after a breakup, phases of a breakup, how long do the stages of a breakup last, 5 stages of a breakup, 7 stages of a breakup, 7 stages of a break up, stages of getting over a break up, breakup stages timeline, stages of heartbreak, breakup grief stages, stages of breakup recovery, stages of moving on"
 cluster: "getting-over"
 pillar: true
-updated: "2026-10-28"
+updated: "2026-12-22"
 cta:
   title: "Support for whichever stage you're in"
   text: "An AI coach to talk to, a journal for what you can't say out loud, and a no-contact count that shows progress you can't feel yet."
@@ -21,31 +21,49 @@ appBox:
   button: "Talk to the coach"
 ---
 
-*A brutally honest timeline of heartbreak, and why you're not broken, you're in stage 3*
+No breakup follows a neat roadmap, and nobody can tell you the day you'll feel normal again. What you can have is a map of the states most people pass through, so a bad day at week six stops feeling like failure.
 
----
+## What Are the Stages of a Breakup?
 
-If you're anything like most people going through a breakup, you're probably looking for a neat little roadmap that tells you exactly how long this will take and when you'll feel normal again.
+**The stages of a breakup are shock, denial, bargaining, anger, depression, testing and acceptance.** They grew out of Elisabeth Kübler-Ross's five stages of grief (denial, anger, bargaining, depression, acceptance), with shock and testing added because they show up so often after a breakup. They describe what you feel, not a schedule you have to follow.
 
-I'm not going to give you that.
+| Stage | What it feels like | What it's doing | What helps |
+| --- | --- | --- | --- |
+| 1. Shock | Numb, unreal, going through the motions | Protecting you from taking it all in at once | Basics: eat, sleep, one person who knows |
+| 2. Denial | "Maybe they'll text", "maybe it's a break" | Easing you into the loss step by step | Mute the chat so you stop waiting |
+| 3. Bargaining | Endless "what if" and replaying | Looking for control | Write the text, [don't send it](/tools/unsent-text/) |
+| 4. Anger | Furious at them, yourself, everyone | Giving you energy and distance | Move your body; vent somewhere private |
+| 5. Depression | Heavy, flat sadness | Doing the actual grieving | Let it come; keep small routines |
+| 6. Testing | Good moments, then guilt | Rebuilding who you are without them | Try new things, without judging the bad days |
+| 7. Acceptance | Peace more than happiness | Folding it into your story | Notice how far you've come |
 
-Because that's not how healing works. And pretending it does is why so many people feel like failures when they're still crying at week six, or when they have a "bad day" after having three good ones in a row.
+The order is loose. Most people move back and forth between these, and some feel three in one afternoon.
 
-What I will give you is something more useful: a framework for understanding what's actually happening in your mind, why you feel the way you do, and how to stop pathologizing a process that is completely, ruthlessly normal.
+## How Long Does Each Stage of a Breakup Last?
 
-This will be comprehensive.
+There's no clock, but the early states are usually short and the middle ones longer. These are typical ranges, not rules:
+
+| Stage | Typical length | Often comes back when |
+| --- | --- | --- |
+| Shock | Hours to days | The breakup was sudden |
+| Denial | Days to a few weeks | You're still in contact or waiting for a text |
+| Bargaining | Weeks, and it recurs | Something reminds you of them |
+| Anger | Days to months, often alternating with sadness | You learn something new about the breakup |
+| Depression (grief) | Weeks to months | Anniversaries, holidays, nights |
+| Testing | Months, overlapping with acceptance | You try something new and feel guilty |
+| Acceptance | Becomes your baseline | Rarely gone for long once it settles |
+
+Research on grief after a death, which inspired these stages, found the feelings overlap rather than queue up. In a study of 233 bereaved adults, acceptance was the most common feeling from the first month on; disbelief was highest at first, and yearning, anger and depression peaked within the first six months, then eased ([Maciejewski et al., 2007](https://doi.org/10.1001/jama.297.7.716)). After a breakup, sadness also drops most in the first weeks ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)). For a week-by-week picture by relationship length, see [how long it takes to get over a breakup](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/).
+
+## Are There 5 or 7 Stages of a Breakup?
+
+Both are used. The 5 stages come from grief after a death. Breakups add two that grief models leave out: **shock**, because the end is often sudden and you still see the person exist, and **testing**, the trial-and-error phase of building a life without them. If an article lists five, it has folded shock into denial and testing into acceptance.
 
 If you want a practical plan rather than a map, start with [how to get over him: a plan for the first 30 days](/blog/articles/how-to-get-over-him/).
 
-This isn't one of those articles you skim and forget.
-
-This is something you'll want to come back to when you're convinced you're going crazy, because you're not. You're just in stage 4. Or stage 2. Or oscillating between five of them in a single afternoon.
-
-Let's begin.
-
 ---
 
-## I – The stages aren't stages. They're states.
+## Why the Stages of a Breakup Don't Come in Order
 
 Here's the first thing you need to understand, because it will save you a lot of unnecessary suffering:
 
@@ -65,7 +83,7 @@ Nothing is wrong with you. You're just moving through states, not stages. And on
 
 ---
 
-## II – Why your brain is doing this to you
+## Why a Breakup Hurts Like Withdrawal
 
 Before we get into the stages themselves, you need to understand what's happening neurologically. Because this isn't just "sadness." This is your brain going through a legitimate crisis.
 
@@ -83,9 +101,7 @@ Understanding this doesn't make the pain go away. But it does help you stop aski
 
 ---
 
-## III – The 7 stages (and what each one is actually for)
-
-Now let's talk about the stages themselves.
+## The 7 Stages of a Breakup, One by One
 
 I'm going to frame these differently than you've probably seen before. Instead of just describing what each stage feels like, I want to tell you what each stage is *doing*—what function it serves in the larger process of reorganizing your identity after loss.
 
@@ -93,19 +109,6 @@ Because that's what a breakup actually is: an identity crisis. In three studies,
 
 Each stage is part of that restructuring. They're not obstacles to healing. They *are* the healing.
 
-### The 7 stages of a breakup at a glance
-
-| Stage | What it feels like | What it's doing | What helps |
-| --- | --- | --- | --- |
-| 1. Shock | Numb, unreal, going through the motions | Protecting you from taking it all in at once | Basics: eat, sleep, one person who knows |
-| 2. Denial | "Maybe they'll text", "maybe it's a break" | Easing you into the loss step by step | Mute the chat so you stop waiting |
-| 3. Bargaining | Endless "what if" and replaying | Looking for control | Write the text, [don't send it](/tools/unsent-text/) |
-| 4. Anger | Furious at them, yourself, everyone | Giving you energy and distance | Move your body; vent somewhere private |
-| 5. Depression | Heavy, flat sadness | Doing the actual grieving | Let it come; keep small routines |
-| 6. Testing | Good moments, then guilt | Rebuilding who you are without them | Try new things, without judging the bad days |
-| 7. Acceptance | Peace more than happiness | Folding it into your story | Notice how far you've come |
-
-The order is loose. Most people move back and forth between these, and some feel three in one afternoon.
 
 ---
 
@@ -217,7 +220,7 @@ You don't reach acceptance and stay there permanently. You'll have days where yo
 
 ---
 
-## After acceptance: rebuilding a life that's yours
+## After Acceptance: Rebuilding a Life That's Yours
 
 Acceptance isn't the end of the story. What tends to come after it is quieter, and easy to miss while it's happening.
 
@@ -229,7 +232,7 @@ Acceptance isn't the end of the story. What tends to come after it is quieter, a
 
 ---
 
-## IV – Why you're not following the map (and why that's fine)
+## Signs You're Stuck in a Stage (and Signs You're Moving)
 
 Now that you know the stages, let me tell you why your experience probably doesn't match them.
 
@@ -263,7 +266,7 @@ If you're moving, even slowly, you're healing. Trust the process.
 
 ---
 
-## V – How to actually use this framework
+## How to Use the Stages to Feel Better
 
 Knowing the stages is nice. But what do you *do* with this information?
 
@@ -289,7 +292,7 @@ This is what we built Heal for—not to rush you through the stages, but to give
 
 ---
 
-## VI – The stage you're probably in right now
+## The Stage You're Probably in Right Now
 
 If you're reading this article, you're probably in one of the middle stages—bargaining, anger, or depression.
 
@@ -318,6 +321,12 @@ Rarely. Most people move back and forth, feel several stages in one day, or skip
 **How long does it take to get over a breakup?**
 There's no fixed timeline. Many people feel a real shift after the first month or two, but it depends on the length of the relationship, how it ended, and the support you have. In one study that followed young adults daily after a breakup, sadness dropped most in the first weeks ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)). For a week-by-week picture and what speeds it up, see [how long it takes to get over a breakup](/blog/articles/how-long-does-it-take-to-get-over-a-breakup/).
 
+**How long do the stages of a breakup last?**
+Shock usually lasts hours to days and denial days to a few weeks. Bargaining, anger and sadness can come and go for weeks to months. Many people feel a real shift within one to three months, and acceptance becomes the baseline after that, with setbacks around anniversaries.
+
+**What are the 5 stages of a breakup?**
+Denial, anger, bargaining, depression and acceptance, borrowed from Kübler-Ross's stages of grief. The 7-stage version adds shock at the start and testing before acceptance, because both are common after a breakup.
+
 **What are the stages of moving on?**
 The same seven, seen from the far end: shock, denial, bargaining, anger, depression, testing and acceptance. Moving on usually shows up in testing and acceptance, when you start building a life that isn't organized around them.
 
@@ -329,9 +338,17 @@ If you can't eat, sleep or function, if the low mood isn't lifting at all, or if
 
 ---
 
-> **Not sure what stage you're in?** Heal's guided check-ins help you understand where you are in the process—and give you the right support for exactly that moment. Not generic advice. Actual tools for what you're facing today.
->
+> **Not sure what stage you're in?** Talk it through with Heal's AI coach, at 2am if you need to. Say what you'd say to them, and nothing ever reaches them.
 
+
+## Sources
+
+- Fisher, H. E., Brown, L. L., Aron, A., Strong, G., and Mashek, D. (2010). Reward, addiction, and emotion regulation systems associated with rejection in love. *Journal of Neurophysiology*, 104(1), 51 to 60. [doi:10.1152/jn.00784.2009](https://doi.org/10.1152/jn.00784.2009)
+- Kross, E., Berman, M. G., Mischel, W., Smith, E. E., and Wager, T. D. (2011). Social rejection shares somatosensory representations with physical pain. *PNAS*, 108(15), 6270 to 6275. [doi:10.1073/pnas.1102693108](https://doi.org/10.1073/pnas.1102693108)
+- Kübler-Ross, E. (1969). *On Death and Dying*. Macmillan.
+- Maciejewski, P. K., Zhang, B., Block, S. D., and Prigerson, H. G. (2007). An empirical examination of the stage theory of grief. *JAMA*, 297(7), 716 to 723. [doi:10.1001/jama.297.7.716](https://doi.org/10.1001/jama.297.7.716)
+- Sbarra, D. A., and Emery, R. E. (2005). The emotional sequelae of nonmarital relationship dissolution. *Personal Relationships*, 12(2), 213 to 232. [doi:10.1111/j.1350-4126.2005.00112.x](https://doi.org/10.1111/j.1350-4126.2005.00112.x)
+- Slotter, E. B., Gardner, W. L., and Finkel, E. J. (2010). Who am I without you? The influence of romantic breakup on the self-concept. *Personality and Social Psychology Bulletin*, 36(2), 147 to 160. [doi:10.1177/0146167209352250](https://doi.org/10.1177/0146167209352250)
 
 ---
 
