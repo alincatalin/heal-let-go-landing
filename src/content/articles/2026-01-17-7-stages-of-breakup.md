@@ -59,6 +59,8 @@ Research on grief after a death, which inspired these stages, found the feelings
 
 Both are used. The 5 stages come from grief after a death. Breakups add two that grief models leave out: **shock**, because the end is often sudden and you still see the person exist, and **testing**, the trial-and-error phase of building a life without them. If an article lists five, it has folded shock into denial and testing into acceptance.
 
+Going through a divorce? The same stages apply, with a few differences for the person who left and the person who was left: see the [stages of divorce](/blog/articles/stages-of-divorce/).
+
 If you want a practical plan rather than a map, start with [how to get over him: a plan for the first 30 days](/blog/articles/how-to-get-over-him/).
 
 ---
