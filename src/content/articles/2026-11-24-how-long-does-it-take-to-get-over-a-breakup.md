@@ -2,13 +2,13 @@
 title: "How Long Does It Take to Get Over a Breakup? (By Length)"
 slug: "how-long-does-it-take-to-get-over-a-breakup"
 date: "2026-11-24"
-updated: "2026-12-21"
+updated: "2026-12-22"
 category: "Breakup Healing"
 readTime: "10 min"
-excerpt: "How long it takes to get over a breakup, week by week and by relationship length (1, 2, 3, 5 or 10 years): what research shows and what slows healing down."
-answer: "There's no fixed number, but it's usually shorter than it feels. In one study that tracked students after a breakup, distress fell steadily over the first ten weeks and was lower than they had predicted. Many people feel a real shift within one to three months. Contact with your ex, checking their profiles and replaying it all slow it down."
+excerpt: "How long it takes to get over a breakup or someone you loved: a week-by-week timeline, ranges by relationship length (months to 10+ years) and what slows it down."
+answer: "Most people feel a real shift within one to three months, and the worst is usually the first few weeks. Long relationships and marriages often take six months to a year or more. In one study, distress after a breakup fell steadily over ten weeks. Staying in contact and checking their profiles slow it down."
 author: "Heal Team"
-keywords: "how long does it take to get over a breakup, how long to get over a breakup, how long does it take to get over a 2 year relationship, how long to get over a 1 year relationship, how long to get over a 3 year relationship, how long to get over a 5 year relationship, how long to get over a 10 year relationship, how long does it take to get over someone, how long does it take to get over an ex, breakup recovery timeline, how long does a breakup hurt, how long should it take to get over a breakup, when will I stop hurting after a breakup"
+keywords: "how long does it take to get over a breakup, how long to get over a breakup, how long does it take to get over someone, how long does it take to get over a relationship, how long does it take to move on from a breakup, how long does it take to heal from a breakup, average time to get over a breakup, breakup timeline, how long does it take to get over a 2 year relationship, how long to get over a 1 year relationship, how long to get over a 3 year relationship, how long to get over a 5 year relationship, how long to get over a 10 year relationship, how long does it take to get over someone, how long does it take to get over an ex, breakup recovery timeline, how long does a breakup hurt, how long should it take to get over a breakup, when will I stop hurting after a breakup"
 cluster: "getting-over"
 tool: "how-long-to-get-over-a-breakup"
 cta:
@@ -43,6 +43,20 @@ A realistic picture for most people:
 
 These ranges stretch for long relationships, marriages, living together, shared kids or a breakup you didn't see coming. They shrink when there's no contact and lots of support.
 
+## How Long Does It Take to Get Over Someone?
+
+**About as long as it takes to stop hoping, not as long as you knew them.** Getting over someone is mostly about the pull fading: the urge to check their profile, the replaying, the "what if." That pull is strongest in the first weeks, because rejection activates the same reward and craving systems in the brain that are linked to addiction ([Fisher et al., 2010](https://doi.org/10.1152/jn.00784.2009)). Cravings fade when they stop being fed, which is why distance speeds things up more than time alone.
+
+| Who you're getting over | What keeps it going | Where to start |
+| --- | --- | --- |
+| An ex you were with for years | Routines, a shared life, a future you'd planned | The by-length ranges below |
+| Someone you truly loved who left | Hope that they'll come back | [Will my ex come back?](/blog/articles/will-my-ex-come-back/) |
+| Someone you never dated | The story you built in your head | [Getting over someone you never dated](/blog/articles/how-to-get-over-someone-you-never-dated/) |
+| A situationship | Mixed signals and no clear ending | [Getting over a situationship](/blog/articles/how-to-get-over-a-situationship/) |
+| Someone you still see every day | Contact you can't avoid | [No contact with a coworker](/blog/articles/no-contact-with-coworker/) |
+
+If you want a personal estimate, our free [how long to get over a breakup calculator](/tools/how-long-to-get-over-a-breakup/) weighs your relationship length, how long ago it ended and what you're doing now.
+
 <div class="not-prose my-5"><a href="/tools/new-year-reset/#reset-weeks" class="btn btn-primary" data-tool-cta="after-recovery-timeline">Find your next step</a></div>
 
 ## Is There a Rule, Like Half the Length of the Relationship?
@@ -64,16 +78,14 @@ No study gives a number of months per year together, so treat these as typical r
 
 | How long you were together | What usually takes the time | A common range to feel a real shift | What helps most at this length |
 | --- | --- | --- | --- |
-| Under 6 months, or a situationship | The hope of what it could have been | A few weeks to a couple of months | Grieve the hope as well as the person. See [getting over a situationship](/blog/articles/how-to-get-over-a-situationship/) |
-| About 1 year | Daily habits: who you text, weekend plans | A few weeks to a few months | No contact and filling evenings |
+| 1 to 5 months, or a situationship | The hope of what it could have been | A few weeks to a couple of months | Grieve the hope as well as the person. See [getting over a situationship](/blog/articles/how-to-get-over-a-situationship/) |
+| 6 months to 1 year | Daily habits: who you text, weekend plans | A few weeks to a few months | No contact and filling evenings |
 | 2 to 3 years | Shared friends, routines, the first round of "firsts" without them | A few months, with dates that sting for longer | Plan the first birthday, holiday and anniversary ahead |
-| 5 years | A shared home, finances, pets, a future you'd planned | Several months, often up to a year before dates stop hurting | Sort logistics in one go, then step back |
+| 4 to 6 years | A shared home, finances, pets, a future you'd planned | Several months, often up to a year before dates stop hurting | Sort logistics in one go, then step back |
+| 7 to 9 years | Most of your adult routines, joint friends, often family ties | Six months to a year or more | Make new routines on purpose, one at a time |
 | 10 years or more, or a marriage | Your identity as part of "us", family, sometimes kids | Often a year or more before life feels rebuilt | Rebuild who you are; see [getting over a long-term relationship](/blog/articles/how-to-get-over-a-long-term-relationship/) |
 
-Two things move these ranges more than the number of years:
-
-- **Contact.** A two-year relationship with weekly "just checking in" texts can take longer to get over than a five-year one with clean no contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
-- **How much of "you" was "us."** People whose sense of self got blurrier after a breakup were more distressed, whatever the length ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)).
+Contact moves these ranges more than the number of years. A two-year relationship with weekly "just checking in" texts can take longer to get over than a five-year one with clean no contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
 
 Want a range for your own situation? Our free [how long to get over a breakup calculator](/tools/how-long-to-get-over-a-breakup/) asks six questions and shows where you are now and what is slowing you down.
 
@@ -132,20 +144,32 @@ Talk to a doctor or therapist if, after a few weeks, you can't get through the d
 **How long does it take to get over a breakup on average?**
 There's no reliable average, because studies measure different things. What they agree on: the worst distress is usually in the first weeks, it declines steadily, and people recover faster than they expect. Many people feel a real shift within one to three months.
 
+**How long does it take to get over someone you truly loved?**
+Usually longer than a relationship you were unsure about, because there is more hope to let go of. In the study that tracked breakups week by week, the people who had been most in love overestimated most how upset they would be ([Eastwick et al., 2008](https://doi.org/10.1016/j.jesp.2007.07.001)). It still hurts, but usually less than you fear. Expect the first one to three months to be hardest.
+
+**How long does it take to get over a 2 to 6 month relationship?**
+Often a few weeks to a couple of months. Short relationships can hurt a lot because you lose what it might have become, not only what it was. Grieve that hope as well as the person.
+
 **How long does it take to get over a 1-year relationship?**
 Often a few weeks to a few months. Shorter relationships can still hurt a lot, especially if you were very invested or it ended suddenly. How you handle contact matters more than the length.
 
 **How long does it take to get over a 2 year relationship?**
 Often a few months to feel a real shift, with harder days around the first birthday, holidays and anniversary without them. Two years is usually long enough for shared routines and friends, so plan those gaps rather than waiting for them to hurt.
 
-**How long does it take to get over a 3 or 5 year relationship?**
+**How long does it take to get over a 3, 4, 5 or 6 year relationship?**
 Usually several months, and up to a year before the anniversaries stop stinging. The longer part is often practical: a shared home, money or pets. Sort those in as few conversations as you can, then step back.
+
+**How long does it take to get over a 7 or 9 year relationship?**
+Often six months to a year or more. By then most of your adult routines, friends and plans were shared, so much of the work is building new ones. Many people still feel a real shift within the first few months.
 
 **How long does it take to get over a 10 year relationship?**
 Often a year or more before life feels rebuilt, because your identity, family and plans were tied up in it. Many people still feel noticeably better within a few months. Working on who you are now matters more than counting the months.
 
 **How long does it take to get over a long-term relationship?**
 Usually longer, because your routines, friends and plans were shared. Many people feel noticeably better within a few months, with harder days around anniversaries for a year or more.
+
+**How long does it take to get over a breakup, scientifically?**
+Science gives a shape rather than a date. Distress is highest in the first weeks and falls steadily: in one study it dropped over ten weeks, faster than people predicted ([Eastwick et al., 2008](https://doi.org/10.1016/j.jesp.2007.07.001)). Daily diaries over a month show sadness easing with bad days mixed in ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
 
 **Is it normal to not be over my ex after 6 months?**
 Yes, especially after a long relationship or if you've been in and out of contact. If you're still not functioning day to day, it's worth talking to a professional. Otherwise, check whether contact, social media or waiting for them is keeping it fresh.
@@ -163,6 +187,7 @@ The shock wears off and reality sets in. Many people find weeks two to four hard
 
 - Davis, D., Shaver, P. R., and Vernon, M. L. (2003). Physical, emotional, and behavioral reactions to breaking up: The roles of gender, age, emotional involvement, and attachment style. *Personality and Social Psychology Bulletin*, 29(7), 871 to 884. [doi:10.1177/0146167203252884](https://doi.org/10.1177/0146167203252884)
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., and Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44, 800 to 807. [doi:10.1016/j.jesp.2007.07.001](https://doi.org/10.1016/j.jesp.2007.07.001)
+- Fisher, H. E., Brown, L. L., Aron, A., Strong, G., and Mashek, D. (2010). Reward, addiction, and emotion regulation systems associated with rejection in love. *Journal of Neurophysiology*, 104(1), 51 to 60. [doi:10.1152/jn.00784.2009](https://doi.org/10.1152/jn.00784.2009)
 - Lepore, S. J., and Greenberg, M. A. (2002). Mending broken hearts: Effects of expressive writing on mood, cognitive processing, social adjustment and health following a relationship breakup. *Psychology and Health*, 17(5), 547 to 560. [doi:10.1080/08870440290025768](https://doi.org/10.1080/08870440290025768)
 - Marshall, T. C. (2012). Facebook surveillance of former romantic partners. *Cyberpsychology, Behavior, and Social Networking*, 15(10), 521 to 526. [doi:10.1089/cyber.2012.0125](https://doi.org/10.1089/cyber.2012.0125)
 - Mason, A. E., Law, R. W., Bryan, A. E. B., Portley, R. M., and Sbarra, D. A. (2012). Facing a breakup: Electromyographic responses moderate self-concept recovery following a romantic separation. *Personal Relationships*, 19(3), 551 to 568. [doi:10.1111/j.1475-6811.2011.01378.x](https://doi.org/10.1111/j.1475-6811.2011.01378.x)
