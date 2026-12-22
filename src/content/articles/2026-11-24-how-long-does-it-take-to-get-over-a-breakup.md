@@ -2,7 +2,7 @@
 title: "How Long Does It Take to Get Over a Breakup? (By Length)"
 slug: "how-long-does-it-take-to-get-over-a-breakup"
 date: "2026-11-24"
-updated: "2026-12-13"
+updated: "2026-12-21"
 category: "Breakup Healing"
 readTime: "10 min"
 excerpt: "How long it takes to get over a breakup, week by week and by relationship length (1, 2, 3, 5 or 10 years): what research shows and what slows healing down."
@@ -10,7 +10,7 @@ answer: "There's no fixed number, but it's usually shorter than it feels. In one
 author: "Heal Team"
 keywords: "how long does it take to get over a breakup, how long to get over a breakup, how long does it take to get over a 2 year relationship, how long to get over a 1 year relationship, how long to get over a 3 year relationship, how long to get over a 5 year relationship, how long to get over a 10 year relationship, how long does it take to get over someone, how long does it take to get over an ex, breakup recovery timeline, how long does a breakup hurt, how long should it take to get over a breakup, when will I stop hurting after a breakup"
 cluster: "getting-over"
-tool: "how-long-no-contact"
+tool: "how-long-to-get-over-a-breakup"
 cta:
   title: "Watch the days add up"
   text: "Heal counts every day you don't contact your ex and shows the next milestone, so you can see progress on the days you can't feel it. A slip resets the streak, never your total."
@@ -74,6 +74,8 @@ Two things move these ranges more than the number of years:
 
 - **Contact.** A two-year relationship with weekly "just checking in" texts can take longer to get over than a five-year one with clean no contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
 - **How much of "you" was "us."** People whose sense of self got blurrier after a breakup were more distressed, whatever the length ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)).
+
+Want a range for your own situation? Our free [how long to get over a breakup calculator](/tools/how-long-to-get-over-a-breakup/) asks six questions and shows where you are now and what is slowing you down.
 
 If you're coming up on the anniversary and still feel it, here's what's normal [one year after a breakup](/blog/articles/one-year-after-a-breakup/).
 
