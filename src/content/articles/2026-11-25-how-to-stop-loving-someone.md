@@ -1,13 +1,14 @@
 ---
-title: "How to Stop Loving Someone (When You Know You Have To)"
+title: "How to Stop Loving Someone and Unlove Them, Step by Step"
 slug: "how-to-stop-loving-someone"
 date: "2026-11-25"
+updated: "2026-12-22"
 category: "Breakup Healing"
 readTime: "10 min"
-excerpt: "How to stop loving someone who doesn't love you back or who isn't good for you. Why love lingers, what research says can turn it down, and what to do today."
+excerpt: "How to stop loving someone and unlove them: a 7-step plan, why love lingers, what research says turns it down, and what to do if they don't love you back."
 answer: "You can't switch love off, but you can turn it down. Research on love regulation shows that focusing on someone's real flaws and on what didn't work lowers love feelings, while distraction lifts your mood. Combine both, cut contact and reminders, and the feelings fade with time. Accept that some love may stay as a memory."
 author: "Heal Team"
-keywords: "how to stop loving someone, how to unlove someone, how to stop loving someone who doesn't love you, how to stop loving someone you can't have, how to stop having feelings for someone, how to stop liking someone, how do you stop loving somebody, how to stop loving your ex"
+keywords: "how to stop loving someone, how to unlove someone, can you ever stop loving someone, can you stop loving someone, how to stop loving your ex, stop loving someone you shouldn't, how to stop loving someone who doesn't love you, how to stop loving someone you can't have, how to stop having feelings for someone, how to stop liking someone, how do you stop loving somebody, how to stop loving your ex"
 cluster: "getting-over"
 tool: "reasons-not-to-text"
 cta:
@@ -26,7 +27,7 @@ And you still love them. Your head has decided, and your heart hasn't caught up.
 
 This guide is about closing that gap: why love lingers, what actually turns it down, and what to do with the love that's left.
 
-## Can You Actually Stop Loving Someone?
+## Can You Ever Stop Loving Someone?
 
 **Not on command, but you can turn it down, and it fades.** Love isn't a switch. It's closer to a volume dial, and research shows you have some control over it.
 
@@ -45,6 +46,20 @@ Three reasons, and each one has a fix.
 **3. They were part of who you are.** After a breakup, people's sense of who they are gets blurrier, and that confusion adds to the distress ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)). Letting go of them can feel like losing part of yourself.
 
 If the love feels obsessive, like you can't function, read [what is limerence](/blog/articles/what-is-limerence/). If it's tied to a cycle of hurt and making up, read [what is a trauma bond](/blog/articles/what-is-a-trauma-bond/).
+
+## How to Unlove Someone: A 7-Step Plan
+
+"Unloving" someone isn't a single decision. It's a set of small, repeated choices that stop feeding the feeling and start weakening it. Here's the order that works for most people:
+
+1. **Decide, and say it out loud.** To a friend, or in writing: "I'm letting this go." A clear decision stops the daily bargaining.
+2. **Cut the supply within 48 hours.** Mute or archive the chat, unfollow or mute their accounts, move photos to a hidden album. Every glimpse restarts the craving.
+3. **Write the real list.** Three to five specific moments that hurt or didn't work. Keep it where you'll see it when you start idealizing them.
+4. **Pair the list with something absorbing.** Read the list, then switch to a friend, a walk or a game. Reflection loosens the attachment; distraction lifts your mood ([Langeslag and Sanchez, 2018](https://doi.org/10.1037/xge0000360)).
+5. **Replace the rituals.** Notice the moments you used to reach for them (the morning text, the drive home, Sunday night) and put something else there on purpose.
+6. **Rebuild one thing that's yours each week.** A hobby, a friendship, a routine from before them. Your sense of self is what the love was holding onto ([Slotter et al., 2010](https://doi.org/10.1177/0146167209352250)).
+7. **Expect waves and count the days.** Love comes back in waves for weeks. Every wave you ride out without contacting them makes the next one weaker. Seeing the day count go up is proof you're moving.
+
+The research behind each step is in the table below.
 
 ## What Actually Works: 5 Ways to Turn Love Down
 
@@ -77,9 +92,9 @@ This is the hardest version, because there's no ending to grieve, just a hope th
 - **Grieve the hope, not just the person.** What you're losing is the future you imagined. That's a real loss.
 - **Give it distance, even without a breakup.** No contact works for unrequited love too. Our guide on [how to get over someone you never dated](/blog/articles/how-to-get-over-someone-you-never-dated/) covers this case.
 
-## How to Stop Loving Someone You Can't Be With
+## How to Stop Loving Someone You Can't (or Shouldn't) Be With
 
-When there's a real reason you can't be together, like they're with someone else, you live in different countries, or you want different lives, the love isn't wrong. It just has nowhere to go.
+When there's a real reason you can't be together, like they're with someone else, you live in different countries, or you want different lives, the love isn't wrong. It just has nowhere to go. If you shouldn't be with them because they treat you badly, the steps are the same, but cut contact more firmly and lean on people who see the situation clearly.
 
 Accept the love without acting on it. "I love them, and it's not going to happen" can both be true. The feeling fades faster when you stop arguing with it and stop feeding it. If you see them every day at work, keep it polite, brief and about work, and read [no contact with a coworker](/blog/articles/no-contact-with-coworker/).
 
@@ -93,6 +108,12 @@ You don't need to stop loving them completely to move on. You need it to be quie
 
 **How do you unlove someone?**
 You don't delete the feeling. You stop feeding it (no contact, no scrolling, no rereading old chats) and actively weaken it by remembering what didn't work. Over weeks and months, it loses its grip.
+
+**Can you ever really stop loving someone?**
+Yes. Most people find the love fades or changes into something that doesn't hurt, like fondness or a memory. It happens faster when you stop contact and stop feeding it with old photos and chats ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
+
+**How do I stop loving my ex?**
+Treat it like breaking a habit: no contact, no checking their profiles, a written list of what didn't work, and new routines in the slots they used to fill. Expect waves for a few weeks. See the 7-step plan above.
 
 **How long does it take to stop loving someone?**
 There's no set time. The sharpest longing often eases within the first one to three months without contact. Some fondness may stay much longer, and that's okay.
