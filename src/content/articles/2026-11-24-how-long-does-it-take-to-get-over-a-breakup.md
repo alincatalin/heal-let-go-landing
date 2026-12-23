@@ -83,7 +83,7 @@ No study gives a number of months per year together, so treat these as typical r
 | 2 to 3 years | Shared friends, routines, the first round of "firsts" without them | A few months, with dates that sting for longer | Plan the first birthday, holiday and anniversary ahead |
 | 4 to 6 years | A shared home, finances, pets, a future you'd planned | Several months, often up to a year before dates stop hurting | Sort logistics in one go, then step back |
 | 7 to 9 years | Most of your adult routines, joint friends, often family ties | Six months to a year or more | Make new routines on purpose, one at a time |
-| 10 years or more, or a marriage | Your identity as part of "us", family, sometimes kids | Often a year or more before life feels rebuilt | Rebuild who you are; see [getting over a long-term relationship](/blog/articles/how-to-get-over-a-long-term-relationship/) |
+| 10 years or more, or a marriage | Your identity as part of "us", family, sometimes kids | Often a year or more before life feels rebuilt | Rebuild who you are; see [getting over a long-term relationship](/blog/articles/how-to-get-over-a-long-term-relationship/). For marriages, see [how long to get over a divorce](/blog/articles/how-long-does-it-take-to-get-over-a-divorce/). |
 
 Contact moves these ranges more than the number of years. A two-year relationship with weekly "just checking in" texts can take longer to get over than a five-year one with clean no contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
 
