@@ -2,11 +2,13 @@
 title: "How to Get Over Him: A Plan for the First 30 Days"
 slug: "how-to-get-over-him"
 date: "2026-10-13"
+updated: "2026-12-24"
 category: "Breakup Healing"
-readTime: "9 min"
-excerpt: "A week-by-week plan for getting over him: what to do in the first three days, how to handle missing him, and what usually shifts by day 30 of no contact."
+readTime: "11 min"
+excerpt: "How to get over him, week by week: what to do in the first three days, what to do when you can't get over him, and what usually shifts by day 30."
 author: "Heal Team"
-keywords: "how to get over him, how to get over a guy, how to get over him fast, getting over him, how to move on from him, how to stop thinking about him, get over him app"
+keywords: "how to get over him, how to get over a guy, how to get over him fast, getting over him, how to move on from him, how to stop thinking about him, how do i get over him, i can't get over him, why can't i get over him, get over him app"
+answer: "To get over him, stop contact and stop checking his profiles, write down why it ended, and give the feelings a set time each day instead of the whole day. The sharpest pain usually eases over the first month, with bad days mixed in. If you can't get over him after months, look for what still feeds the hope: texting, his socials, or a story that he'll come back."
 cluster: "getting-over"
 cta:
   title: "Your next 30 days, in one app"
@@ -21,6 +23,18 @@ appBox:
 To get over him, you stop the contact that keeps the wound open, let yourself grieve on purpose instead of all day, and rebuild your days one small routine at a time. Most people feel a real shift within the first month. It won't be a straight line, but it is a direction, and you can plan for it.
 
 That's what this guide is: a plan. Not a pep talk, not "just love yourself," but what to do in the first three days, each week after that, and on the days when it all comes back. (Getting over a woman? Read [how to get over her](/blog/articles/how-to-get-over-her/).)
+
+## The First 30 Days of Getting Over Him, at a Glance
+
+| When | What it often feels like | What to do |
+|---|---|---|
+| **Days 1 to 3** | Shock, no appetite, a constant pull to text | Decide on no contact, mute him, tell two friends |
+| **Days 4 to 7** | He's in your head all day, nights are worst | A 20-minute slot to think about him, write texts you don't send |
+| **Week 2** | Quieter but deeper missing, good and bad days mixed | Name what you miss, read your reasons, move your body |
+| **Week 3** | Fewer big urges, more checking | Mute his socials, add one new thing to your week |
+| **Week 4** | An hour or an afternoon without him in it | Answer the three day-30 questions, pick your next 30 days |
+
+These are common patterns, not deadlines. Each row has its own section below.
 
 ## Why Is It So Hard to Get Over Him?
 
@@ -96,6 +110,24 @@ By day 30, ask yourself three questions:
 
 If you're not where you hoped, that's fine. Thirty days is a milestone, not a deadline. Read [the 7 stages of a breakup](/blog/articles/7-stages-of-breakup/) to see where you are and what comes next.
 
+## What If I Can't Get Over Him?
+
+If you've done the month and still can't get over him, it usually doesn't mean he was the one. It usually means something is still feeding the hope. Find yours:
+
+| Why you're stuck | How to tell | What to change this week |
+|---|---|---|
+| **You're still in contact** | You text "as friends," or he checks in every few weeks | Restart no contact for 30 days. See [what counts as breaking it](/blog/articles/what-counts-as-breaking-no-contact/) |
+| **You still watch him** | You know what he did last weekend | Mute or block, and log out at night |
+| **You only remember the good parts** | You can list ten things you miss and none that hurt | Write the other list, then read it when you miss him |
+| **You're waiting for an answer** | You replay the ending to find the reason | Write your own version of why it ended. [Closure without him](/blog/articles/how-to-get-closure/) is possible |
+| **It was on and off** | Each ending has turned into another start | Treat it as a pattern, not bad timing. Read about [trauma bonds](/blog/articles/what-is-a-trauma-bond/) if it also hurt you |
+
+The list of what hurt is the one with a study behind it. In a small lab study, when 24 people who were upset about a breakup were asked to think about their ex's negative sides, their love feelings went down. It also made them feel worse in the moment, so do it, then do something absorbing. Distraction didn't lower the love, but it did lift their mood ([Langeslag and Sanchez, 2018](https://doi.org/10.1037/xge0000360)).
+
+It may also be going better than it feels. In a study that followed 26 students through real breakups, distress fell over the next ten weeks, and people had expected to feel worse than they did ([Eastwick et al., 2008](https://doi.org/10.1016/j.jesp.2007.07.001)).
+
+**When to get help:** if months have passed and you still can't sleep, eat, work or enjoy anything, talk to a doctor or therapist. That isn't failing at getting over him. If you feel unsafe, [findahelpline.com](https://findahelpline.com) lists local helplines.
+
 ## What Does Getting Over Him Look Like on a Bad Day?
 
 Here's a real kind of moment, the one most guides skip. It's night 12, you've had a good week, and then a song comes on. You open the chat and write:
@@ -135,6 +167,12 @@ There's no fixed number, and it depends on how long you were together and how it
 **How do I get over him fast?**
 The fastest route is the boring one: stop contact, stop checking his profiles, and fill the gaps he left with people and routines. Every look at his page or late-night text restarts the craving, so cutting those out is what actually speeds things up. For the full list, see [how to get over a breakup: 10 steps that help](/blog/articles/how-to-get-over-a-breakup/).
 
+**Why can't I get over him after months?**
+Usually because something keeps the hope alive: occasional texts, watching his profile, or remembering only the good parts. Cut the one that fits you for 30 days and write down what hurt as well as what you miss. If daily life is still hard after months, a therapist can help.
+
+**How do I get over him if I still love him?**
+You don't have to stop loving him first. Stop contact, stop checking on him, and let the feeling get quieter while your days fill up again. See [how to stop loving someone](/blog/articles/how-to-stop-loving-someone/) for what research says lowers the feeling.
+
 **Why can't I stop thinking about him?**
 Breakups activate the same reward and craving systems involved in addiction, so your brain keeps reaching for him. Thoughts usually come less often once they stop being fed by contact and social media. Giving them a set time each day can also help. More in [how to stop thinking about your ex](/blog/articles/how-to-stop-thinking-about-your-ex/).
 
@@ -142,7 +180,7 @@ Breakups activate the same reward and craving systems involved in addiction, so 
 Not yet. Trying to be friends while you still have feelings tends to keep you hoping (more in [can you be friends with your ex](/blog/articles/can-you-be-friends-with-your-ex/)). If a friendship is right, it will still be possible after you've had real distance and no longer want more.
 
 **Is there an app to help me get over him?**
-Yes. Heal is built for this: it tracks your days without contact, gives you a place to write texts that never send, and has an AI coach for the moments you want to reach out. It's free to download on iPhone and Android.
+Yes. Heal is [the app you open instead of texting him](/app-to-stop-texting-your-ex/): you write the message, it never sends, and an AI coach replies. It also tracks your days without contact. The tracker, unsent texts and 5 coach messages a day are free on iPhone and Android.
 
 ## Sources
 
@@ -150,3 +188,5 @@ Yes. Heal is built for this: it tracks your days without contact, gives you a pl
 - Kross, E., Berman, M. G., Mischel, W., Smith, E. E., and Wager, T. D. (2011). Social rejection shares somatosensory representations with physical pain. *PNAS*, 108(15), 6270 to 6275.
 - Sbarra, D. A., and Emery, R. E. (2005). The emotional sequelae of nonmarital relationship dissolution. *Personal Relationships*, 12(2), 213 to 232.
 - Marshall, T. C. (2012). Facebook surveillance of former romantic partners. *Cyberpsychology, Behavior, and Social Networking*, 15(10), 521 to 526.
+- Langeslag, S. J. E., and Sanchez, M. E. (2018). Down-regulation of love feelings after a romantic break-up: Self-report and electrophysiological data. *Journal of Experimental Psychology: General*, 147(5), 720 to 733.
+- Eastwick, P. W., Finkel, E. J., Krishnamurti, T., and Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44, 800 to 807.
