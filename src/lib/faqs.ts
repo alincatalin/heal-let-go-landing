@@ -5,6 +5,11 @@ export const faqs = [
       "Yes. Heal is a breakup app for iPhone and Android built for the hardest part of getting over him: not texting him. You write the message in a chat that looks like his, it never sends, and an AI coach replies instead. It also has an SOS button for the urge and a no contact tracker. It works the same if you're getting over her.",
   },
   {
+    question: "What is the best app to help you get over a breakup?",
+    answer:
+      "It depends on what keeps going wrong. If you keep texting your ex, Heal is built for that: you write the text, it never sends, and an AI coach replies. If you mostly want a community, or a plant that grows with your streak, other apps do that better, and our breakup app comparison covers them with prices.",
+  },
+  {
     question: "Is there a free get over him app?",
     answer:
       "Heal is free to download, and its free tier keeps the no contact tracker, the SOS button, unsent texts, the journal and 5 AI coach messages a day for as long as you like. Some other breakup apps, like Get Over Him, have no free features and ask you to subscribe first.",
@@ -13,6 +18,11 @@ export const faqs = [
     question: "Is Heal free?",
     answer:
       "Yes. Heal is free to download, and the core tools stay free, including the no contact tracker, the SOS button and 5 AI coach messages a day. Heal Premium ($12.99 a month or $124.99 a year) adds 25x more coach messages a day, unlimited fake texting and Streak Protection, and you can try it free for 7 days.",
+  },
+  {
+    question: "When is Heal Premium worth it?",
+    answer:
+      "When the free coach messages run out on the nights you need them. Premium gives you 25x more messages a day, unlimited unsent texts, and Streak Protection so one slip doesn't reset your streak. The first 7 days are free, and you can cancel anytime.",
   },
   {
     question: "Is my data private?",
@@ -27,7 +37,7 @@ export const faqs = [
   {
     question: "What if I break no contact?",
     answer:
-      "That's okay. Healing isn't linear. The app helps you understand why it happened and get back on track. No shame, just support.",
+      "You log the slip and keep going. Your current streak restarts, but your total days, longest streak and milestones stay. Premium adds Streak Protection, so one slip doesn't reset the streak. No shame, just support.",
   },
   {
     question: "Does this replace therapy?",

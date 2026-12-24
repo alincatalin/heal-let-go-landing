@@ -1,0 +1,47 @@
+---
+import Section from "./Section.astro";
+
+// Short, quotable facts for people and for AI answers, plus a path to the page that fits the visitor.
+const facts = [
+  { label: "What it does", value: "Gives you somewhere to put the text you were about to send, and counts the days you didn't" },
+  { label: "Works on", value: "iPhone and Android" },
+  { label: "Free", value: "No contact tracker, SOS button, unsent texts, journal and 5 AI coach messages a day" },
+  { label: "Premium", value: "$12.99 a month or $124.99 a year in the US. Adds 25x more coach messages, unlimited unsent texts and Streak Protection. Free for the first 7 days" },
+  { label: "Not for", value: "Emergencies or replacing therapy" },
+];
+
+const paths = [
+  { href: "/app-to-stop-texting-your-ex/", title: "I keep texting my ex", text: "Write it in Heal instead. It never sends." },
+  { href: "/no-contact-app/", title: "I'm doing no contact", text: "Count the days and keep your total if you slip." },
+  { href: "/blog/articles/how-to-get-over-him/", title: "I can't get over him", text: "A plan for the first 30 days, week by week." },
+];
+---
+
+<Section id="what-is-heal" eyebrow="In short" title="What is Heal?" width="narrow">
+  <div class="space-y-10">
+    <p class="lede text-center">
+      Heal is a breakup app for iPhone and Android that you open instead of texting your ex. You write the message in a
+      chat that looks like theirs, it never sends, and an AI coach replies. It's free to start.
+    </p>
+    <dl class="card-raised divide-y divide-hairline overflow-hidden">
+      {
+        facts.map((fact) => (
+          <div class="grid gap-1 px-6 py-5 sm:grid-cols-[8rem_1fr] sm:gap-6 md:px-8">
+            <dt class="text-[15px] font-semibold text-ink">{fact.label}</dt>
+            <dd class="text-[15px] leading-relaxed text-ink-soft">{fact.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <div class="grid gap-4 sm:grid-cols-3">
+      {
+        paths.map((path) => (
+          <a href={path.href} class="card-raised block space-y-2 p-6 transition-colors hover:bg-white/[0.03]">
+            <span class="block font-semibold text-lavender">{path.title}</span>
+            <span class="block text-[15px] leading-relaxed text-ink-soft">{path.text}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</Section>

@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import Hero from "../components/Hero.astro";
 import Inside from "../components/Inside.astro";
+import WhatIsHeal from "../components/WhatIsHeal.astro";
 import Problem from "../components/Problem.astro";
 import Features from "../components/Features.astro";
 import Testimonials from "../components/Testimonials.astro";
@@ -42,7 +43,18 @@ const jsonLd = [
     applicationCategory: "HealthApplication",
     description: "The breakup app you open instead of texting your ex: fake texting that never sends, an SOS button for the urge, a no contact tracker, an AI breakup coach and a five-phase healing path.",
     installUrl: [APP_STORE_URL, PLAY_STORE_URL],
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    featureList: [
+      "Unsent texts in a chat that never sends",
+      "AI breakup coach, 5 messages a day free",
+      "SOS button for the urge to text",
+      "No contact tracker that keeps your total after a slip",
+      "Private journal and mood check-in",
+    ],
+    offers: [
+      { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Heal Premium, monthly", price: "12.99", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Heal Premium, yearly", price: "124.99", priceCurrency: "USD" },
+    ],
   },
   {
     "@context": "https://schema.org",
@@ -66,6 +78,7 @@ const jsonLd = [
     <Hero />
     <SeasonStrip />
     <Problem />
+    <WhatIsHeal />
     <Inside />
     <Features />
     <Testimonials />
