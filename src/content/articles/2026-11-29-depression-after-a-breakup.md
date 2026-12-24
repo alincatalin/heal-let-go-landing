@@ -9,6 +9,7 @@ answer: "Feeling sad, tired and hopeless after a breakup is common and usually e
 author: "Heal Team"
 keywords: "depression after breakup, post breakup depression, severe depression after breakup, breakup depression, sad after breakup, how to deal with depression after a breakup, depressed after breakup, breakup depression symptoms, how long does breakup depression last"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "reasons-not-to-text"
 cta:
   title: "Someone to talk to between the hard moments"

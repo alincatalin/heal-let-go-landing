@@ -10,13 +10,17 @@ export const APP_STORE_PROVIDER_TOKEN = "127837885";
 // reset", with no stars shown. Turn it off again if the new rating drops below about 4 stars.
 export const SHOW_SMART_APP_BANNER = true;
 
-// Custom product pages in App Store Connect, by blog cluster: each opens the store page whose
+// Custom product pages in App Store Connect, by blog cluster or topic: each opens the store page whose
 // first screenshot matches what the reader came for. Created in App Store Connect 2026-11-06; until
 // Apple approves a page, its ppid opens the default page, so wiring them early is harmless.
 export const APP_STORE_PAGES: Record<string, string> = {
   "texting-your-ex": "d02b7db1-fa5d-429d-b36f-48f45d086b4a", // "Stop texting your ex"
   "no-contact": "89a81955-9dcc-43e3-8f3b-89cfa7fbdec2", // "No contact tracker"
   "getting-over": "1d2dd5aa-9858-4b67-a22c-a48245194d0a", // "Get over him"
+  // By topic, set per post with `storePage` in the front matter. Created 2026-12-24.
+  divorce: "548bee4e-57eb-4637-ae03-b6570e030dad", // "Divorce"
+  situationship: "7ad3cd5f-46d9-4959-a432-3a034053449f", // "Situationship"
+  "ai-coach": "7c2947ce-8db8-4cd6-9ff5-8a32fdb549b8", // "AI breakup coach"
 };
 
 export function appStorePage(cluster?: string) {

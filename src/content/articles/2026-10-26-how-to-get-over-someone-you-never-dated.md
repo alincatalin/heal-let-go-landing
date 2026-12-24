@@ -9,6 +9,7 @@ author: "Heal Team"
 keywords: "get over someone you never dated, how to get over someone you never dated, getting over a crush, how to get over unrequited love, how to get over someone who doesn't like you back, almost relationship, grieving a relationship that never happened"
 answer: "To get over someone you never dated, treat it as a real loss, because it is one. Stop feeding the hope: no rereading old messages, no checking their stories. Let yourself grieve the future you imagined as well as the person. Then give that energy to people who give some back. Your brain doesn't care whether it was official."
 cluster: "getting-over"
+storePage: "situationship"
 cta:
   title: "Someone to talk to at 2am"
   text: "No breakup, no closure, and nobody who quite gets it? Heal's coach does. Talk it through any time, and write what you'd say to them where it never sends."

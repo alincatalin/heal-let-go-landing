@@ -9,6 +9,7 @@ answer: "A rebound relationship is one that starts soon after a breakup, often b
 author: "Heal Team"
 keywords: "rebound relationship, rebound relationship stages, rebound dating, what is a rebound relationship, signs of a rebound relationship, do rebound relationships last, am I a rebound, how long do rebound relationships last, rebound after breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "should-i-text-my-ex"
 cta:
   title: "Heal first, then date because you want to"
