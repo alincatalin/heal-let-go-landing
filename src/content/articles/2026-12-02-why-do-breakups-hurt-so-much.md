@@ -9,6 +9,7 @@ answer: "Breakups hurt so much because your brain treats losing a partner like p
 author: "Heal Team"
 keywords: "why do breakups hurt so much, why does a breakup hurt so bad, why are breakups so painful, breakup pain, why does heartbreak hurt physically, heartbreak science, breakup brain, why does getting dumped hurt so much"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "reasons-not-to-text"
 cta:
   title: "When the craving hits, open Heal"

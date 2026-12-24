@@ -10,6 +10,7 @@ author: "Heal Team"
 keywords: "how to stop thinking about your ex, how do i stop thinking about my ex, how to stop thinking about an ex, can't stop thinking about my ex, how to stop obsessing over your ex, stop thinking about ex at night, why can't i stop thinking about my ex, how to get your ex out of your head"
 tool: "reasons-not-to-text"
 cluster: "getting-over"
+storePage: "ai-coach"
 cta:
   title: "For the thoughts that won't wait until morning"
   text: "Heal's coach is there at 2am when your ex is all you can think about. Say what you'd say to them, privately, and get a calm reply back. Nothing ever reaches them."

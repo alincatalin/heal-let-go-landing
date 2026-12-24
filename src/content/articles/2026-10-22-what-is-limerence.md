@@ -11,6 +11,7 @@ keywords: "limerence meaning, limerence, what is limerence, define limerence, li
 answer: "Limerence means an involuntary, consuming longing for one person. You think about them constantly, badly need them to feel the same, and your mood rises and falls with every sign that they might. Psychologist Dorothy Tennov coined the word in 1979. It feels like love, but it runs on uncertainty and usually fades once hope does."
 term: "Limerence"
 cluster: "getting-over"
+storePage: "ai-coach"
 cta:
   title: "Someone to talk to at 2am"
   text: "When your head is full of one person, Heal's coach is there to talk it through, day or night, and nothing you write ever reaches them."

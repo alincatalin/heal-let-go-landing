@@ -9,6 +9,7 @@ answer: "A breakup glow up is the change people see after you rebuild your life 
 author: "Heal Team"
 keywords: "glow up after breakup, breakup glow up, how to glow up after a breakup, how to improve yourself after a breakup, self improvement after a breakup, breakup glow up plan, new year glow up after breakup, how to become a better version of yourself after a breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "new-year-reset"
 cta:
   title: "Glow up without checking if they noticed"

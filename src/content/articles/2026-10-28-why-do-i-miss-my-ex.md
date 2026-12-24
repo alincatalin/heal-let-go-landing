@@ -9,6 +9,7 @@ author: "Heal Team"
 keywords: "why do i miss my ex, why do i miss my ex so much, why do i still miss my ex, why do i miss my ex even though they hurt me, is it normal to miss your ex, why do i miss my ex boyfriend, missing my ex, why do i miss my ex more as time goes on"
 answer: "You miss your ex so much because your brain and your days were built around them. Attachment makes their absence feel like danger, the reward system craves them, your habits still point at them, memory edits out the bad parts, and part of who you are got mixed up with theirs. None of it means you should go back."
 cluster: "getting-over"
+storePage: "ai-coach"
 updated: "2026-10-28"
 cta:
   title: "Someone to talk to when you miss them"
