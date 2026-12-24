@@ -138,7 +138,7 @@ When the urge hits, you need tools that are faster than your impulse to text. He
 
 **A waiting rule:** Tell yourself you'll wait 10 minutes. Set a timer. If in 10 minutes you still want to text them, set another timer. The urge doesn't usually sustain at that intensity for that long.
 
-**A way to vent without consequences:** Write the text. All of it. Everything you want to say. Then delete it. Or better yet, send it somewhere that absorbs it: a journal, a notes app, Heal's fake text feature. Get the words out without letting them reach your ex.
+**A way to vent without consequences:** Write the text. All of it. Everything you want to say. Then delete it. Or better yet, send it somewhere that absorbs it: a journal, a notes app, or [an app to stop texting your ex](/app-to-stop-texting-your-ex/) like Heal. Get the words out without letting them reach your ex.
 
 **Someone who gets it:** Ideally a friend who knows the situation and has agreed to be your emergency contact when you're about to do something you'll regret. If you don't have that, use Heal. That's literally what we're here for.
 

@@ -54,7 +54,7 @@ The message almost never says what you hoped. And it's waiting there in the morn
 ## What Helps When It Hurts at Night?
 
 - **Decide before night comes.** Make the "I won't text them tonight" decision at 6pm, when you're calmer. Tell a friend if that helps.
-- **Get the words out, somewhere safe.** The urge is usually about saying something, not about their reply. Write it in a notes app, a journal or our free [unsent text tool](/tools/unsent-text/).
+- **Get the words out, somewhere safe.** The urge is usually about saying something, not about their reply. Write it in a notes app, a journal or our free [unsent text tool](/tools/unsent-text/). If nights are when you slip, keep [an app to stop texting your ex](/app-to-stop-texting-your-ex/) on your home screen.
 - **Move the phone.** Charge it across the room. Mute or archive their chat so it's not the first thing you see.
 - **Have a 2am plan.** One song, one breathing exercise, one person you can text instead. Our list of [things to do instead of texting your ex](/blog/articles/what-to-do-instead-of-texting-your-ex/) has more.
 - **Don't decide anything big tonight.** If a thought feels urgent at 3am, write it down and look at it again after breakfast.

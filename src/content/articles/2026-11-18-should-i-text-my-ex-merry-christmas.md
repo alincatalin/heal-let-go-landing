@@ -68,7 +68,7 @@ Missing an ex isn't only sadness. In a brain-imaging study of people who'd recen
 Plan it before the day, not at 11pm on Christmas Eve. If you're spending the day on your own, our guide to [Christmas alone after a breakup](/blog/articles/christmas-alone-after-breakup/) plans it hour by hour.
 
 1. **Decide now.** "I'm not texting them over the holidays" is easier to keep if you decided in early December.
-2. **Write it where it can't send.** The free [unsent text tool](/tools/unsent-text/?occasion=christmas) gives you a chat that looks real but never delivers. Get the whole message out, not just the first line.
+2. **Write it where it can't send.** The free [unsent text tool](/tools/unsent-text/?occasion=christmas) gives you a chat that looks real but never delivers. Get the whole message out, not just the first line. If you want something that answers back, here are the [apps to stop texting your ex](/app-to-stop-texting-your-ex/).
 3. **Wait until morning.** If you still want to send it after a night's sleep and a coffee, take the two-minute [should I text my ex quiz](/tools/should-i-text-my-ex/) first.
 4. **Tell one person.** "If I go quiet on Christmas Eve, check on me."
 5. **Archive the chat.** Not delete, just out of sight until January.

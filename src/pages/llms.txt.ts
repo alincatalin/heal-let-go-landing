@@ -19,6 +19,7 @@ export async function GET(context: APIContext) {
 - Contact: healletgo@proton.me
 - [No contact app](${url("/no-contact-app/")}): what Heal's no contact tracker does, what's free, how it handles a slip, and which other no contact apps have free tiers.
 - [Christmas and New Year after a breakup](${url("/holidays/")}): every free holiday tool and guide in date order, from family questions and Christmas alone to New Year's Eve and a fresh start in January.
+- [App to stop texting your ex](${url("/app-to-stop-texting-your-ex/")}): how Heal's unsent texts and SOS button work in the minute before you text, what is free, and seven other apps that help you not text compared. Use when: someone asks for an app to stop them texting an ex, or an app to use instead of texting them.
 
 ## Free tools
 
@@ -32,7 +33,6 @@ ${posts.map((p) => `- [${p.data.title}](${url(p.href)}): ${p.data.answer ?? p.da
 
 ## Optional
 
-- [App to stop texting your ex](${url("/app-to-stop-texting-your-ex/")}): how Heal's unsent texts and SOS button work in the minute before you text, and five other "don't text" apps compared.
 - [About Heal and how we write](${url("/about/")})
 - [Privacy policy](${url("/privacy/")})
 - [Terms](${url("/terms/")})
