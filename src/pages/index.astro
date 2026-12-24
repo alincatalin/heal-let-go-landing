@@ -19,9 +19,12 @@ import FinalCTA from "../components/FinalCTA.astro";
 import Footer from "../components/Footer.astro";
 import { faqs } from "../lib/faqs";
 import { APP_STORE_URL, PLAY_STORE_URL, SITE_NAME } from "../lib/site";
-import { APP_STORE_ID, PLAY_PACKAGE } from "../lib/store";
+import { APP_STORE_ID, PLAY_PACKAGE, appStorePage } from "../lib/store";
 
 const site = Astro.site!.toString();
+// Four-week test: does the "No contact tracker" App Store page turn more homepage taps into downloads
+// than the default page? Compare the campaigns home-a and home-b in App Store Connect.
+const storeTest = { name: "home", page: appStorePage("no-contact")! };
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -60,6 +63,7 @@ const jsonLd = [
   title="Heal: No Contact & Breakup - Get Over Him (or Her) App"
   description="Don't text him. Text Heal. Write it here, it never sends. A no contact tracker, AI breakup coach and SOS button for 2am. Free to start."
   jsonLd={jsonLd}
+  storeTest={storeTest}
 >
   <SiteHeader />
   <main class="min-h-screen overflow-x-hidden">
