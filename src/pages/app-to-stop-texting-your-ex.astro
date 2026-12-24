@@ -11,7 +11,7 @@ import breathe from "../assets/screens/sos-breathe.png";
 
 // App-intent landing page for "app to stop texting your ex" / "text your ex app" / "don't text him app"
 // searches (GSC Jul to Oct 2026). Competitor facts come from each app's US App Store listing, checked on the date below.
-const checked = "November 18, 2026";
+const checked = "December 24, 2026";
 const title = "The App to Stop Texting Your Ex (It Never Sends) | Heal";
 const description =
   "Heal is the app you open instead of texting your ex: write the message in a chat that looks like theirs, it never sends, and an AI coach replies. Free.";
@@ -27,7 +27,17 @@ const faq = [
   {
     question: "Can I text my ex without them knowing?",
     answer:
-      "Yes, if the message never leaves your phone. In Heal's unsent texts, nothing is sent to anyone, so your ex can't see what you wrote or that you wrote it. You can also try the free unsent text tool on this site, which works in your browser.",
+      "Yes, if the message is never sent. In Heal's unsent texts, nothing goes to your ex or anyone you know, so your ex can't see what you wrote or that you wrote it. You can also try the free unsent text tool on this site, which works in your browser.",
+  },
+  {
+    question: "What app can I use instead of texting my ex?",
+    answer:
+      "Heal is made for exactly that. You open it, write the text in a chat that looks like theirs, and an AI coach replies instead of your ex. It's on iPhone and Android, and unsent texts, the SOS button and 5 coach messages a day are free.",
+  },
+  {
+    question: "How do I stop myself from texting my ex at night?",
+    answer:
+      "Decide before the evening what you'll do instead. Move their chat out of sight, charge your phone away from the bed, and have one place ready for the words: a notes app, a friend, or Heal's unsent texts. When the urge comes, wait a few minutes before you do anything. Urges rise and then pass.",
   },
   {
     question: "Does Heal block my ex's number?",
@@ -44,6 +54,11 @@ const faq = [
     answer:
       "Heal is free to download. The free tier keeps unsent texts, the SOS button, the no contact tracker, the journal and 5 AI coach messages a day. Premium is $12.99 a month or $124.99 a year in the US, with 7 days free to start.",
   },
+  {
+    question: "What does Heal Premium add if I keep wanting to text my ex?",
+    answer:
+      "More room on the bad nights: 25x more AI coach messages a day, unlimited unsent texts, and Streak Protection so one slip doesn't reset your streak. If you run out of free coach messages most nights, that's when Premium makes sense. If you only need it now and then, the free tier is enough.",
+  },
 ];
 
 const site = Astro.site!.toString();
@@ -57,7 +72,7 @@ const jsonLd = [
     description,
     about: { "@id": `${site}#app` },
     publisher: { "@id": `${site}#organization` },
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-24",
   },
   {
     "@context": "https://schema.org",
@@ -105,6 +120,9 @@ const jsonLd = [
       <div class="prose-heal">
         <h2>How does an app stop you from texting your ex?</h2>
         <p>
+          <strong>An app to stop texting your ex gives you somewhere else to put the message. In Heal, you write it in a chat that looks like theirs, it never sends, and an AI coach replies, free for 5 messages a day on iPhone and Android.</strong>
+        </p>
+        <p>
           It doesn't take your phone away. It catches the minute before you send. The urge usually hits late, when you're alone, after a trigger: a photo, a song, a date on the calendar. Urges rise and then pass, and the trick is having something to do with your hands while this one does.
         </p>
         <p>Here's what Heal gives you in that minute:</p>
@@ -141,7 +159,7 @@ const jsonLd = [
           A handful of "don't text" apps launched in 2025 and 2026. They take different approaches, so here's what each one does:
         </p>
         <p class="rounded-2xl border border-hairline bg-surface-1 px-5 py-4 text-[15px]">
-          <strong>Data as of {checked}.</strong> From each app's US App Store listing on that day. Apps change prices and features often, the paywall can show different offers, and prices differ by country. Check the store page before you subscribe.
+          <strong>Data as of {checked}.</strong> From each app's US App Store listing on that day, except Don't Text and do not text them, which we last checked on November 18. Apps change prices and features often, the paywall can show different offers, and prices differ by country. Check the store page before you subscribe.
         </p>
         <table>
           <thead>
@@ -149,15 +167,22 @@ const jsonLd = [
           </thead>
           <tbody>
             <tr><td>Heal: No Contact & Breakup</td><td>Unsent texts with an AI coach replying, SOS button, no contact tracker. iPhone and Android</td><td>Free tier. $12.99/mo or $124.99/yr</td></tr>
-            <tr><td>Text Here Instead</td><td>Unsent messages and voice notes, a streak, 90-second urge breaks, export for a therapist</td><td>Free tier. $1.99/wk or $19.99 to unlock</td></tr>
+            <tr><td>Text Here Instead</td><td>Unsent messages and voice notes, a streak, 90-second urge breaks, export for a therapist. Also has a "get your ex back" path</td><td>Free tier. $1.99/wk or $19.99 to unlock</td></tr>
             <tr><td>Don't Text</td><td>An "impulse interceptor": tap when you want to text, read 4 reality checks, choose WAIT or act anyway</td><td>Free download, passes from $0.99 a day to $7.99 for 30 days</td></tr>
             <tr><td>do not text them</td><td>Quotes, a widget, unsent drafts and an "I didn't text him" button. No account</td><td>$0.99 once</td></tr>
-            <tr><td>No Contact Companion</td><td>A 90-second pause before contact, unsent letters, a trigger journal</td><td>$7.99/wk or $29.99/yr. "There is no free trial"</td></tr>
+            <tr><td>No Contact Companion</td><td>A 90-second pause before contact, unsent letters, a trigger journal</td><td>Free download. $7.99/wk or $29.99/yr</td></tr>
             <tr><td>Get Over Him</td><td>A "text simulator" for the text to him, an AI friend, a streak</td><td>From $4.99/wk. No free features</td></tr>
             <tr><td>Better off</td><td>A "Fake Text Simulator," a log for the bad stuff, SOS breathing, an AI companion</td><td>$12.99/wk or $34.99/quarter. Subscription needed for any feature</td></tr>
             <tr><td>ExDetox</td><td>A panic button that has you write the message instead, a blunt "Roast me" mode, points for unfollowing</td><td>$3.99/wk to $39.99/yr</td></tr>
           </tbody>
         </table>
+        <h3>Which one should you pick?</h3>
+        <ul>
+          <li><strong>You need something to answer back at 1am:</strong> Heal. The coach replies to the text you didn't send.</li>
+          <li><strong>You want to record voice notes or share your writing with a therapist:</strong> Text Here Instead.</li>
+          <li><strong>You want a quick reality check and nothing else:</strong> Don't Text.</li>
+          <li><strong>You want to count days more than write:</strong> see <a href="/no-contact-app/">which no contact apps are free</a>.</li>
+        </ul>
         <p>
           If you want the smallest possible tool, a $0.99 app or our free browser tool does the job. If you want something that talks back and tracks your days too, Heal is built for that. For full reviews, see <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a> and <a href="/blog/articles/heal-vs-get-over-him-app/">Get Over Him vs Heal</a>.
         </p>
@@ -181,7 +206,7 @@ const jsonLd = [
         <ul>
           <li>Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. <em>Psychological Science</em>, 8(3), 162 to 166.</li>
           <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
-          <li>App details and prices from each app's US App Store listing, checked {checked}.</li>
+          <li>App details and prices from each app's US App Store listing, checked {checked} (Don't Text and do not text them: November 18, 2026).</li>
         </ul>
       </div>
     </article>

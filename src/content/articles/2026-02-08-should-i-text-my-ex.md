@@ -199,7 +199,7 @@ Instead:
 3.  Read it out loud.
 4.  Ask yourself: "If I got this text from them, how would I feel?"
 
-Heal's fake text feature lets you practice the message, get an AI reality-check, and see whether your urge is about healing or hope.
+Heal is [the app you open instead of texting your ex](/app-to-stop-texting-your-ex/). Its fake text feature lets you practice the message, get an AI reality-check, and see whether your urge is about healing or hope.
 
 **Why this works:**
 
