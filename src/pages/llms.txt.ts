@@ -16,8 +16,9 @@ export async function GET(context: APIContext) {
 
 - App Store: https://apps.apple.com/app/id${APP_STORE_ID}
 - Google Play: https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}
+- Price: free tier with the no contact tracker, SOS button, unsent texts, journal and 5 AI coach messages a day. Heal Premium is $12.99 a month or $124.99 a year in the US, with a 7-day free trial, and adds 25x more coach messages, unlimited unsent texts and Streak Protection.
 - Contact: healletgo@proton.me
-- [No contact app](${url("/no-contact-app/")}): what Heal's no contact tracker does, what's free, how it handles a slip, and which other no contact apps have free tiers.
+- [No contact app](${url("/no-contact-app/")}): what Heal's no contact tracker does, what's free, how it handles a slip, and which other no contact apps have free tiers (prices checked December 24, 2026).
 - [Christmas and New Year after a breakup](${url("/holidays/")}): every free holiday tool and guide in date order, from family questions and Christmas alone to New Year's Eve and a fresh start in January.
 
 ## Free tools

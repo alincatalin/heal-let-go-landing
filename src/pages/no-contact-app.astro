@@ -11,7 +11,7 @@ import slips from "../assets/screens/progress-slips.png";
 
 // App-intent landing page for "no contact app" / "free no contact app" searches (GSC Jul to Oct 2026).
 // Competitor facts come from each app's US store listing, checked on the date below.
-const checked = "November 18, 2026";
+const checked = "December 24, 2026";
 const title = "Free No Contact App: Day Counter and SOS Button | Heal";
 const description =
   "Heal is a free no contact app for iPhone and Android: a day counter that keeps your total if you slip, an SOS button for the urge and a chat that never sends.";
@@ -27,7 +27,22 @@ const faq = [
   {
     question: "What is the best free no contact app?",
     answer:
-      "It depends on what you need free. Heal keeps the tracker, SOS button, journal and 5 AI coach messages a day free. Let Them Go keeps its tracker and plant free, and Breakup App: Let it Go keeps its tracker and community free. Most other trackers ask for a subscription early.",
+      "It depends on what you need free. Heal keeps the tracker, SOS button, unsent texts, journal and 5 AI coach messages a day free on iPhone and Android. Let Them Go keeps its streak, plant and community free, but its panic button and journal are paid. Letitgo keeps its tracker, journal and community free. Get Over Him and NoContact: Breakup Tracker need a subscription for their core features.",
+  },
+  {
+    question: "Which no contact app is free on both iPhone and Android?",
+    answer:
+      "Heal is free to download on both the App Store and Google Play, with the same free tier: the no contact tracker, the SOS button, unsent texts, the journal and 5 AI coach messages a day.",
+  },
+  {
+    question: "Is there a no contact app that doesn't reset to zero?",
+    answer:
+      "Heal restarts only your current streak after a slip. Your total days, longest streak and milestones stay, so three weeks of effort don't disappear because of one text. If you want the streak itself protected, that's Streak Protection in Premium.",
+  },
+  {
+    question: "Is it worth paying for a no contact app?",
+    answer:
+      "Start free. If all you need is the count and a way through the urge, Heal's free tier covers it. Premium ($12.99 a month or $124.99 a year in the US) makes sense if you talk to the coach most nights, since it adds 25x more messages, or if you want unlimited unsent texts and Streak Protection. The first 7 days are free, so you can find out before you pay.",
   },
   {
     question: "What happens if I break no contact in the app?",
@@ -62,7 +77,7 @@ const jsonLd = [
     description,
     about: { "@id": `${site}#app` },
     publisher: { "@id": `${site}#organization` },
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-24",
   },
   {
     "@context": "https://schema.org",
@@ -142,10 +157,10 @@ const jsonLd = [
       <div class="prose-heal">
         <h2 id="free" class="scroll-mt-24">Is there a free no contact app?</h2>
         <p>
-          Yes, a few, though most "free" trackers put the useful parts behind a subscription. Here's what each one keeps free:
+          <strong>Yes. Heal is a free no contact app for iPhone and Android: the day counter, SOS button, unsent texts, journal and 5 AI coach messages a day cost nothing, and Premium is optional at $12.99 a month.</strong> A few others have a free tier too, but many "free" trackers put the useful parts behind a subscription. Here's what each one keeps free:
         </p>
         <p class="rounded-2xl border border-hairline bg-surface-1 px-5 py-4 text-[15px]">
-          <strong>Data as of {checked}.</strong> From each app's US App Store and Google Play listing on that day. Apps change prices and free features often, the paywall can show different offers, and prices differ by country. Check the store page before you subscribe.
+          <strong>Data as of {checked}.</strong> From each app's US App Store listing on that day. Apps change prices and free features often, the paywall can show different offers, and prices differ by country. Check the store page before you subscribe.
         </p>
         <table>
           <thead>
@@ -153,16 +168,24 @@ const jsonLd = [
           </thead>
           <tbody>
             <tr><td>Heal: No Contact & Breakup</td><td>Tracker, SOS button, journal, unsent texts, 5 coach messages a day</td><td>$12.99/mo or $124.99/yr, 7-day trial</td></tr>
-            <tr><td>No Contact: Let Them Go</td><td>Tracker, a plant you water daily, quotes, sounds, some healing tools</td><td>Panic button, journal, lessons. $4.99/wk or a yearly plan</td></tr>
-            <tr><td>Breakup App: Let it Go</td><td>Tracker, journal, affirmations, community</td><td>Premium plans and human "healer" chats, $9.99 to $139</td></tr>
+            <tr><td>No Contact - Let Them Go</td><td>Streak, a plant you grow, quotes, community, some healing tools</td><td>Panic button, journal, mood log, lessons. $8.99/wk, or $49.99 to $99.99/yr</td></tr>
+            <tr><td>No Contact Breakup App Letitgo</td><td>Tracker, journal, affirmations, community</td><td>$9.99/mo or $69/yr. Human "healer" chats cost extra</td></tr>
             <tr><td>Text Here Instead</td><td>A "generous free tier" (the listing doesn't say which features)</td><td>$1.99/wk or $19.99 to unlock</td></tr>
-            <tr><td>No Contact: AI Breakup Help</td><td>Basic features after onboarding, plus a free web counter</td><td>"Full access requires a subscription," $3.99/wk to $69.99, 3-day trial</td></tr>
+            <tr><td>No Contact: AI Breakup Help</td><td>"Basic features" after onboarding</td><td>"Full access requires a subscription," from $3.99/wk</td></tr>
             <tr><td>NoContact: Breakup Tracker</td><td>Nothing listed: "Subscription required"</td><td>$1.99/wk to $9.99/yr</td></tr>
-            <tr><td>Get Over Him</td><td>Nothing: "There are no free features"</td><td>From $4.99 a week</td></tr>
+            <tr><td>Get Over Him</td><td>Nothing: "There are no free features"</td><td>From $4.99/wk</td></tr>
           </tbody>
         </table>
+        <h3>Which one should you pick?</h3>
+        <ul>
+          <li><strong>You keep almost texting them:</strong> Heal, or our page on <a href="/app-to-stop-texting-your-ex/">apps to stop texting your ex</a>. The count won't help much if the hard part is 1am.</li>
+          <li><strong>You're scared one slip will undo everything:</strong> Heal, because your total and milestones stay.</li>
+          <li><strong>You want a gentle daily ritual:</strong> Let Them Go, for the plant that grows with your streak.</li>
+          <li><strong>You want other people going through it:</strong> Letitgo, which keeps its community free.</li>
+          <li><strong>You only want a number:</strong> our <a href="/tools/no-contact-counter/">free no contact counter</a>. No download, no account.</li>
+        </ul>
         <p>
-          Prices change often and the paywall decides what you're offered, so check before you subscribe. For longer reviews, see <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a>, <a href="/blog/articles/heal-vs-get-over-him-app/">Get Over Him vs Heal</a> and <a href="/blog/articles/heal-vs-let-them-go-app/">Let Them Go vs Heal</a>.
+          For longer reviews, see <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a>, <a href="/blog/articles/heal-vs-get-over-him-app/">Get Over Him vs Heal</a> and <a href="/blog/articles/heal-vs-let-them-go-app/">Let Them Go vs Heal</a>.
         </p>
 
         <h2>Do no contact apps actually help?</h2>
@@ -187,7 +210,7 @@ const jsonLd = [
         <ul>
           <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
           <li>Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. <em>Psychological Science</em>, 8(3), 162 to 166.</li>
-          <li>App details and prices from each app's US App Store and Google Play listing, and nocontact.app, checked {checked}.</li>
+          <li>App details and prices from each app's US App Store listing, checked {checked}.</li>
         </ul>
       </div>
     </article>
