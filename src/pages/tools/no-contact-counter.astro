@@ -1,5 +1,5 @@
 ---
-import { ArrowRight, CalendarPlus, Download, RotateCcw, Share2 } from "@lucide/astro";
+import { ArrowRight, CalendarPlus, ChevronLeft, ChevronRight, Download, RotateCcw, Share2 } from "@lucide/astro";
 import Base from "../../layouts/Base.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import Footer from "../../components/Footer.astro";
@@ -7,9 +7,9 @@ import MoreTools from "../../components/MoreTools.astro";
 import StoreButtons from "../../components/StoreButtons.astro";
 import { appStorePage } from "../../lib/store";
 
-const title = "No Contact Counter: How Many Days of No Contact? | Free";
+const title = "No Contact Counter and Tracker: Days, Calendar, Timer";
 const description =
-  "Free no contact counter: pick the day you last contacted your ex and see which day of no contact you're on, your next milestone and what that day tends to feel like.";
+  "Free no contact tracker, no sign-up: pick your last contact date and see your day count, a calendar of every day you made it, a live timer and your next milestone.";
 
 // Milestones the counter tracks. `post` is the closest article in the day series.
 const milestones = [
@@ -32,6 +32,16 @@ const faq = [
     question: "How do I count days of no contact?",
     answer:
       "Day 1 is the first full day after the last time you contacted them. If you last texted on a Monday, Tuesday is day 1. Contact means anything you start: a text, call, DM, email, comment, or a like or story view on purpose. If they message you and you don't reply, your count keeps going.",
+  },
+  {
+    question: "Is there a no contact calendar I can use?",
+    answer:
+      "Yes, it's on this page. Enter the date you last contacted them and the calendar fills in every day you've made it, with the milestones marked ahead. You can also add the milestones to your phone's calendar as a file.",
+  },
+  {
+    question: "Is there a no contact timer that counts hours and minutes?",
+    answer:
+      "Yes. Add the time of your last message as well as the date, and this page shows a live timer in days, hours, minutes and seconds. It helps most in the first three days, when a whole day feels too long to count.",
   },
   {
     question: "Does one slip reset no contact?",
@@ -107,10 +117,10 @@ const inputClass =
     <div class="mx-auto max-w-[44rem] px-4 py-12 sm:px-6 md:py-16">
       <header class="mb-10 space-y-5 text-center">
         <p class="eyebrow text-lavender">Free · no sign-up · stays on your device</p>
-        <h1 class="text-[2.4rem] leading-[1.1] sm:text-5xl">No Contact Counter</h1>
+        <h1 class="text-[2.4rem] leading-[1.1] sm:text-5xl">No Contact Counter and Tracker</h1>
         <p class="lede">
-          Pick the last day you contacted your ex. See which day of no contact you're on, your next milestone, and what
-          people often feel around now.
+          Pick the last day you contacted your ex. See which day of no contact you're on, every day you've made it on a
+          calendar, and what people often feel around now.
         </p>
       </header>
 
@@ -119,6 +129,10 @@ const inputClass =
           <span class="text-xl font-semibold text-ink">When did you last contact them?</span>
           <span class="block text-[15px] text-ink-soft">A text, call, DM or comment you started. Their messages don't count.</span>
           <input id="since" name="since" type="date" required class={inputClass} />
+        </label>
+        <label class="block space-y-2">
+          <span class="text-[15px] font-semibold text-ink">What time? <span class="font-normal text-ink-muted">Optional, for the live timer</span></span>
+          <input id="time" name="time" type="time" class={inputClass} />
         </label>
         <p id="form-error" class="text-sm text-[#f49aa7]" hidden>Pick a date first.</p>
         <button type="submit" class="btn btn-primary w-full justify-center">Count my days <ArrowRight /></button>
@@ -129,6 +143,7 @@ const inputClass =
           <p id="r-eyebrow" class="eyebrow text-lavender">No contact</p>
           <p class="mt-2 font-display text-[5.5rem] leading-none text-ink" id="r-day">0</p>
           <p id="r-sub" class="mt-2 text-lg text-ink-soft"></p>
+          <p id="r-timer" class="mt-3 text-[17px] font-semibold tabular-nums text-lavender" role="timer" aria-live="off" hidden></p>
           <div class="mx-auto mt-6 h-2 max-w-sm overflow-hidden rounded-full bg-surface-1" aria-hidden="true">
             <div id="r-bar" class="h-full rounded-full bg-[#a48bf7]" style="width:0%"></div>
           </div>
@@ -141,6 +156,17 @@ const inputClass =
           <a id="r-post" href="/blog/articles/no-contact-day-by-day/" class="inline-flex items-center gap-2 font-semibold text-lavender">
             Read what this stretch is like <ArrowRight class="h-4 w-4" />
           </a>
+        </div>
+
+        <div class="card-raised p-6 md:p-8">
+          <p class="eyebrow text-lavender">Your no contact calendar</p>
+          <div class="mt-3 flex items-center justify-between gap-3">
+            <button type="button" id="cal-prev" class="btn btn-quiet h-11 px-3" aria-label="Previous month"><ChevronLeft /></button>
+            <p id="cal-title" class="font-display text-2xl text-ink" aria-live="polite"></p>
+            <button type="button" id="cal-next" class="btn btn-quiet h-11 px-3" aria-label="Next month"><ChevronRight /></button>
+          </div>
+          <div id="cal-grid" class="mt-4 grid grid-cols-7 gap-1.5 text-center text-[15px]"></div>
+          <p class="mt-4 text-sm text-ink-muted">Filled days are days you didn't contact them. Outlined days are milestones.</p>
         </div>
 
         <div class="card-raised p-6 md:p-8">
@@ -184,6 +210,21 @@ const inputClass =
           day after your last message, call or comment. Seeing the number helps on days when it feels like nothing has
           changed. This one is free, needs no account, and remembers your date only in your own browser.
         </p>
+
+        <h2>Counter, calendar, timer or app: which do you need?</h2>
+        <p>They all track the same thing. The difference is which kind of day they help with.</p>
+        <table>
+          <thead>
+            <tr><th>What you want</th><th>Use</th><th>Where</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>To know what day you're on</td><td>The day counter</td><td>This page</td></tr>
+            <tr><td>To see the whole month at once</td><td>The no contact calendar</td><td>This page, after you add your date</td></tr>
+            <tr><td>To get through the first 72 hours</td><td>The live timer, in hours and minutes</td><td>This page, if you add the time</td></tr>
+            <tr><td>To keep your total after a slip</td><td>A tracker that saves your history</td><td>The <a href="/no-contact-app/">free Heal app</a></td></tr>
+            <tr><td>To not text them at 1am</td><td>An SOS button and a chat that never sends</td><td>An <a href="/app-to-stop-texting-your-ex/">app to stop texting your ex</a></td></tr>
+          </tbody>
+        </table>
 
         <h2>What each no contact milestone tends to feel like</h2>
         <p>Everyone's timeline is different. These are common patterns, not rules.</p>
@@ -278,6 +319,17 @@ const inputClass =
   const todayIso = new Date().toLocaleDateString("en-CA");
   since.max = todayIso;
 
+  const time = document.getElementById("time") as HTMLInputElement;
+  const TIME_KEY = "heal-no-contact-time";
+  const timeStore = {
+    get: () => {
+      try { return localStorage.getItem(TIME_KEY) ?? ""; } catch { return ""; }
+    },
+    set: (v: string) => {
+      try { v ? localStorage.setItem(TIME_KEY, v) : localStorage.removeItem(TIME_KEY); } catch { /* private mode */ }
+    },
+  };
+
   const parse = (iso: string) => {
     const [y, m, d] = iso.split("-").map(Number);
     return new Date(y, m - 1, d);
@@ -292,6 +344,75 @@ const inputClass =
   const dayOf = (iso: string) => Math.max(0, Math.round((today().getTime() - parse(iso).getTime()) / 86400000));
 
   let current = 0;
+
+  // Live timer, only when the visitor gave a time.
+  let ticking: number | undefined;
+  function renderTimer(iso: string) {
+    window.clearInterval(ticking);
+    const el = $("r-timer");
+    const [h, m] = time.value.split(":").map(Number);
+    el.hidden = !time.value;
+    if (!time.value) return;
+    const from = parse(iso);
+    from.setHours(h, m);
+    const tick = () => {
+      const s = Math.max(0, Math.floor((Date.now() - from.getTime()) / 1000));
+      el.textContent = `${Math.floor(s / 86400)}d ${Math.floor(s / 3600) % 24}h ${Math.floor(s / 60) % 60}m ${s % 60}s since your last message`;
+    };
+    tick();
+    ticking = window.setInterval(tick, 1000);
+  }
+
+  // Month calendar: filled = a day without contact, outlined = a milestone still ahead.
+  let shown = new Date();
+  function renderCalendar(iso: string) {
+    const start = parse(iso);
+    const now = today();
+    const first = new Date(shown.getFullYear(), shown.getMonth(), 1);
+    $("cal-title").textContent = first.toLocaleDateString(undefined, { month: "long", year: "numeric" });
+    ($("cal-prev") as HTMLButtonElement).disabled = first <= start;
+    ($("cal-next") as HTMLButtonElement).disabled = first > addDays(start, 365);
+    const cell = (text: string, className: string, label?: string) => {
+      const el = document.createElement("div");
+      el.className = `grid aspect-square place-items-center rounded-xl ${className}`;
+      el.textContent = text;
+      if (label) {
+        el.title = label;
+        el.setAttribute("role", "img");
+        el.setAttribute("aria-label", label);
+      }
+      return el;
+    };
+    const cells: HTMLElement[] = [];
+    for (let i = 0; i < 7; i++) {
+      const name = new Date(2024, 0, 1 + i).toLocaleDateString(undefined, { weekday: "short" });
+      const head = document.createElement("div");
+      head.className = "pb-1 text-xs text-ink-muted";
+      head.textContent = name.slice(0, 2);
+      cells.push(head);
+    }
+    for (let i = (first.getDay() + 6) % 7; i > 0; i--) cells.push(cell("", ""));
+    const count = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+    for (let d = 1; d <= count; d++) {
+      const date = new Date(first.getFullYear(), first.getMonth(), d);
+      const n = Math.round((date.getTime() - start.getTime()) / 86400000);
+      const milestone = milestones.find((m) => m.day === n);
+      const isToday = date.getTime() === now.getTime();
+      const ring = isToday ? " ring-2 ring-ink" : milestone ? " ring-2 ring-[#a48bf7]" : "";
+      if (n === 0) cells.push(cell(String(d), `text-ink-muted border border-hairline${ring}`, `${fmt(date)}: last contact`));
+      else if (n > 0 && date <= now)
+        cells.push(cell(String(d), `bg-[#a48bf7]/30 font-semibold text-ink${ring}`, `${fmt(date)}: day ${n}${milestone ? ", milestone" : ""}${isToday ? ", today" : ""}`));
+      else if (milestone) cells.push(cell(String(d), `text-lavender${ring}`, `${fmt(date)}: ${milestone.label} milestone`));
+      else cells.push(cell(String(d), "text-ink-muted/70"));
+    }
+    $("cal-grid").replaceChildren(...cells);
+  }
+  const moveMonth = (by: number) => {
+    shown = new Date(shown.getFullYear(), shown.getMonth() + by, 1);
+    renderCalendar(since.value);
+  };
+  $("cal-prev").addEventListener("click", () => moveMonth(-1));
+  $("cal-next").addEventListener("click", () => moveMonth(1));
 
   function render(iso: string) {
     const day = dayOf(iso);
@@ -336,6 +457,9 @@ const inputClass =
       }),
     );
 
+    shown = today();
+    renderCalendar(iso);
+    renderTimer(iso);
     result.hidden = false;
   }
 
@@ -404,6 +528,7 @@ const inputClass =
     }
     error.hidden = true;
     store.set(since.value);
+    timeStore.set(time.value);
     render(since.value);
     result.scrollIntoView({ behavior: "smooth", block: "start" });
     track("counted");
@@ -445,6 +570,8 @@ const inputClass =
     if (current > 0) $("slip-prev").textContent = `Your last run was ${current} ${current === 1 ? "day" : "days"}. That still happened.`;
     store.clear();
     since.value = todayIso;
+    time.value = "";
+    timeStore.set("");
     $("slip").hidden = false;
     render(todayIso);
     store.set(todayIso);
@@ -456,6 +583,7 @@ const inputClass =
   const saved = /^\d{4}-\d{2}-\d{2}$/.test(fromUrl) ? fromUrl : store.get();
   if (saved && saved <= todayIso) {
     since.value = saved;
+    if (!fromUrl) time.value = timeStore.get();
     render(saved);
   }
 </script>

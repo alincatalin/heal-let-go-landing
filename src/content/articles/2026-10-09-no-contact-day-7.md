@@ -98,7 +98,7 @@ That's what healing looks like this early. It doesn't feel like a breakthrough. 
 
 ## What If You Broke No Contact This Week?
 
-Then today is day one again, and that's okay. It's not a reset of everything you learned this week. You know your danger hours better now. You know what the urge feels like and that it passes. Start the count again, and use the [day 1 setup](/blog/articles/no-contact-day-1/) to close whatever gap let you slip.
+Then today is day one again, and that's okay. It's not a reset of everything you learned this week. You know your danger hours better now. You know what the urge feels like and that it passes. Start the count again on your [no contact tracker](/tools/no-contact-counter/), and use the [day 1 setup](/blog/articles/no-contact-day-1/) to close whatever gap let you slip.
 
 ## What Comes Next
 

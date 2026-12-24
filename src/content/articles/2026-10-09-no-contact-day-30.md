@@ -56,7 +56,7 @@ At one month, people usually take one of three paths. None is automatically righ
 
 ### Option 1: Keep going
 
-If you still feel a strong pull toward them, if you'd be texting hoping for something, or if you're not sure, extending no contact is the safe default. Many people set a new target of 60 or 90 days. You don't have to announce it. Just keep the count going.
+If you still feel a strong pull toward them, if you'd be texting hoping for something, or if you're not sure, extending no contact is the safe default. Many people set a new target of 60 or 90 days. You don't have to announce it. Just keep the count going, and look back at your [no contact calendar](/tools/no-contact-counter/) when you doubt you've moved.
 
 ### Option 2: Reach out for a specific, practical reason
 
