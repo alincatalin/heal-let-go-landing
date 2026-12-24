@@ -3,7 +3,7 @@ import "@fontsource-variable/fraunces/opsz.css";
 import "@fontsource-variable/fraunces/opsz-italic.css";
 import "@fontsource-variable/figtree/wght.css";
 import "../styles/global.css";
-import { APP_STORE_ID, SHOW_SMART_APP_BANNER } from "../lib/store";
+import { APP_STORE_ID, SHOW_SMART_APP_BANNER, type StoreTest } from "../lib/store";
 
 interface Props {
   title: string;
@@ -17,6 +17,7 @@ interface Props {
   storeSource?: string;
   storeCampaign?: string;
   storePage?: string;
+  storeTest?: StoreTest;
 }
 
 const {
@@ -31,6 +32,7 @@ const {
   storeSource = "landing",
   storeCampaign,
   storePage,
+  storeTest,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -82,7 +84,7 @@ const imageUrl = new URL(image, Astro.site);
     </script>
     <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="7154e013-7126-49fd-bee9-b2a9e1b2cfaa"></script>
   </head>
-  <body class="min-h-screen bg-night text-ink font-sans" data-store-source={storeSource} data-store-campaign={storeCampaign} data-store-page={storePage}>
+  <body class="min-h-screen bg-night text-ink font-sans" data-store-source={storeSource} data-store-campaign={storeCampaign} data-store-page={storePage} data-store-test-name={storeTest?.name} data-store-test-page={storeTest?.page}>
     <slot />
     <p class="embed-credit">Free tool by <a href="https://tryheal.app/?utm_source=embed&utm_medium=referral" target="_blank" rel="noopener">Heal</a>, the app you open instead of texting your ex.</p>
     <script>

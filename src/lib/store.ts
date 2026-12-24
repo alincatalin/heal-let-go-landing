@@ -46,6 +46,25 @@ export function playStoreUrl(source: string, campaign?: string, medium = "web") 
   return url.toString();
 }
 
+// Store page test: half of a page's iPhone visitors get another App Store page, and each half carries
+// its own campaign (`<name>-a` = default store page, `<name>-b` = `page`), so App Store Connect
+// compares them side by side. Visits with their own UTM source (tiktok, chatgpt.com...) stay out.
+// To end a test, remove `storeTest` from the page and set its `storePage` to the winner.
+export type StoreTest = { name: string; page: string };
+
+function storeTestArm(name: string): "a" | "b" {
+  const key = `heal-store-test-${name}`;
+  const pick = Math.random() < 0.5 ? "a" : "b";
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved === "a" || saved === "b") return saved;
+    localStorage.setItem(key, pick);
+  } catch {
+    // Storage blocked: the visitor may switch halves on their next visit, which is fine.
+  }
+  return pick;
+}
+
 export type Platform = "ios" | "android";
 
 export function detectPlatform(userAgent: string): Platform | undefined {
@@ -90,18 +109,20 @@ export function tagStoreLinks(doc: Document, location: Location, userAgent: stri
   const body = doc.body.dataset;
   const source = utm?.source ?? body.storeSource ?? "web";
   const campaign = utm?.campaign ?? body.storeCampaign ?? undefined;
-  const page = body.storePage || undefined;
+  const arm = !utm && body.storeTestName ? storeTestArm(body.storeTestName) : undefined;
+  const page = (arm === "b" ? body.storeTestPage : body.storePage) || undefined;
+  const iosSource = arm ? `${body.storeTestName}-${arm}` : source;
   const medium = utm?.medium;
   const platform = detectPlatform(userAgent);
 
   doc.querySelectorAll<HTMLAnchorElement>('a[href^="https://apps.apple.com/"]').forEach((a) => {
-    a.href = appStoreUrl(source, campaign, page);
+    a.href = appStoreUrl(iosSource, campaign, page);
   });
   doc.querySelectorAll<HTMLAnchorElement>('a[href^="https://play.google.com/store/"]').forEach((a) => {
     a.href = playStoreUrl(source, campaign, medium);
   });
   doc.querySelectorAll<HTMLAnchorElement>('a[data-platform="auto"]').forEach((a) => {
-    a.href = platform === "android" ? playStoreUrl(source, campaign, medium) : appStoreUrl(source, campaign, page);
+    a.href = platform === "android" ? playStoreUrl(source, campaign, medium) : appStoreUrl(iosSource, campaign, page);
   });
   doc.querySelectorAll<HTMLAnchorElement>('a[href^="https://apps.apple.com/"], a[href^="https://play.google.com/store/"]').forEach((a) => {
     a.dataset.source = source;
