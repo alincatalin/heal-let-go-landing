@@ -99,7 +99,7 @@ For many people, week three brings longer stretches of normal, which makes the r
 
 ### Day 15
 
-Halfway through the month. You may notice you've stopped counting hours and started counting days. **What helps:** pick one routine the relationship crowded out and put it back in your week on purpose.
+Halfway through the month. You may notice you've stopped counting hours and started counting days. (A [no contact calendar](/tools/no-contact-counter/) shows all fifteen filled in.) **What helps:** pick one routine the relationship crowded out and put it back in your week on purpose.
 
 ### Day 16
 

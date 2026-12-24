@@ -479,7 +479,7 @@ If you're starting no contact today, here's your action list:
 2. **Mute them everywhere.** Instagram, Twitter, TikTok, everything.
 3. **Tell someone.** A friend, a therapist, an internet stranger. Accountability helps.
 4. **Write down why.** Why the relationship ended. How you felt. What you need to remember when this gets hard.
-5. **Track your progress.** Use an app, a calendar, a journal. Something that lets you see how far you've come.
+5. **Track your progress.** Use an app, our free [no contact tracker and calendar](/tools/no-contact-counter/), a journal. Something that lets you see how far you've come.
 
 The next few weeks are going to be hard. You're going to want to break this a hundred times.
 

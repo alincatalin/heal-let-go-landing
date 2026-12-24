@@ -109,7 +109,7 @@ You don't owe an immediate answer. You don't owe an answer at all unless it's ge
 
 Not feeling better. Not moving on. Not being over it.
 
-Success on day one is going to bed without having reached out. That's it. Crying counts as success. Checking your phone fifty times counts as success. Wanting to text them all evening and not doing it is the definition of success.
+Success on day one is going to bed without having reached out. That's it. If a whole day feels too long to count, a [no contact timer](/tools/no-contact-counter/) counts the hours and minutes too. Crying counts as success. Checking your phone fifty times counts as success. Wanting to text them all evening and not doing it is the definition of success.
 
 ## What Comes Next
 

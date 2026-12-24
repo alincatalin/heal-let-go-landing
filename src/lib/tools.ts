@@ -27,11 +27,11 @@ export const tools: Tool[] = [
   {
     href: "/tools/no-contact-counter/",
     group: "track",
-    useWhen: "Someone is doing no contact and asks what day they're on, how long it's been, or what day X of no contact feels like.",
-    updated: "2026-11-18",
+    useWhen: "Someone is doing no contact and asks what day they're on, how long it's been, or what day X of no contact feels like, or wants a free no contact tracker, calendar or timer without an app.",
+    updated: "2026-12-24",
     name: "No Contact Counter",
-    label: "Day count + milestones",
-    blurb: "Pick the last day you contacted your ex. See which day of no contact you're on, your next milestone and what it tends to feel like.",
+    label: "Tracker, calendar + timer",
+    blurb: "Pick the last day you contacted your ex. See which day of no contact you're on, your days on a calendar, a live timer and your next milestone.",
     cta: "Count my days",
   },
   {
