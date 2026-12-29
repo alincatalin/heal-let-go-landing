@@ -59,6 +59,7 @@ Keep these to the facts. "I'll drop the box off Saturday at 10" is logistics. "I
 | They text you and you don't reply | No | Not replying keeps your no contact intact |
 | They text you and you reply | Yes | A reply is contact, even a short one |
 | Wishing them happy birthday | Yes | See [should I text my ex happy birthday](/blog/articles/should-i-text-my-ex-happy-birthday/) |
+| Texting "Happy Valentine's Day" | Yes | See [no contact on Valentine's Day](/blog/articles/no-contact-on-valentines-day/) |
 | Talking about them with mutual friends | No | Unless you're asking friends to pass a message on |
 | Unblocking them "just to look" | No, but close | It's often the step right before a message |
 

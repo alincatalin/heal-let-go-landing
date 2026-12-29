@@ -310,7 +310,7 @@ No contact isn't an absolute rule with zero exceptions. There are legitimate rea
 - "I need closure"
 - "I want to apologize"
 - "I just want to check on them"
-- "It's their birthday"
+- "It's their birthday" (or Valentine's Day: see [no contact on Valentine's Day](/blog/articles/no-contact-on-valentines-day/))
 - "Something reminded me of them"
 - "I had a dream about them"
 - "I want to be friends eventually"
