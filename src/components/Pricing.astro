@@ -6,10 +6,17 @@ import StoreButtons from "./StoreButtons.astro";
 const freePerks = [
   "No contact tracker and SOS button",
   "5 AI coach messages a day",
+  "Unsent texts that never send",
   "Private journal and mood tracking",
-  "7-day free trial of everything",
 ];
-const paidPerks = ["25x more AI coach messages", "Unlimited fake texting", "Streak Protection", "Every healing practice"];
+// What Heal+ adds, from the app's FeatureAccessPolicy (v3.5, checked 2026-12-29).
+const paidPerks = [
+  "Up to 50x more AI coach messages",
+  "Heal's read on every text you don't send",
+  "Every reading, meditation and worksheet",
+  "Backup to restore everything on a new phone",
+  "Heal's written read of your week",
+];
 ---
 
 <Section id="pricing" eyebrow="Pricing" title="Start free. Stay if it helps.">
@@ -19,8 +26,7 @@ const paidPerks = ["25x more AI coach messages", "Unlimited fake texting", "Stre
         <p class="eyebrow text-lavender">Start free</p>
         <p class="font-display text-6xl font-light leading-none">Free</p>
         <p class="text-[15px] leading-relaxed text-ink-soft">
-          Download Heal: No Contact & Breakup free on iOS or Android. The core tools stay free, and you can try everything
-          free for 7 days.
+          Download Heal: No Contact & Breakup free on iOS or Android. The core tools stay free, with no time limit.
         </p>
       </div>
       <ul class="space-y-3 text-[15px]">
@@ -38,12 +44,12 @@ const paidPerks = ["25x more AI coach messages", "Unlimited fake texting", "Stre
 
     <div class="card-raised flex flex-col gap-6 p-8 md:p-10">
       <div class="space-y-3">
-        <p class="eyebrow">Heal Premium</p>
+        <p class="eyebrow">Heal+</p>
         <p class="flex items-baseline gap-2">
-          <span class="font-display text-6xl font-light leading-none">$12.99</span>
-          <span class="text-ink-muted">/month</span>
+          <span class="font-display text-6xl font-light leading-none">$4.99</span>
+          <span class="text-ink-muted">/week</span>
         </p>
-        <p class="text-[15px] text-ink-soft">Or $124.99 a year. No commitment. Cancel anytime.</p>
+        <p class="text-[15px] text-ink-soft">3 days free. Or $12.99 a month, or $124.99 a year with 7 days free (US prices). Cancel anytime.</p>
       </div>
       <ul class="space-y-3 text-[15px]">
         {
