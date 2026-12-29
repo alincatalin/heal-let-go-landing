@@ -58,6 +58,8 @@ February 13 is when you set yourself up. In 2027 it's a Saturday.
 4. **Plan Sunday evening.** Who you'll see or call, what you'll watch, where your phone will charge.
 5. **Check your count.** The free [no contact counter](/tools/no-contact-counter/) shows which day the 14th will be and your next milestone. A number you don't want to reset is a good reason to hold on.
 
+Want the whole run-up planned? The free [Valentine's no contact challenge](/tools/valentines-challenge/) gives you one small task a day from February 1, ending on the 14th.
+
 ## What Should I Do on February 14?
 
 Keep the day full and the evening planned.
