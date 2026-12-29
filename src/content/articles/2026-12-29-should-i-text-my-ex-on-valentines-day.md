@@ -1,5 +1,5 @@
 ---
-title: "Should I Text My Ex on Valentine's Day? (Usually Not. Here's When)"
+title: "Should I Text My Ex on Valentine's Day? Usually Not"
 slug: "should-i-text-my-ex-on-valentines-day"
 date: "2026-12-29"
 category: "Texting Your Ex"
