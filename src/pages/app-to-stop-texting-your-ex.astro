@@ -12,17 +12,20 @@ import breathe from "../assets/screens/sos-breathe.png";
 // App-intent landing page for "app to stop texting your ex" / "text your ex app" / "don't text him app"
 // searches (GSC Jul to Oct 2026). Competitor facts come from each app's US App Store listing, checked on the date below.
 const checked = "December 24, 2026";
+// Heal's own features, prices and trials: heal_app v3.5 (FeatureAccessPolicy, UnsentScreen, SosScreen),
+// App Store Connect and RevenueCat, checked on healChecked.
+const healChecked = "December 29, 2026";
 const title = "The App to Stop Texting Your Ex (It Never Sends) | Heal";
 const description =
-  "Heal is the app you open instead of texting your ex: write the message in a chat that looks like theirs, it never sends, and an AI coach replies. Free.";
+  "Heal is the app you open instead of texting your ex: write the message to them, it never sends, and Heal tells you what it noticed. Free.";
 const answer =
-  "Heal is an app for iPhone and Android that you open instead of texting your ex. You write the message in a chat that looks like theirs. It never sends, and an AI coach replies instead. An SOS button gets you through the urge. It's free to download, and nothing ever reaches your ex.";
+  "Heal is an app for iPhone and Android that you open instead of texting your ex. You write the message the way you'd send it. It never sends, and Heal reads it with you and tells you what it noticed underneath. An SOS button gets you through the urge. It's free to download, and nothing ever reaches your ex.";
 
 const faq = [
   {
     question: "Is there an app that stops you from texting your ex?",
     answer:
-      "Yes. Heal gives you a chat that looks like your ex's where you can write the message without sending it, and an SOS button for the urge. It doesn't lock your phone or block anyone. It gives the urge somewhere else to go, which is usually what stops the text.",
+      "Yes. Heal gives you a screen addressed to your ex where you can write the message without sending it, and an SOS button for the urge. It doesn't lock your phone or block anyone. It gives the urge somewhere else to go, which is usually what stops the text.",
   },
   {
     question: "Can I text my ex without them knowing?",
@@ -32,7 +35,7 @@ const faq = [
   {
     question: "What app can I use instead of texting my ex?",
     answer:
-      "Heal is made for exactly that. You open it, write the text in a chat that looks like theirs, and an AI coach replies instead of your ex. It's on iPhone and Android, and unsent texts, the SOS button and 5 coach messages a day are free.",
+      "Heal is made for exactly that. You open it, write the text the way you'd send it, and Heal reads it with you instead of your ex reading it. It's on iPhone and Android, and unsent texts, the SOS button and 5 coach messages a day are free.",
   },
   {
     question: "How do I stop myself from texting my ex at night?",
@@ -47,17 +50,17 @@ const faq = [
   {
     question: "What is a fake text your ex app?",
     answer:
-      "It's an app with a texting screen that looks real but never sends. You get the words out, which takes away most of the pressure, without the reply you were dreading or the silence. Heal's version adds an AI coach that replies and asks what you were hoping they'd say.",
+      "It's an app with a texting screen that looks real but never sends. You get the words out, which takes away most of the pressure, without the reply you were dreading or the silence. Heal's version adds a short read of what you wrote: what Heal noticed underneath, and what you were hoping they'd say.",
   },
   {
     question: "Is the app to stop texting your ex free?",
     answer:
-      "Heal is free to download. The free tier keeps unsent texts, the SOS button, the no contact tracker, the journal and 5 AI coach messages a day. Premium is $12.99 a month or $124.99 a year in the US, with 7 days free to start.",
+      "Heal is free to download. The free tier keeps unsent texts, the SOS button, the no contact tracker, the journal and 5 AI coach messages a day. Heal+ is optional: $4.99 a week (3 days free), $12.99 a month or $124.99 a year (7 days free) in the US.",
   },
   {
-    question: "What does Heal Premium add if I keep wanting to text my ex?",
+    question: "What does Heal+ add if I keep wanting to text my ex?",
     answer:
-      "More room on the bad nights: 25x more AI coach messages a day, unlimited unsent texts, and Streak Protection so one slip doesn't reset your streak. If you run out of free coach messages most nights, that's when Premium makes sense. If you only need it now and then, the free tier is enough.",
+      "More room on the bad nights: Heal's read on every text you don't send (free: your first 3, then 1 a week) and up to 50x more AI coach messages a day. Writing unsent texts and the SOS button stay free. If you want the read most nights, or run out of coach messages, that's when Heal+ makes sense. If you only need it now and then, the free tier is enough.",
   },
 ];
 
@@ -72,7 +75,7 @@ const jsonLd = [
     description,
     about: { "@id": `${site}#app` },
     publisher: { "@id": `${site}#organization` },
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-31",
   },
   {
     "@context": "https://schema.org",
@@ -118,9 +121,14 @@ const jsonLd = [
 
     <article class="mx-auto max-w-3xl px-4 pb-8 sm:px-6">
       <div class="prose-heal">
+        <h2 id="is-there-an-app" class="scroll-mt-24">Is there an app to stop texting my ex?</h2>
+        <p>
+          <strong>Yes. Heal is a free app for iPhone and Android that you open instead of texting your ex.</strong> You write the message in its unsent texts, where it can't be sent, and Heal tells you what it noticed underneath. When the urge is strong, the SOS button walks you through a minute of breathing and your own reasons. Both are free with no time limit; Heal+ is optional at $4.99 a week, $12.99 a month or $124.99 a year in the US. If you're also counting days without contact, see the <a href="/no-contact-app/">free no contact app</a>.
+        </p>
+
         <h2>How does an app stop you from texting your ex?</h2>
         <p>
-          <strong>An app to stop texting your ex gives you somewhere else to put the message. In Heal, you write it in a chat that looks like theirs, it never sends, and an AI coach replies, free for 5 messages a day on iPhone and Android.</strong>
+          <strong>An app to stop texting your ex gives you somewhere else to put the message. In Heal, you write it the way you'd send it, it never sends, and Heal reads it with you. Free on iPhone and Android.</strong>
         </p>
         <p>
           It doesn't take your phone away. It catches the minute before you send. The urge usually hits late, when you're alone, after a trigger: a photo, a song, a date on the calendar. Urges rise and then pass, and the trick is having something to do with your hands while this one does.
@@ -131,9 +139,9 @@ const jsonLd = [
             <tr><th>When this happens</th><th>Do this in Heal</th></tr>
           </thead>
           <tbody>
-            <tr><td>You've typed the message and your thumb is on send</td><td>Write it in unsent texts instead. A chat that looks like theirs, but nothing leaves the app</td></tr>
-            <tr><td>You need them to know how you feel</td><td>Keep writing. The AI coach replies and asks what you were hoping they'd say back</td></tr>
-            <tr><td>The urge is physical: racing heart, can't sit still</td><td>Tap SOS: name what's happening, then breathe with it for a minute</td></tr>
+            <tr><td>You've typed the message and your thumb is on send</td><td>Write it in unsent texts instead. It looks like a text to them, stamped "not sent", and nothing leaves the app</td></tr>
+            <tr><td>You need them to know how you feel</td><td>Tap "Don't send. Read it with Heal". Heal tells you what it noticed underneath, then you keep it in your journal or let it go</td></tr>
+            <tr><td>The urge is physical: racing heart, can't sit still</td><td>Tap SOS: name what's happening, then breathe with it for a minute. Crisis help is one tap away on every step</td></tr>
             <tr><td>You forgot why you stopped talking</td><td>Read the reasons you wrote down on a better day</td></tr>
             <tr><td>You need a real person</td><td>Text one of up to three people you trust, straight from SOS</td></tr>
             <tr><td>You sent it anyway</td><td>Log the slip. Your total days stay, and a new streak starts today</td></tr>
@@ -166,7 +174,7 @@ const jsonLd = [
             <tr><th>App</th><th>How it works</th><th>Price</th></tr>
           </thead>
           <tbody>
-            <tr><td>Heal: No Contact & Breakup</td><td>Unsent texts with an AI coach replying, SOS button, no contact tracker. iPhone and Android</td><td>Free tier. $12.99/mo or $124.99/yr</td></tr>
+            <tr><td>Heal: No Contact & Breakup</td><td>Unsent texts with a read of what you wrote, SOS button, AI coach, no contact tracker. iPhone and Android</td><td>Free tier, no time limit. Heal+: $4.99/wk (3-day trial), $12.99/mo, or $124.99/yr (7-day trial)</td></tr>
             <tr><td>Text Here Instead</td><td>Unsent messages and voice notes, a streak, 90-second urge breaks, export for a therapist. Also has a "get your ex back" path</td><td>Free tier. $1.99/wk or $19.99 to unlock</td></tr>
             <tr><td>Don't Text</td><td>An "impulse interceptor": tap when you want to text, read 4 reality checks, choose WAIT or act anyway</td><td>Free download, passes from $0.99 a day to $7.99 for 30 days</td></tr>
             <tr><td>do not text them</td><td>Quotes, a widget, unsent drafts and an "I didn't text him" button. No account</td><td>$0.99 once</td></tr>
@@ -178,13 +186,13 @@ const jsonLd = [
         </table>
         <h3>Which one should you pick?</h3>
         <ul>
-          <li><strong>You need something to answer back at 1am:</strong> Heal. The coach replies to the text you didn't send.</li>
+          <li><strong>You need something to answer back at 1am:</strong> Heal. It reads the text you didn't send, and the coach is there to talk it through.</li>
           <li><strong>You want to record voice notes or share your writing with a therapist:</strong> Text Here Instead.</li>
           <li><strong>You want a quick reality check and nothing else:</strong> Don't Text.</li>
           <li><strong>You want to count days more than write:</strong> see <a href="/no-contact-app/">which no contact apps are free</a>.</li>
         </ul>
         <p>
-          If you want the smallest possible tool, a $0.99 app or our free browser tool does the job. If you want something that talks back and tracks your days too, Heal is built for that. For full reviews, see <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a> and <a href="/blog/articles/heal-vs-get-over-him-app/">Get Over Him vs Heal</a>.
+          If you want the smallest possible tool, a $0.99 app or our free browser tool does the job. If you want something that reads what you wrote, talks it through and tracks your days too, Heal is built for that. For full reviews, see <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a> and <a href="/blog/articles/heal-vs-get-over-him-app/">Get Over Him vs Heal</a>.
         </p>
 
         <h2>What if you don't want an app?</h2>
@@ -206,14 +214,14 @@ const jsonLd = [
         <ul>
           <li>Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. <em>Psychological Science</em>, 8(3), 162 to 166.</li>
           <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
-          <li>App details and prices from each app's US App Store listing, checked {checked} (Don't Text and do not text them: November 18, 2026).</li>
+          <li>App details and prices from each app's US App Store listing, checked {checked} (Don't Text and do not text them: November 18, 2026). Heal's prices and trials from App Store Connect, checked {healChecked}.</li>
         </ul>
       </div>
     </article>
 
     <FinalCTA
       title="Next time, open Heal instead."
-      text="Write everything you want to say to them. It never sends, and the coach replies. Free on iPhone and Android."
+      text="Write everything you want to say to them. It never sends, and Heal reads it with you. Free on iPhone and Android."
       matchDevice
     />
   </main>

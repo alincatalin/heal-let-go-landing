@@ -65,7 +65,7 @@ The first hour is when you're most likely to send something you wouldn't send to
 1. **Don't reply yet.** There's no deadline. A fast reply mostly tells them you were waiting.
 2. **Put the phone down for ten minutes.** Walk, shower, make tea. The first surge of feeling passes faster than it feels like it will.
 3. **Tell one person.** A friend who knows the story can say what you'd say to them if it were their ex.
-4. **Write your reply somewhere it can't send.** Get it all out: the angry version, the hopeful version, the "I miss you too". Our free [unsent text tool](/tools/unsent-text/) works for this, and so does Heal.
+4. **Write your reply somewhere it can't send.** Get it all out: the angry version, the hopeful version, the "I miss you too". Our free [unsent text tool](/tools/unsent-text/) works for this, and so does Heal, an [app to stop texting your ex](/app-to-stop-texting-your-ex/) that never sends what you write.
 5. **Sleep on it.** Decide in daylight, not at 1am. Feelings are louder at night, and so are bad decisions about exes.
 
 ## Three Questions Before You Reply
