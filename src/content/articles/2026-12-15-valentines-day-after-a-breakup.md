@@ -50,6 +50,8 @@ Decide by early February which kind of day you want, then plan it in blocks. Her
 | A normal day | Work, gym, usual routine. In 2027 it's a Sunday, so treat it like any Sunday | Couples content in your feed. Mute for 48 hours |
 | A hard day | Low expectations, comfort food, early night | Late-night texting. Archive the chat the night before |
 
+Doing no contact? Here's how to keep your count through the day: [no contact on Valentine's Day](/blog/articles/no-contact-on-valentines-day/).
+
 Valentine's Day 2027 falls on a Sunday, so the weekend before is when most couple plans and posts will land. Plan Saturday as well as Sunday.
 
 ## What If I Want to Text My Ex on Valentine's Day?
