@@ -66,6 +66,7 @@ It's not okay to text your ex if:
 | You're lonely, it's late, or you've been drinking | No, wait 24 hours | The urge peaks at night and fades by morning |
 | You need your things back or have a shared lease, pet or kids | Yes, logistics only | Short, practical, no feelings attached |
 | It's their birthday | Usually no | See [should I text my ex happy birthday](/blog/articles/should-i-text-my-ex-happy-birthday/) |
+| It's Valentine's Day | No | See [should I text my ex on Valentine's Day](/blog/articles/should-i-text-my-ex-on-valentines-day/) |
 | You're in no contact | No | Breaking it resets the healing, not the relationship |
 | You've been calm for weeks and won't mind no reply | Maybe | Then it's a choice, not a craving |
 
@@ -321,6 +322,7 @@ You're human. It happens. Don't spiral. Don't send a follow-up trying to explain
 
 *   [What to Text Your Ex (and When Not To)](/blog/articles/what-to-text-your-ex/)
 *   [Should I Text My Ex Happy Birthday?](/blog/articles/should-i-text-my-ex-happy-birthday/)
+*   [Should I Text My Ex on Valentine's Day?](/blog/articles/should-i-text-my-ex-on-valentines-day/)
 *   [What to Do Instead of Texting Your Ex at 2am](/blog/articles/what-to-do-instead-of-texting-your-ex/)
 *   [The No Contact Rule: The Only Guide You Need](/blog/articles/no-contact-rule-guide/)
 *   [The Hardest Day of No Contact (And What Comes After)](/blog/articles/hardest-day-no-contact/)

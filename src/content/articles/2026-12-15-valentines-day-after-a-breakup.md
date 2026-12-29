@@ -54,7 +54,7 @@ Valentine's Day 2027 falls on a Sunday, so the weekend before is when most coupl
 
 ## What If I Want to Text My Ex on Valentine's Day?
 
-Usually don't, if you're in no contact or hoping to get back together. A Valentine's message isn't a neutral hello. It reads as "I miss you" whatever you write, and it restarts a conversation you'll spend the day waiting on. Sadness and love for an ex fade more slowly for people who stay in contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
+The full yes-or-no by situation is in [should I text my ex on Valentine's Day?](/blog/articles/should-i-text-my-ex-on-valentines-day/) The short version: usually don't, if you're in no contact or hoping to get back together. A Valentine's message isn't a neutral hello. It reads as "I miss you" whatever you write, and it restarts a conversation you'll spend the day waiting on. Sadness and love for an ex fade more slowly for people who stay in contact ([Sbarra and Emery, 2005](https://doi.org/10.1111/j.1350-4126.2005.00112.x)).
 
 When the urge comes:
 
