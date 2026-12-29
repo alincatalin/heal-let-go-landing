@@ -80,7 +80,7 @@ It's Sunday evening, the time you used to cook together. You open Heal's unsent 
 
 > I keep thinking maybe I was too harsh. We had good times. Maybe I should just say hi.
 
-The coach replies instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > Sunday evenings were yours together, so it makes sense they hurt. When you made this decision ten days ago, what were the reasons? Do they still hold?
 

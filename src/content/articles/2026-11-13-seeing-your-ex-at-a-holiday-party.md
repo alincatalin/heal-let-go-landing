@@ -138,7 +138,7 @@ It's 11:40pm. You're in the back of a car, coat still smelling of the party. You
 
 > You looked really happy tonight. Was it weird for you too? I almost came over to talk properly.
 
-The coach replies instead of them:
+Heal reads it with you and tells you what it noticed:
 
 > Seeing them tonight was a lot, and it makes sense that you want to know if it meant something to them too. If they answered, what would you need them to say? And how would you feel at 9am if they didn't?
 

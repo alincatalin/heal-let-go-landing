@@ -12,11 +12,11 @@ tool: "should-i-text-my-ex"
 cluster: "texting-your-ex"
 cta:
   title: "Write the Christmas text. It never sends."
-  text: "Heal gives you a chat that looks just like theirs. Say Merry Christmas, and everything after it. Nothing reaches them, and the coach replies instead."
+  text: "Heal gives you a chat that looks just like theirs. Say Merry Christmas, and everything after it. Nothing reaches them, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks like yours with them. Type the Merry Christmas text and everything you'd say after it. Nothing leaves your phone, and the coach answers instead. Free to start."
+  text: "Heal has a chat that looks like yours with them. Type the Merry Christmas text and everything you'd say after it. Nothing leaves your phone, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
@@ -107,7 +107,7 @@ It's 11:40 on Christmas Eve. Everyone's gone to bed and you're on the sofa with 
 
 > Merry Christmas. I walked past the market we went to last year and it got me. Hope you're having a good one.
 
-It never sends. The coach replies:
+It never sends. Heal tells you what it noticed:
 
 > That sounds like it really caught you off guard tonight. What are you hoping happens after they read it? You're on day 38. How do you want to feel at breakfast tomorrow?
 

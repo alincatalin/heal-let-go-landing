@@ -16,7 +16,7 @@ cta:
 appBox:
   feature: unsent
   title: "Send the protest text here instead"
-  text: "When the panic says \"text them now,\" type it in Heal. It looks like your chat with your ex, it never sends, and the coach replies to help you calm down. Free to start."
+  text: "When the panic says \"text them now,\" type it in Heal. It looks like your chat with your ex, it never sends, and Heal reads it with you to help you calm down. Free to start."
   button: "Write it in Heal"
 ---
 

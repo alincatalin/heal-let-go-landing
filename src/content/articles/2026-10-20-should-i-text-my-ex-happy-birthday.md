@@ -11,11 +11,11 @@ keywords: "should i text my ex happy birthday, text ex happy birthday, happy bir
 cluster: "texting-your-ex"
 cta:
   title: "Write the birthday text. It never sends."
-  text: "Heal gives you a chat that looks like theirs. Say happy birthday, and everything after it. Nothing reaches them, and the coach replies instead."
+  text: "Heal gives you a chat that looks like theirs. Say happy birthday, and everything after it. Nothing reaches them, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks just like yours with them. Type the birthday text and everything you'd say after it. Nothing leaves your phone, and the coach replies instead. Free to start."
+  text: "Heal has a chat that looks just like yours with them. Type the birthday text and everything you'd say after it. Nothing leaves your phone, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
@@ -66,7 +66,7 @@ It's 11pm on his birthday. You open Heal and type in the chat that looks like hi
 
 > Happy birthday. I hope you're having a good one. I thought about you all day.
 
-The coach answers:
+Heal tells you what it noticed:
 
 > That's a kind message, and it makes sense you'd want to send it today. Which part feels most important: the birthday wish, or "I thought about you all day"? How would you feel tomorrow if he read it and didn't reply?
 

@@ -12,7 +12,7 @@ cluster: "getting-over"
 tool: "reasons-not-to-text"
 cta:
   title: "Miss them? Tell Heal, not them."
-  text: "Heal gives you a chat that looks like theirs for every \"I miss you\" you want to send. It never sends, and the coach replies instead. Free to start."
+  text: "Heal gives you a chat that looks like theirs for every \"I miss you\" you want to send. It never sends, and Heal reads it with you instead. Free to start."
 appBox:
   feature: unsent
   title: "Type \"I miss you.\" It never sends."

@@ -66,7 +66,7 @@ It's 11pm. You've replayed the last fight three times since dinner. You open Hea
 
 > You never even said sorry for that night. Five days and nothing. Do you even care?
 
-The coach replies instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > Five days of silence after a fight that never got resolved is a lot to carry. What would an apology from him change for you tonight?
 

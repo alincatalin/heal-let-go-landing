@@ -97,7 +97,7 @@ Day 6. He's sent nothing, and you catch yourself missing the good version of him
 
 > Maybe I was too hard on you. I know you didn't mean the things you said.
 
-The coach replies instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > You're remembering the good version tonight, and that makes sense. Can I ask what happened the last time you told him that?
 

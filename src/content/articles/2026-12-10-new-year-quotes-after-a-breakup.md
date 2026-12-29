@@ -12,11 +12,11 @@ cluster: "getting-over"
 tool: "year-wrapped"
 cta:
   title: "Say it where it can't send"
-  text: "When the quote you want to post is really a message for them, write it in Heal's chat that never delivers. The coach replies instead, and your no contact count keeps going. Free on iPhone and Android."
+  text: "When the quote you want to post is really a message for them, write it in Heal's chat that never delivers. Heal reads it with you instead, and your no contact count keeps going. Free on iPhone and Android."
 appBox:
   feature: unsent
   title: "If the quote is really for them"
-  text: "Heal has a chat that looks like yours with them. Type the Happy New Year, the long version, everything. It never sends, and the coach answers instead. Free to start."
+  text: "Heal has a chat that looks like yours with them. Type the Happy New Year, the long version, everything. It never sends, and Heal reads it with you instead. Free to start."
   button: "Write it in Heal"
 ---
 

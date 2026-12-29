@@ -29,7 +29,7 @@ If you searched for "get over him app," you've probably found two apps that look
 | | Get Over Him: Breakup Healing | Heal: No Contact & Breakup |
 |---|---|---|
 | Made by | Dial Labs LLC | Independent developer |
-| Write a text to him without sending | Yes, a "text simulator" | Yes, unsent texts with an AI coach replying |
+| Write a text to him without sending | Yes, a "text simulator" | Yes, unsent texts, with Heal's read on what you wrote |
 | AI to talk to | Mochi, an "AI best friend" | AI coach, in a tone you choose |
 | No contact tracker | Yes, a streak | Yes, a streak plus total days on a calendar |
 | SOS button for the urge | Not listed | Yes |
@@ -59,7 +59,7 @@ Get Over Him is built for women getting over a man. Its listing describes four p
 
 Heal is built around one moment: you're about to text your ex. Its main parts:
 
-- **Unsent texts.** A chat that looks like theirs. You write the message, it never sends, and an AI coach replies instead and asks what you're hoping they'd say back.
+- **Unsent texts.** A chat that looks like theirs. You write the message, it never sends, and Heal reads it with you and asks what you're hoping they'd say back.
 - **SOS button.** One tap when the urge hits: breathe for a minute, then write it out, read your reasons or talk to the coach.
 - **No contact tracker.** If you slip, your streak restarts, but your total and every day you made it stay on the calendar.
 - **AI coach, private journal and a phase-by-phase path** that shows what's normal where you are.
@@ -108,7 +108,7 @@ Heal has a free tier that keeps the no contact tracker, SOS button, journal and 
 Its App Store listing covers iPhone, Mac and Vision Pro, and we couldn't confirm an Android version. Heal is on both the App Store and Google Play.
 
 **Do both apps let me text my ex without sending it?**
-Yes. Get Over Him has a text simulator, and Heal has unsent texts, where an AI coach replies instead of your ex. In both, nothing reaches him.
+Yes. Get Over Him has a text simulator, and Heal has unsent texts, where Heal reads it with you instead of your ex. In both, nothing reaches him.
 
 **Which app is better for no contact?**
 Both track your no contact streak. Heal also keeps your total days on a calendar after a slip and adds an SOS button for the urge. If you're new to it, start with our [no contact rule guide](/blog/articles/no-contact-rule-guide/).
