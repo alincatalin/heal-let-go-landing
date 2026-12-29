@@ -83,7 +83,7 @@ Then make the next slip harder: archive the chat, mute their profiles, and keep 
 ## FAQ: Breaking No Contact
 
 **Does breaking no contact reset everything?**
-You start counting from today, but you don't lose what the earlier days gave you. One message doesn't undo weeks of distance. What matters more is not following it with a second one.
+You start counting from today, but you don't lose what the earlier days gave you. One message doesn't undo weeks of distance. What matters more is not following it with a second one. A [no contact app that keeps your total](/no-contact-app/) shows this in numbers: the streak restarts, the days you made it stay.
 
 **I texted my ex during no contact. Should I apologize?**
 Usually not. An apology opens another round of conversation. If you must say something, keep it to one line: "I shouldn't have texted. I'm taking some space."
