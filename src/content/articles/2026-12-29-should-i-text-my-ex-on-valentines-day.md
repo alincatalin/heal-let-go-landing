@@ -81,7 +81,7 @@ You don't have to reply, on the day or at all. A "Happy Valentine's" or "thinkin
 
 If the message is vague and comes with no plan, it's often [breadcrumbing](/blog/articles/what-is-breadcrumbing/): just enough attention to keep you hooked. Wait at least a day before deciding anything. If you do reply, keep it short and closed: "Thanks, hope you have a good day." No question at the end.
 
-Not sure what to say? The free [my ex texted me tool](/tools/my-ex-texted-me/) gives you a next step and words you can use, and our guide to [what to do when your ex texts you](/blog/articles/my-ex-texted-me/) covers each kind of message.
+For what each kind of Valentine's message means and replies you can copy, read [my ex texted me on Valentine's Day](/blog/articles/my-ex-texted-me-on-valentines-day/). Not sure what to say? The free [my ex texted me tool](/tools/my-ex-texted-me/) gives you a next step and words you can use, and our guide to [what to do when your ex texts you](/blog/articles/my-ex-texted-me/) covers each kind of message.
 
 ## Is It Different From Their Birthday or Christmas?
 
