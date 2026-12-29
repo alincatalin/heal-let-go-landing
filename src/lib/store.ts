@@ -112,6 +112,7 @@ export function tagStoreLinks(doc: Document, location: Location, userAgent: stri
   const arm = !utm && body.storeTestName ? storeTestArm(body.storeTestName) : undefined;
   const page = (arm === "b" ? body.storeTestPage : body.storePage) || undefined;
   const iosSource = arm ? `${body.storeTestName}-${arm}` : source;
+  if (arm) body.storeTestArm = arm; // read by the Umami "Store Click" event
   const medium = utm?.medium;
   const platform = detectPlatform(userAgent);
 
