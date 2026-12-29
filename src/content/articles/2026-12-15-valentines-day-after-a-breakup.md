@@ -2,6 +2,7 @@
 title: "Valentine's Day After a Breakup: How to Spend It Single"
 slug: "valentines-day-after-a-breakup"
 date: "2026-12-15"
+updated: "2026-12-29"
 category: "Breakup Healing"
 readTime: "7 min"
 excerpt: "Valentine's Day after a breakup: why it hits hard, a plan for February 14 whether you go out or stay in, and what to do if you want to text your ex."
@@ -12,12 +13,12 @@ cluster: "getting-over"
 tool: "reasons-not-to-text"
 cta:
   title: "Something to open on February 14"
-  text: "Heal's SOS is one tap away when the hearts and the memories get loud: a minute of breathing, your own reasons, and a chat for the text that never sends. Free on iPhone and Android."
+  text: "Write the Valentine's text in Heal. It never sends, and Heal tells you what it noticed. SOS is one tap away when the hearts get loud. Free on iPhone and Android."
 appBox:
-  feature: sos
-  title: "For the moment their name comes up"
-  text: "When Valentine's Day gets loud and your thumb goes to their chat, open Heal instead. One tap starts SOS: breathe for a minute, read your reasons, or write the message where it never sends. Free to start."
-  button: "Get Heal free"
+  feature: unsent
+  title: "Write the Valentine's text. It never sends."
+  text: "Type everything you want to send them on February 14. Heal stamps it \"not sent\", reads it with you, and keeps it in your journal or lets it go. On the morning of the 14th, Heal sends one heads-up, so the text has somewhere to go. Free on iPhone and Android."
+  button: "Write it in Heal"
 ---
 
 The shops start in January. Red everywhere, cards by the checkout, a playlist in every café. And somewhere around February 1, you realise the 14th is going to be the first one without them.
@@ -57,7 +58,7 @@ Usually don't, if you're in no contact or hoping to get back together. A Valenti
 
 When the urge comes:
 
-1. **Write it where it can't send.** The free [unsent text tool](/tools/unsent-text/) looks like a real chat and delivers nothing.
+1. **Write it where it can't send.** The free [unsent text tool](/tools/unsent-text/) looks like a real chat and delivers nothing. If it's a nightly fight, an [app to stop texting your ex](/app-to-stop-texting-your-ex/) keeps that place on your phone.
 2. **Read your reasons.** The free [reasons not to text them](/tools/reasons-not-to-text/) tool turns your own reasons into a lock screen, so they're the first thing you see.
 3. **Wait until February 15.** If you still want to send it after a night's sleep, take the two-minute [should I text my ex quiz](/tools/should-i-text-my-ex/).
 4. **Watch the drinks.** Alcohol narrows attention to what's in front of you ([Steele and Josephs, 1990](https://doi.org/10.1037/0003-066X.45.8.921)). What's in front of you is your phone.
@@ -90,7 +91,7 @@ If you're struggling most days, not just on the 14th, talk to a doctor or therap
 
 It's 9:40pm on February 14. The film's over, your friend has gone home, and your feed is all roses and engagement rings. You find yourself typing their name.
 
-You open Heal instead. The calendar says day 52. You tap SOS, breathe for a minute, and read the reasons you wrote back in January. Then you type the Valentine's message into the chat that looks like theirs. It never sends. The coach asks what you're hoping they'd say. You put the phone down. February 15 is day 53.
+You open Heal instead. It sent you one heads-up this morning: "valentine's can pull hard. if you want to text them, write it here first." The clock says day 52. You tap SOS, breathe for a minute, and read the reasons you wrote back in January. Then you type the Valentine's message. It's stamped "not sent", and when you tap "Don't send. Read it with Heal", Heal tells you what it noticed underneath, maybe that the text is less about them and more about not wanting to feel alone tonight. You keep it in your journal and put the phone down. February 15 is day 53.
 
 ## FAQ: Valentine's Day After a Breakup
 
@@ -108,6 +109,9 @@ Anything that's yours: a meal with friends, a class, a long walk, a film night. 
 
 **Do more couples break up around Valentine's Day?**
 One study of college students found breakups were more likely around Valentine's Day, mostly among relationships that were already struggling. The holiday seemed to speed up endings that were coming anyway.
+
+**Is there an app for Valentine's Day after a breakup?**
+Heal is a free breakup app for iPhone and Android. On Valentine's Day you can write the text to your ex in its unsent texts, where it can't be sent, and use the SOS button when the urge peaks. It sends one heads-up on the morning of February 14. Heal+ is optional, from $4.99 a week.
 
 **What day of the week is Valentine's Day 2027?**
 A Sunday. That means couples' plans and posts spread across the weekend, so plan Saturday too.
