@@ -2,20 +2,21 @@
 title: "What Is Heal? The App You Open Instead of Texting Your Ex"
 slug: "what-is-heal"
 date: "2026-10-23"
+updated: "2026-12-29"
 category: "Breakup Healing"
 readTime: "3 min"
-excerpt: "Heal is a breakup app for iPhone and Android, built for the moment you want to text your ex. What it does, what's free, what Premium adds and who it's for."
-answer: "Heal is a breakup app for iPhone and Android that you open instead of texting your ex. You write the message in a chat that looks like theirs, it never sends, and an AI coach replies instead. It also has an SOS button for the urge, a no contact tracker and a private journal. It's free to download, with an optional Premium plan."
+excerpt: "Heal is a breakup app for iPhone and Android, built for the moment you want to text your ex. What it does, what's free, what Heal+ adds and who it's for."
+answer: "Heal is a breakup app for iPhone and Android that you open instead of texting your ex. You write the message the way you'd send it, it never sends, and Heal tells you what it noticed underneath. It also has an SOS button for the urge, a no contact clock, an AI coach and a private journal. It's free to download, with an optional paid tier, Heal+."
 author: "Heal Team"
 keywords: "what is heal app, heal app, heal breakup app, heal no contact app, heal app review, is heal app free"
 cluster: "texting-your-ex"
 cta:
   title: "Open Heal instead of their chat"
-  text: "Free on iPhone and Android. Write what you want to say to them, and let it go nowhere. The coach replies instead."
+  text: "Free on iPhone and Android. Write what you want to say to them, and let it go nowhere. Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal is free on iPhone and Android, with 7 days of everything to start. Next time you want to text them, open this instead."
+  text: "Heal is free on iPhone and Android, with no time limit on the free tier. Next time you want to text them, open this instead."
   button: "Get Heal free"
 ---
 
@@ -27,27 +28,30 @@ Heal is built for that moment. It's the app you open instead of their chat.
 
 Heal gives the urge to text your ex somewhere safe to go, and then helps you get through the weeks after a breakup.
 
-- **Unsent texts.** A chat that looks like theirs. Write everything you want to say. It never sends. The AI coach replies instead and asks what you're hoping they'd say back.
-- **SOS button.** One tap when the urge hits. Say what's happening, breathe for a minute, then pick what helps: write it out, read your reasons, or talk to the coach.
-- **No contact tracker.** Every day without contact, on a calendar. If you slip, your streak starts again, but your total and every day you made it stay there.
-- **AI coach.** Available any time, in the tone you choose: supportive, direct or empathetic.
-- **Journal, mood and a path.** A private journal, a quick mood check-in, and five phases that show what's normal where you are right now.
+- **Unsent texts.** Write everything you want to say to them, the way you'd send it. It's stamped "not sent" and never leaves the app. Tap "Don't send. Read it with Heal" and Heal tells you what it noticed underneath. Then keep it in your journal or let it go.
+- **SOS button.** One tap when the urge hits. Say what's happening, breathe for a minute with your own reasons beside you, then pick what helps: write it here instead, read your reasons, talk it through with the coach, or text one of up to three people you trust. Crisis help is one tap away on every step.
+- **No contact clock.** Every day without contact, on a calendar, with milestones at 1, 3, 7, 14, 30, 60 and 90 days. If you slip, your streak starts again, but your total and every day you made it stay there.
+- **AI coach.** Available any time, in the tone you choose: gentle, tough love or direct.
+- **Journal, check-ins and a step a day.** A private journal, a quick mood check-in, a short step each day, weekly recaps, and a running count of what you didn't do: texts not sent, urges you got through.
 
 ## Is Heal Free?
 
-Yes. Heal is free to download, and the core tools stay free. You can also try everything free for 7 days.
+Yes. Heal is free to download, and the core tools stay free with no time limit. Heal+ is the optional paid tier.
 
-| | Free | Premium |
+| | Free | Heal+ |
 | --- | --- | --- |
-| No contact tracker and SOS button | Yes | Yes |
-| AI coach messages | 5 a day | 25x more each day |
-| Unsent texts | Included | Unlimited |
-| Private journal and mood tracking | Yes | Yes |
-| Streak Protection after a slip | No | Yes |
-| Healing practices | Core ones | Every one |
-| Price | $0 | $12.99 a month or $124.99 a year |
+| Unsent texts | Yes | Yes |
+| Heal's read on an unsent text | First 3, then 1 a week | Every text |
+| SOS button and crisis help | Yes, always | Yes |
+| No contact clock and check-ins | Yes | Yes |
+| AI coach messages | 5 a day | Up to 50x more |
+| Journal, Today's step, weekly recap | Yes | Yes |
+| Toolkit | Breathing, writing prompts, checklists | Plus every reading, meditation and worksheet |
+| Heal's written read of your week | No | Yes |
+| Backup to restore on a new phone | No | Yes |
+| Price | $0 | $4.99 a week (3 days free), $12.99 a month, or $124.99 a year (7 days free) |
 
-Prices are the US App Store prices in October 2026 and can differ by country.
+Prices are the US App Store prices on December 29, 2026 and can differ by country. On Android, only the yearly plan starts with a free trial.
 
 ## Who Is Heal For?
 
@@ -57,15 +61,13 @@ It's probably not what you need if you only want a day counter. A simple free tr
 
 ## What Does Using Heal Look Like?
 
-Day 6. It's 1am and you've just seen a photo of them out with friends. You open Heal and type in the chat that looks like theirs:
+Day 6. It's 1am and you've just seen a photo of them out with friends. You open Heal and write:
 
 > Looks like you're doing great without me.
 
-The coach replies:
+It's stamped "not sent". You tap "Don't send. Read it with Heal", and Heal tells you what it noticed underneath: the text isn't really about the photo, it's about wanting them to know you're hurting, and wanting a reply that says they are too.
 
-> That photo hurt, and it makes sense that you want them to know. What would you want them to say if you sent this? And how would you feel tomorrow if they didn't reply?
-
-You write a bit more. Then you close the app. Nothing was sent, and tomorrow is day 7.
+You keep it in your journal. Then you close the app. Nothing was sent, and tomorrow is day 7.
 
 ## FAQ: About Heal
 
@@ -76,7 +78,10 @@ No. Unsent texts never send. They stay in the app, and nothing reaches the other
 Yes. Heal is on the App Store for iPhone and on Google Play for Android.
 
 **What happens if I break no contact in Heal?**
-Your current streak starts again, but your total days and your calendar keep every day you made it. Premium adds Streak Protection, so one bad night doesn't wipe the streak.
+You tap "I had contact". Your current streak starts again the same day, but your total days, your milestones and your calendar keep every day you made it.
+
+**How much does Heal cost?**
+Heal is free, with no time limit. Heal+ is $4.99 a week with 3 days free, $12.99 a month, or $124.99 a year with 7 days free, in the US.
 
 **Does Heal replace therapy?**
 No. Heal is a self-help app for the hard moments. If you need more support, talk to a professional, or find a local helpline at [findahelpline.com](https://findahelpline.com).
