@@ -155,7 +155,7 @@ So the next morning you send this:
 
 The feelings didn't go anywhere. They just didn't get bundled into a message about a passport. You can keep talking them through with the coach, or write them out in full.
 
-Heal won't decide for you, and it can't stop you sending something from your normal messages app. What it gives you is a place to put the first draft and a few minutes to think before anything reaches them.
+Heal won't decide for you, and it can't stop you sending something from your normal messages app. What it gives you is a place to put the first draft and a few minutes to think before anything reaches them. Here's how an [app to stop texting your ex](/app-to-stop-texting-your-ex/) works in that minute.
 
 ## FAQ: What to Text Your Ex
 
