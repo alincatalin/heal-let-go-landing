@@ -150,7 +150,7 @@ It means they thought of you, nothing more certain than that. Something reminded
 No. After a breakup, not replying is a boundary, not rudeness. If they keep messaging, one short "please give me some space" is enough.
 
 **My ex texted me happy birthday or merry Christmas. Should I reply?**
-You can say "Thanks" and leave it there, or not reply at all. Holiday and birthday texts are low-effort ways to stay in your life. See [should I text my ex happy birthday](/blog/articles/should-i-text-my-ex-happy-birthday/) for the other side of it.
+You can say "Thanks" and leave it there, or not reply at all. Holiday and birthday texts are low-effort ways to stay in your life. See [should I text my ex happy birthday](/blog/articles/should-i-text-my-ex-happy-birthday/) for the other side of it, and [my ex texted me on Valentine's Day](/blog/articles/my-ex-texted-me-on-valentines-day/) for February 14.
 
 **My ex texted "I miss you." What do I say?**
 You don't have to say anything. If you want to answer, "I'm not ready to talk. Please give me some space" is honest and closes the loop. "I miss you" is a feeling, not a plan. Ask yourself what, if anything, has actually changed.

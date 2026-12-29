@@ -67,7 +67,7 @@ The same thinking applies to every "special day" text. We've covered [their birt
 
 ## What If My Ex Texts Me on Valentine's Day?
 
-You don't have to reply, on the day or at all. A vague "thinking of you" on February 14, after weeks of nothing, is a classic sign of [breadcrumbing](/blog/articles/what-is-breadcrumbing/): just enough attention to keep you hooked, without a real plan. If they've been watching your stories without talking to you, that's [orbiting](/blog/articles/what-is-orbiting/).
+You don't have to reply, on the day or at all. What each kind of message means, with replies you can copy, is in [my ex texted me on Valentine's Day](/blog/articles/my-ex-texted-me-on-valentines-day/). A vague "thinking of you" on February 14, after weeks of nothing, is a classic sign of [breadcrumbing](/blog/articles/what-is-breadcrumbing/): just enough attention to keep you hooked, without a real plan. If they've been watching your stories without talking to you, that's [orbiting](/blog/articles/what-is-orbiting/).
 
 Not sure which it is? The two-minute [is my ex hoovering me quiz](/tools/is-my-ex-hoovering-me/) helps you tell, and our guide to [what to do when your ex texts you](/blog/articles/my-ex-texted-me/) has replies for each situation.
 
