@@ -46,6 +46,8 @@ Valentine's Day 2027 is a Sunday, so the couples' plans start on Friday night. P
 | Sunday night | Phone charging in another room | Fewer 11pm decisions |
 | Monday the 15th | One small thing to look forward to | Gives the 14th a clear end |
 
+For a small task each day in the run-up, join the free [Valentine's no contact challenge](/tools/valentines-challenge/) (February 1 to 14).
+
 ## Galentine's and Palentine's Ideas After a Breakup
 
 You don't need a big party. You need people who'll make you laugh and won't ask about your ex.

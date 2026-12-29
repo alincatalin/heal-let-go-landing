@@ -73,7 +73,7 @@ Have a plan before the day, not during it.
 4. **Make Sunday night busy.** Friends, a film, a long call. The evening is when it's hardest.
 5. **Sleep on it.** If you still want to send it on February 15, take the two-minute [should I text my ex quiz](/tools/should-i-text-my-ex/) first.
 
-For the bigger picture of getting through the day, from plans with friends to a night on your own, read [Valentine's Day after a breakup](/blog/articles/valentines-day-after-a-breakup/).
+If you want help in the two weeks before, the free [Valentine's no contact challenge](/tools/valentines-challenge/) has one small task a day from February 1. For the bigger picture of getting through the day, from plans with friends to a night on your own, read [Valentine's Day after a breakup](/blog/articles/valentines-day-after-a-breakup/).
 
 ## What If My Ex Texts Me on Valentine's Day?
 

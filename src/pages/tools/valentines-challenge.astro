@@ -1,0 +1,350 @@
+---
+import { ArrowRight, CalendarPlus, Share2 } from "@lucide/astro";
+import Base from "../../layouts/Base.astro";
+import SiteHeader from "../../components/SiteHeader.astro";
+import Footer from "../../components/Footer.astro";
+import MoreTools from "../../components/MoreTools.astro";
+import StoreButtons from "../../components/StoreButtons.astro";
+import { appStorePage } from "../../lib/store";
+
+const title = "Valentine's No Contact Challenge (Feb 1 to 14) | Free Daily Tasks";
+const description =
+  "A free 14-day no contact challenge for Valentine's Day after a breakup: one small task a day from February 1 to February 14, with calendar reminders. No sign-up.";
+
+// Day 1 is Monday, February 1, 2027; day 14 is Valentine's Day (a Sunday). Galentine's / Palentine's is day 13.
+const START = "2027-02-01";
+const prompts = [
+  "Write down why you're doing this, in one sentence. Keep it where you'll see it on February 14.",
+  "Archive or mute your chat with them. You don't have to delete anything. Just move it out of sight.",
+  "Tell one person you're doing this challenge. Pick the person you'll text instead on the 14th.",
+  "Mute or unfollow them on one app. Just one today.",
+  "Put one of their things out of sight. A hoodie, a mug, the photo on the fridge.",
+  "Plan the 13th and the 14th now: one thing with people, one thing on your own that you enjoy.",
+  "Make a playlist with no songs that remind you of them. You'll want it next weekend.",
+  "Write down three things you don't miss about them. Be specific.",
+  "Write the Valentine's text you want to send them, somewhere it can't send. Then close it.",
+  "Invite a friend or two to a Galentine's or Palentine's night on Saturday the 13th.",
+  "Charge your phone outside the bedroom tonight. It's practice for Sunday night.",
+  "Decide now: no Valentine's text. Write three reasons you'll read on the 14th if the urge comes.",
+  "Galentine's or Palentine's day. Mute couple content for 48 hours, and if their chat crept back to the top, archive it again.",
+  "Valentine's Day. Send your first message of the day to someone who's here for you, and use your plan for the evening. Day 14: you made it.",
+];
+
+const start = new Date(`${START}T00:00:00Z`);
+const days = prompts.map((text, i) => {
+  const date = new Date(start);
+  date.setUTCDate(start.getUTCDate() + i);
+  const label = date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+  return { day: i + 1, label, text };
+});
+// Grouped by week for the full list further down the page.
+const weeks = Array.from({ length: Math.ceil(days.length / 7) }, (_, w) => days.slice(w * 7, w * 7 + 7));
+
+const faq = [
+  {
+    question: "What is the Valentine's No Contact Challenge?",
+    answer:
+      "It's 14 days of no contact with your ex, from February 1 to Valentine's Day, February 14, with one small task a day. The tasks build up to the weekend: a Galentine's or Palentine's night on the 13th and a plan for the evening of the 14th.",
+  },
+  {
+    question: "Can I join before February 1, or after it starts?",
+    answer:
+      "Yes to both. Add the reminders any time before February 1 and they start on day 1. If you join after it starts, the reminders begin from today, and the days you do count the same as anyone else's.",
+  },
+  {
+    question: "What counts as breaking no contact?",
+    answer:
+      "Reaching out to them in any way: a text, a call, a like, a comment, a message through a friend. Looking at their profile isn't contact, but it usually makes the next day harder, so try not to.",
+  },
+  {
+    question: "What if I slip and text them?",
+    answer:
+      "Then you slipped. It doesn't wipe out the days you already did. Don't send a second message to explain the first, and do the next day's task tomorrow.",
+  },
+  {
+    question: "Do I need to sign up?",
+    answer:
+      "No. There's no account and nothing is saved. The calendar file is made on your device. The free Heal app has a no contact tracker if you want your days counted for you, and it sends one heads-up on the morning of February 14.",
+  },
+];
+
+const site = Astro.site!.toString();
+const url = new URL("/tools/valentines-challenge/", site).toString();
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Valentine's No Contact Challenge",
+    url,
+    description,
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@type": "Organization", "@id": `${site}#organization`, name: "Heal", url: site },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "Free Tools", item: new URL("/tools/", site).toString() },
+      { "@type": "ListItem", position: 3, name: "Valentine's No Contact Challenge", item: url },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+];
+---
+
+<Base title={title} description={description} jsonLd={jsonLd} storeSource="tool" storeCampaign="valentines-challenge" storePage={appStorePage("texting-your-ex")}>
+  <SiteHeader />
+  <main class="relative overflow-hidden">
+    <div class="mx-auto max-w-[44rem] px-4 py-12 sm:px-6 md:py-16">
+      <header class="mb-10 space-y-5 text-center">
+        <p class="eyebrow text-lavender">Free · Feb 1 to 14 · no sign-up</p>
+        <h1 class="text-[2.4rem] leading-[1.1] sm:text-5xl">The Valentine's No Contact Challenge</h1>
+        <p class="lede">
+          14 days without texting your ex, from February 1 to Valentine's Day. One small task a day, so you reach
+          February 14 with a plan instead of an empty evening.
+        </p>
+      </header>
+
+      <section id="today" class="card-raised space-y-5 p-6 text-center md:p-9" aria-live="polite">
+        <p id="today-eyebrow" class="eyebrow text-lavender">Day 1 of 14 · Mon, Feb 1</p>
+        <h2 id="today-title" class="text-3xl leading-tight md:text-4xl">Today's task</h2>
+        <p id="today-text" class="mx-auto max-w-[32rem] text-[19px] leading-relaxed text-ink">{prompts[0]}</p>
+        <div class="mx-auto h-2 max-w-[24rem] overflow-hidden rounded-full bg-surface-1" aria-hidden="true">
+          <div id="today-bar" class="h-full rounded-full bg-[#a48bf7]" style="width: 7%"></div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <button type="button" id="join" class="btn btn-primary"><CalendarPlus /> Add daily reminders</button>
+          <button type="button" id="share" class="btn btn-quiet"><Share2 /> Share the challenge</button>
+        </div>
+        <p id="msg" class="text-sm text-ink-muted" hidden></p>
+      </section>
+
+      <!-- Shown after February 14: the 30-day challenge starts any day. -->
+      <section id="next-plan" class="card-raised mt-6 space-y-4 p-6 md:p-8" hidden>
+        <p class="eyebrow text-lavender">After February 14</p>
+        <p id="next-plan-text" class="text-[17px] leading-relaxed text-ink-soft">
+          Valentine's Day is over, but the urge doesn't check the calendar. The 30-day no contact challenge starts any day.
+        </p>
+        <a href="/tools/no-contact-challenge/" class="btn btn-quiet">See the 30-day challenge <ArrowRight /></a>
+      </section>
+
+      <div class="card-raised mt-6 space-y-4 p-6 md:p-8" data-cta="tool">
+        <p class="eyebrow text-lavender">Write the Valentine's text in Heal</p>
+        <p class="text-[17px] leading-relaxed text-ink-soft">
+          On February 14, the text you want to send needs somewhere to go. In Heal, you write it and it's stamped "not
+          sent", then Heal reads it with you. The no contact clock counts every day of the challenge, and SOS gets you
+          through the evening. Heal sends one heads-up on the morning of the 14th. Free on iPhone and Android.
+        </p>
+        <StoreButtons matchDevice />
+      </div>
+
+      <div class="prose-heal mt-16">
+        <h2>How does the challenge work?</h2>
+        <p>
+          From February 1 to February 14, you don't contact your ex. No texts, calls, likes, comments or messages through
+          friends. Each day has one small task, most of them five minutes or less. Come back to this page for today's, or
+          add the reminders to your calendar and get each task at 9am.
+        </p>
+        <p>
+          In 2027, Valentine's Day is a Sunday, so the tasks build up to the weekend: a Galentine's or Palentine's night
+          on Saturday the 13th and a plan for Sunday evening, when it's hardest. For the day itself, read{" "}
+          <a href="/blog/articles/no-contact-on-valentines-day/">no contact on Valentine's Day</a> and{" "}
+          <a href="/blog/articles/valentines-day-after-a-breakup/">Valentine's Day after a breakup</a>.
+        </p>
+
+        <h2>Why do no contact before Valentine's Day?</h2>
+        <p>
+          Because February 14 hands you the perfect excuse to text. "Happy Valentine's Day" feels harmless, and it tends
+          to reopen what you've been trying to close. Two weeks of small steps before the day make it much easier to
+          leave the chat closed. If you want to text them anyway, read{" "}
+          <a href="/blog/articles/should-i-text-my-ex-on-valentines-day/">should I text my ex on Valentine's Day?</a>{" "}
+          first, and if they text you, read{" "}
+          <a href="/blog/articles/my-ex-texted-me-on-valentines-day/">my ex texted me on Valentine's Day</a>. If you're
+          new to it, start with our <a href="/blog/articles/no-contact-rule-guide/">guide to the no contact rule</a>.
+        </p>
+
+        <h2>All 14 days</h2>
+        {
+          weeks.map((week, w) => (
+            <details class="challenge-week" open={w === 0}>
+              <summary>
+                Week {w + 1}: {week[0].label} to {week[week.length - 1].label}
+              </summary>
+              <ol start={week[0].day}>
+                {week.map((d) => (
+                  <li>
+                    <strong>{d.label}.</strong> {d.text}
+                  </li>
+                ))}
+              </ol>
+            </details>
+          ))
+        }
+
+        <h2>What if I break no contact?</h2>
+        <p>
+          It happens, especially around February 14. One message doesn't erase the days you already did. Don't send a second one
+          to explain the first, and pick the challenge back up tomorrow. Our guide on{" "}
+          <a href="/blog/articles/i-broke-no-contact/">what to do if you broke no contact</a> covers the next morning.
+        </p>
+
+        <h2>FAQ: The Valentine's No Contact Challenge</h2>
+        {
+          faq.map((item) => (
+            <>
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </>
+          ))
+        }
+      </div>
+
+      <aside class="mt-12 flex gap-4 rounded-[1.25rem] border border-[#f49aa7]/25 bg-[#f49aa7]/[0.06] p-5 text-sm leading-relaxed text-ink-soft">
+        <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#f49aa7]" aria-hidden="true"></span>
+        <span>
+          This challenge is not a substitute for professional help. If Valentine's Day is bringing up more than you can carry,
+          or you feel unsafe, visit{" "}
+          <a href="https://findahelpline.com" target="_blank" rel="noopener noreferrer" class="text-[#f49aa7] underline underline-offset-4">findahelpline.com</a>{" "}
+          to reach a local helpline.
+        </span>
+      </aside>
+    </div>
+  </main>
+  <MoreTools current="/tools/valentines-challenge/" />
+  <Footer />
+</Base>
+
+<script is:inline type="application/json" id="challenge-data" set:html={JSON.stringify({ start: START, prompts })} />
+
+<script>
+  type Umami = { track: (event: string, data?: Record<string, string>) => void };
+  const { start, prompts } = JSON.parse(document.getElementById("challenge-data")!.textContent!) as {
+    start: string;
+    prompts: string[];
+  };
+  const total = prompts.length;
+  const track = (result: string) =>
+    (window as unknown as { umami?: Umami }).umami?.track("Tool Completed", { tool: "valentines-challenge", result });
+
+  // Calendar days in the viewer's own time zone, so day 1 starts at their midnight on Feb 1.
+  const [y, m, d] = start.split("-").map(Number);
+  const first = new Date(y, m - 1, d);
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const dayIndex = Math.round((today.getTime() - first.getTime()) / 86400000);
+  const dateOf = (i: number) => new Date(y, m - 1, d + i);
+  const fmt = (date: Date) => date.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+
+  const eyebrow = document.getElementById("today-eyebrow")!;
+  const heading = document.getElementById("today-title")!;
+  const text = document.getElementById("today-text")!;
+  const bar = document.getElementById("today-bar")!;
+  const msg = document.getElementById("msg")!;
+
+  // After the 14th: point at the 30-day challenge, which starts any day.
+  const nextPlan = document.getElementById("next-plan")!;
+  if (dayIndex >= total) nextPlan.hidden = false;
+
+  if (dayIndex < 0) {
+    const n = -dayIndex;
+    eyebrow.textContent = `Starts ${fmt(first)} · ${n} ${n === 1 ? "day" : "days"} to go`;
+    heading.textContent = "Day 1's task";
+    text.textContent = prompts[0];
+    bar.style.width = "0%";
+  } else if (dayIndex < total) {
+    eyebrow.textContent = `Day ${dayIndex + 1} of ${total} · ${fmt(today)}`;
+    heading.textContent = "Today's task";
+    text.textContent = prompts[dayIndex];
+    bar.style.width = `${Math.max(2, ((dayIndex + 1) / total) * 100)}%`;
+  } else {
+    eyebrow.textContent = `The challenge ended on ${fmt(dateOf(total - 1))}`;
+    heading.textContent = "You can still keep going";
+    text.textContent =
+      "Valentine's Day is over, but the urge doesn't check the calendar. Keep going with the 30-day no contact challenge, which starts any day, or see your count on the no contact counter.";
+    bar.style.width = "100%";
+    document.getElementById("join")!.hidden = true;
+  }
+
+  // One 10-minute event at 9am (the viewer's local time) for each remaining day, with the task as its title.
+  function ics() {
+    const pad = (n: number) => String(n).padStart(2, "0");
+    const ymd = (date: Date) => `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}`;
+    const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/([,;])/g, "\\$1");
+    const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+    const events = prompts.flatMap((prompt, i) => {
+      if (i < Math.max(0, dayIndex)) return [];
+      const day = ymd(dateOf(i));
+      return [
+        "BEGIN:VEVENT",
+        `UID:valentines-challenge-${day}@tryheal.app`,
+        `DTSTAMP:${stamp}`,
+        `DTSTART:${day}T090000`,
+        `DTEND:${day}T091000`,
+        `SUMMARY:${esc(`No contact day ${i + 1} of ${total}`)}`,
+        `DESCRIPTION:${esc(`${prompt}\n\nAbout to text them? Write it here instead: tryheal.app/tools/unsent-text/`)}`,
+        "BEGIN:VALARM",
+        "ACTION:DISPLAY",
+        `DESCRIPTION:${esc(`No contact day ${i + 1}`)}`,
+        "TRIGGER:PT0M",
+        "END:VALARM",
+        "END:VEVENT",
+      ];
+    });
+    return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Heal//Valentines Challenge//EN", "CALSCALE:GREGORIAN", ...events, "END:VCALENDAR"].join("\r\n");
+  }
+
+  document.getElementById("join")!.addEventListener("click", () => {
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([ics()], { type: "text/calendar" }));
+    link.download = "valentines-no-contact-challenge.ics";
+    link.click();
+    URL.revokeObjectURL(link.href);
+    msg.textContent = "Open the file to add the reminders. Each day's task arrives at 9am.";
+    msg.hidden = false;
+    track("joined");
+  });
+
+  document.getElementById("share")!.addEventListener("click", async () => {
+    const shareText = "I'm doing the Valentine's No Contact Challenge: no texting my ex from Feb 1 to Feb 14. Join me:";
+    const shareUrl = "https://tryheal.app/tools/valentines-challenge/";
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: "Valentine's No Contact Challenge", text: shareText, url: shareUrl });
+      } else {
+        await navigator.clipboard.writeText(`${shareText} ${shareUrl}`);
+        msg.textContent = "Copied. Paste it into your story, or send it to a friend who needs it too.";
+        msg.hidden = false;
+      }
+      track("shared");
+    } catch {
+      // Closing the share sheet throws; nothing to report.
+    }
+  });
+</script>
+
+<style>
+  .challenge-week {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.75rem 0;
+  }
+  .challenge-week summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .challenge-week ol {
+    margin-top: 0.75rem;
+  }
+</style>

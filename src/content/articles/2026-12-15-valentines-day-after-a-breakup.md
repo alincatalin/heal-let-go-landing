@@ -52,7 +52,7 @@ Decide by early February which kind of day you want, then plan it in blocks. Her
 
 Doing no contact? Here's how to keep your count through the day: [no contact on Valentine's Day](/blog/articles/no-contact-on-valentines-day/).
 
-Valentine's Day 2027 falls on a Sunday, so the weekend before is when most couple plans and posts will land. Plan Saturday as well as Sunday.
+Valentine's Day 2027 falls on a Sunday, so the weekend before is when most couple plans and posts will land. Plan Saturday as well as Sunday. Want two weeks of small steps before it? Join the free [Valentine's no contact challenge](/tools/valentines-challenge/): one task a day from February 1 to 14.
 
 ## What If I Want to Text My Ex on Valentine's Day?
 

@@ -65,6 +65,16 @@ export const tools: Tool[] = [
     cta: "See the plan",
   },
   {
+    href: "/tools/valentines-challenge/",
+    group: "season",
+    useWhen: "Someone is dreading Valentine's Day after a breakup and wants daily support not to text their ex in the two weeks before it (Feb 1 to 14).",
+    updated: "2026-12-29",
+    name: "Valentine's No Contact Challenge",
+    label: "Feb 1 to 14",
+    blurb: "14 days without texting your ex, with one small task a day building up to Galentine's on the 13th and Valentine's night.",
+    cta: "See day 1",
+  },
+  {
     href: "/tools/holiday-challenge/",
     group: "season",
     useWhen: "Someone is dreading Thanksgiving, Christmas or New Year's Eve after a breakup and wants daily support not to text their ex (Nov 20 to Jan 1).",
