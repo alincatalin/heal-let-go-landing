@@ -35,7 +35,7 @@ Here's what most people go through in the first month. Your own timing may be fa
 | Week 2 | Less craving, more loneliness and doubt | [Day 14](/blog/articles/no-contact-day-14/) |
 | Weeks 3 to 4 | Longer normal stretches, with rarer dips that still hit hard | [Day 21](/blog/articles/no-contact-day-21/), [Day 30](/blog/articles/no-contact-day-30/) |
 
-The full picture, day by day, is in our [no contact day by day guide](/blog/articles/no-contact-day-by-day/).
+The full picture, day by day, is in our [no contact day by day guide](/blog/articles/no-contact-day-by-day/). On the nights it feels like nothing has changed, a [no contact app](/no-contact-app/) that keeps the count shows you that it has.
 
 ## Why Are the First Days the Hardest?
 

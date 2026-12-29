@@ -140,7 +140,7 @@ When the urge hits, you need tools that are faster than your impulse to text. He
 
 **A way to vent without consequences:** Write the text. All of it. Everything you want to say. Then delete it. Or better yet, send it somewhere that absorbs it: a journal, a notes app, or [an app to stop texting your ex](/app-to-stop-texting-your-ex/) like Heal. Get the words out without letting them reach your ex.
 
-**Someone who gets it:** Ideally a friend who knows the situation and has agreed to be your emergency contact when you're about to do something you'll regret. If you don't have that, use Heal. That's literally what we're here for.
+**Someone who gets it:** Ideally a friend who knows the situation and has agreed to be your emergency contact when you're about to do something you'll regret. If you don't have that, use Heal, a [free no contact app](/no-contact-app/) with an SOS button for exactly this moment. That's literally what we're here for.
 
 **A reminder of why you started:** Write down, right now, the reasons you went no contact in the first place. Keep that list somewhere you can access it in the middle of the night. Because at 2 AM, your brain will try to convince you that those reasons don't matter anymore. They do.
 
