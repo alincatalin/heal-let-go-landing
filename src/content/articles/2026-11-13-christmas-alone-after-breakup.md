@@ -132,6 +132,8 @@ You keep talking to the coach for a while. You can pick its tone: supportive, di
 
 Heal can't make Christmas full again this year. It can be someone to talk to at 9pm instead of their chat.
 
+Already thinking about the next one? Here's a plan for [spending Valentine's Day alone after a breakup](/blog/articles/valentines-day-alone-after-a-breakup/).
+
 ## A Note If Christmas Feels Like Too Much
 
 Some people find the holidays alone bring up more than sadness. If you're struggling to cope, or you're having thoughts of harming yourself, please reach out today, even on Christmas. In the US, you can call or text 988 to reach the 988 Suicide and Crisis Lifeline. Elsewhere, find a local helpline at [findahelpline.com](https://findahelpline.com). If you're in immediate danger, call your local emergency number.
