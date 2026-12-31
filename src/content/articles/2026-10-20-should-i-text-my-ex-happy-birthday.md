@@ -15,7 +15,7 @@ cta:
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks just like yours with them. Type the birthday text and everything you'd say after it. Nothing leaves your phone, and Heal reads it with you instead. Free to start."
+  text: "Heal has a chat that looks just like yours with them. Type the birthday text and everything you'd say after it. Nothing goes to them, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
