@@ -1,10 +1,10 @@
 ---
-title: "My Ex Texted Me. Should I Text Back?"
+title: "My Ex Texted Me Out of Nowhere: Should I Reply, and What to Say"
 slug: "my-ex-texted-me"
 date: "2026-11-23"
 category: "Texting Your Ex"
 readTime: "8 min"
-excerpt: "Your ex texted you out of nowhere. Should you text back? What their message usually means, when to reply, when to leave it, and short replies you can copy."
+excerpt: "Your ex just texted or messaged you. Should you reply? What it usually means, a 3-question check before you answer, and short replies you can copy (or skip)."
 answer: "You don't have to reply. If your ex's text is about something practical, like keys, money, a pet or kids, answer only that, briefly. If it's \"hey\", \"I miss you\" or \"how are you?\", wait at least a day before deciding. Silence is a full answer. Reply only if you'd be okay with any response back, or none."
 author: "Heal Team"
 keywords: "my ex texted me, should I text my ex back, should I reply to my ex, my ex texted me out of nowhere, how to respond to an ex text, ex texted me after no contact, should I respond to my ex, why did my ex text me, ignore ex text"
