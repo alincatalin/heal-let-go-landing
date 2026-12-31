@@ -131,7 +131,7 @@ It's Christmas Eve. You're at your parents', everyone's gone to bed, and you ope
 
 > Merry Christmas. I know we're not talking but I saw the lights on Elm Street and thought of you. Hope your family's good. I miss you.
 
-The coach answers instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > That's a really kind message, and it makes sense you'd want to send it tonight. Can I ask what you're hoping happens after he reads it? You're on day 41. How do you want to feel when you wake up tomorrow?
 

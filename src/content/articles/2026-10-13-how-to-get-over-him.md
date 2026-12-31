@@ -134,7 +134,7 @@ Here's a real kind of moment, the one most guides skip. It's night 12, you've ha
 
 > I know we said no contact but I just want to know if you think about me at all. Even a little.
 
-In Heal, that message goes into a text box that looks like your chat with him, but it never sends. Then the coach answers instead of him, something like:
+In Heal, that message goes into a text box that looks like your chat with him, but it never sends. Then Heal tells you what it noticed, something like:
 
 > It makes sense that you want to know. Twelve days in, missing him this much is normal. What would you do with his answer? If he says yes, does that change why it ended? If he says no, or doesn't reply, how does tomorrow feel?
 
@@ -180,7 +180,7 @@ Breakups activate the same reward and craving systems involved in addiction, so 
 Not yet. Trying to be friends while you still have feelings tends to keep you hoping (more in [can you be friends with your ex](/blog/articles/can-you-be-friends-with-your-ex/)). If a friendship is right, it will still be possible after you've had real distance and no longer want more.
 
 **Is there an app to help me get over him?**
-Yes. Heal is [the app you open instead of texting him](/app-to-stop-texting-your-ex/): you write the message, it never sends, and an AI coach replies. It also tracks your days without contact. The tracker, unsent texts and 5 coach messages a day are free on iPhone and Android.
+Yes. Heal is [the app you open instead of texting him](/app-to-stop-texting-your-ex/): you write the message, it never sends, and Heal reads it with you. It also tracks your days without contact. The tracker, unsent texts and 5 coach messages a day are free on iPhone and Android.
 
 ## Sources
 

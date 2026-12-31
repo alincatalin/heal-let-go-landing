@@ -13,11 +13,11 @@ cluster: "getting-over"
 storePage: "ai-coach"
 cta:
   title: "Someone to talk to on Christmas night"
-  text: "Heal's AI coach is there at any hour, including 4pm on Christmas Day. Say what you'd say to them, and the coach replies instead. Nothing ever reaches them."
+  text: "Heal's AI coach is there at any hour, including 4pm on Christmas Day. Say what you'd say to them, and Heal reads it with you instead. Nothing ever reaches them."
 appBox:
   feature: coach
   title: "Talk it through, not to them"
-  text: "When the house goes quiet on Christmas, Heal's AI coach is one tap away, in the tone you choose: supportive, direct or empathetic. Free on iPhone and Android."
+  text: "When the house goes quiet on Christmas, Heal's AI coach is one tap away, in the tone you choose: gentle, tough love or direct. Free on iPhone and Android."
   button: "Get Heal free"
 ---
 
@@ -125,11 +125,11 @@ It's 9pm on the 25th. You ate well, you watched the film, and now the apartment 
 
 > Merry Christmas. Spent it on my own this year. Weird how quiet it is without you.
 
-The coach replies instead of them:
+Heal reads it with you and tells you what it noticed:
 
 > That sounds like a really quiet evening, and it makes sense your mind goes to them tonight. What would you be hoping for if you sent this? And what would you need to hear right now, from anyone?
 
-You keep talking to the coach for a while. You can pick its tone: supportive, direct or empathetic. Nothing reaches them. When you're done, you put the phone on charge in the kitchen.
+You keep talking to the coach for a while. You can pick its tone: gentle, tough love or direct. Nothing reaches them. When you're done, you put the phone on charge in the kitchen.
 
 Heal can't make Christmas full again this year. It can be someone to talk to at 9pm instead of their chat.
 

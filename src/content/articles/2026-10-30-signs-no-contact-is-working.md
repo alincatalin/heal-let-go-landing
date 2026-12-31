@@ -111,7 +111,7 @@ Here's a night on day 18. You've been doing well, then you see a photo of the tw
 
 > Saw our photo at Jen's. I'm fine. I just wanted you to know I'm fine.
 
-The coach replies instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > Telling him you're fine is a very human thing to want. Day 18 and that photo still got to you, which makes sense. Two weeks ago, would you have stopped to write here first, or would you have sent it?
 

@@ -117,7 +117,7 @@ You open Heal instead and tap SOS. A minute of slow breathing. Then your own rea
 
 > Happy new year. I know we said no contact but I couldn't not say it. I hope this year is kinder to both of us.
 
-It never sends. The coach replies instead:
+It never sends. Heal reads it with you and tells you what it noticed:
 
 > That's a gentle message, and of course tonight is when you'd want to send it. You're on day 33. When you wake up tomorrow, which would you rather see: 34, or a reply you're waiting on?
 

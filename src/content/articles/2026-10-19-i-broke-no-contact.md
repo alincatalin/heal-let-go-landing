@@ -70,7 +70,7 @@ That evening the urge comes back, so you write in the unsent chat instead:
 
 > I know I shouldn't have texted. I just needed to know if you were okay.
 
-The coach replies:
+Heal tells you what it noticed:
 
 > It makes sense you wanted to know. You also made it eleven days before last night, and that counts. What happened right before you texted? Let's plan for that moment.
 

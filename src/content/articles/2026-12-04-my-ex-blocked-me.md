@@ -16,7 +16,7 @@ cta:
 appBox:
   feature: unsent
   title: "They blocked you. You can still say it."
-  text: "Heal has a chat that looks like your chat with your ex. Type everything you wanted to say before the block. It never sends, and the coach replies instead. Free to start."
+  text: "Heal has a chat that looks like your chat with your ex. Type everything you wanted to say before the block. It never sends, and Heal reads it with you instead. Free to start."
   button: "Write it in Heal"
 ---
 

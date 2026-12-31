@@ -57,7 +57,7 @@ We looked at each app's App Store listing, pricing and what reviewers say about 
 
 Heal is our app, built around one situation: it's late, you're on your own, and you're about to message them. Its core features are:
 
-- **Unsent texts.** A chat that looks like theirs, where you write what you want to say. It never sends. The AI coach replies instead and helps you think about what you're hoping for.
+- **Unsent texts.** A chat that looks like theirs, where you write what you want to say. It never sends. Heal reads it with you and helps you think about what you're hoping for.
 - **SOS button.** One tap when the urge hits: name what's happening, breathe for a minute, then pick what helps (write it out, read your reasons, talk to the coach).
 - **No contact tracker.** Every day without contact, laid out on a calendar. A slip restarts your streak, but your total stays and the slip shows up next to the days around it.
 - **AI coach, private journal and a phase-by-phase path** that shows what's normal where you are.

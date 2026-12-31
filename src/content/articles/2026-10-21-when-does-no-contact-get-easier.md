@@ -65,7 +65,7 @@ Day 16. You were fine all week, and tonight you're not. You open Heal and write 
 
 > I thought I was over the worst of it. Why does it feel like day one again?
 
-The coach replies:
+Heal tells you what it noticed:
 
 > Because a bad night can feel like starting over, even when it isn't. You're on day 16, and you got through the first two weeks. What set tonight off?
 

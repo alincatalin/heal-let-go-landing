@@ -104,7 +104,7 @@ This is the kind of moment we built Heal for. Sunday night, a month out. You wer
 
 > I don't even know why I'm writing this. I just miss you. I miss Sundays. I miss having someone.
 
-In Heal, that message never sends. Nobody reads it but you. The coach answers instead, something like:
+In Heal, that message never sends. Nobody reads it but you. Instead, Heal tells you what it noticed, something like:
 
 > Sunday nights were yours together, so of course this is when it hits. You wrote "I miss having someone" as well as "I miss you." Which one feels bigger tonight? If it's having someone, who could you see or call this week, even for an hour?
 

@@ -16,7 +16,7 @@ cta:
 appBox:
   feature: unsent
   title: "Ask them everything. It never sends."
-  text: "Heal has a chat that looks like your chat with your ex. Type every \"why\" you still have. Nothing reaches them, and the coach replies instead, helping you answer it yourself. Free to start."
+  text: "Heal has a chat that looks like your chat with your ex. Type every \"why\" you still have. Nothing reaches them, and Heal reads it with you, helping you answer it yourself. Free to start."
   button: "Write my closure message"
 ---
 
@@ -114,7 +114,7 @@ It's not selfish to want it. But they don't owe you a conversation, and they may
 Then you give it to yourself. Write the questions and your best answers, write the letter you won't send, and accept that a few things may stay unknown. That's still closure.
 
 **Can you get closure from an unsent letter?**
-For many people, yes. Writing everything you want to say lets you finish the conversation without waiting for their side. Try our [unsent text tool](/tools/unsent-text/), or write it in the Heal app, where the coach replies instead of your ex.
+For many people, yes. Writing everything you want to say lets you finish the conversation without waiting for their side. Try our [unsent text tool](/tools/unsent-text/), or write it in the Heal app, where Heal reads it with you instead of your ex.
 
 **Why do I still want closure months later?**
 Usually because part of you is still hoping, or something keeps reopening the story, like contact, their social media or shared friends. Strong feelings around dates and holidays are common too. Look at what keeps bringing the questions back and reduce that first.

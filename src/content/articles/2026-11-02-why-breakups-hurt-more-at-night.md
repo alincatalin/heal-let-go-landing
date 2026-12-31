@@ -11,11 +11,11 @@ keywords: "why does a breakup hurt more at night, breakup at night, can't sleep 
 cluster: "getting-over"
 cta:
   title: "Keep Heal for the 2am moment"
-  text: "When it's late and the message is half written, open Heal instead of their chat. Write it all out. It never sends, and the coach replies instead."
+  text: "When it's late and the message is half written, open Heal instead of their chat. Write it all out. It never sends, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks like theirs. Type everything you want to say at 2am. Nothing reaches them, and the coach replies instead."
+  text: "Heal has a chat that looks like theirs. Type everything you want to say at 2am. Nothing reaches them, and Heal reads it with you instead."
   button: "Write it in Heal tonight"
 ---
 

@@ -55,7 +55,7 @@ Let Them Go turns no contact into something you look after every day. Its listin
 
 Heal is built around one moment: you're about to text your ex. Its main parts:
 
-- **Unsent texts.** A chat that looks like theirs. You write the message, it never sends, and an AI coach replies instead and asks what you're hoping they'd say back.
+- **Unsent texts.** A chat that looks like theirs. You write the message, it never sends, and Heal reads it with you and asks what you're hoping they'd say back.
 - **SOS button.** One tap when the urge hits: breathe for a minute, then write it out, read your reasons or talk to the coach.
 - **No contact tracker.** If you slip, your streak restarts, but your total and every day you made it stay on the calendar.
 - **AI coach, private journal and a phase-by-phase path** that shows what's normal where you are.
@@ -80,7 +80,7 @@ Heal's free tier keeps the no contact tracker, the SOS button, the journal and 5
 
 <aside class="inline-cta not-prose" data-cta="inline">
 <p class="inline-cta-title">The SOS button is free</p>
-<p>Next time you want to text them, open Heal instead. Write it out, it never sends, and the coach replies. Free on iPhone and Android.</p>
+<p>Next time you want to text them, open Heal instead. Write it out, it never sends, and Heal reads it with you. Free on iPhone and Android.</p>
 <a href="https://apps.apple.com/app/id6754834593" data-platform="auto" target="_blank" rel="noreferrer" class="btn btn-primary">Get Heal free</a>
 </aside>
 

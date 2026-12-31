@@ -16,7 +16,7 @@ cta:
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks just like your chat with your ex. Type the text you want to send. Nothing leaves your phone, and the coach replies instead. Free to start."
+  text: "Heal has a chat that looks just like your chat with your ex. Type the text you want to send. Nothing leaves your phone, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
@@ -145,7 +145,7 @@ Say it's Sunday night. You need your passport back before a trip, which is a rea
 
 > Hey, I need my passport back before the 14th. Also I wanted to say I've been thinking about us a lot and I'm not sure we made the right call. Can we get a coffee when I pick it up?
 
-In Heal, that goes into a chat that looks like theirs. It doesn't send. The coach answers instead, something like:
+In Heal, that goes into a chat that looks like theirs. It doesn't send. Instead, Heal tells you what it noticed, something like:
 
 > The passport part makes total sense to send. The second part sounds like it's carrying a lot more. What would you want to happen at that coffee? If you'd like, try sending only the first line tomorrow, and we can talk about the rest here.
 
@@ -175,7 +175,7 @@ It's rarely a good idea. Late at night you're tired and more emotional, and text
 Usually not. A closure text tends to ask them for something, like an explanation or an apology, and you can't control whether you get it. Write it as an [unsent letter](/blog/articles/unsent-letter-to-ex/) first. If you still want to send something a week later, keep it short and don't end with a question. More in [how to get closure without your ex](/blog/articles/how-to-get-closure/).
 
 **Is there an app where you can text your ex without sending it?**
-Yes. Heal (listed as Heal: No Contact & Breakup on the App Store and Google Play) has a chat that looks like your chat with your ex, but nothing you type ever sends, and an AI coach replies instead. For a quick version in your browser, try our free [unsent text tool](/tools/unsent-text/).
+Yes. Heal (listed as Heal: No Contact & Breakup on the App Store and Google Play) has a chat that looks like your chat with your ex, but nothing you type ever sends, and Heal reads it with you instead. For a quick version in your browser, try our free [unsent text tool](/tools/unsent-text/).
 
 **What if my ex doesn't reply to a practical text?**
 Send one polite follow-up after a day or two. If there's still nothing, ask a mutual friend to help, or decide whether the item is worth more of your energy.

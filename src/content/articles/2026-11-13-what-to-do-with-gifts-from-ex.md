@@ -12,7 +12,7 @@ tool: "holiday-challenge"
 cluster: "texting-your-ex"
 cta:
   title: "Write the \"I still have your gift\" text here"
-  text: "Heal gives you a chat that looks like theirs. Write what you want to say about the gift, or anything else. It never sends, and the coach replies instead."
+  text: "Heal gives you a chat that looks like theirs. Write what you want to say about the gift, or anything else. It never sends, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "The gift is a reason. Is it the real one?"
@@ -129,7 +129,7 @@ It's December 22. You're wrapping presents for your family, and you find their s
 
 > Hey, I still have your scarf and the book you lent me. Want to grab a coffee and I can give them back? Would be nice to see you before Christmas.
 
-The coach replies instead of them:
+Heal reads it with you and tells you what it noticed:
 
 > That's a kind offer, and it makes sense to want to see them before Christmas. If the scarf weren't here, would you still want to send this? What are you hoping happens at that coffee?
 

@@ -12,11 +12,11 @@ keywords: "unsent letter to ex, unsent letter to my ex, letter to ex you never s
 cluster: "texting-your-ex"
 cta:
   title: "Write it to them. It never sends."
-  text: "Heal gives you a chat that looks like your chat with your ex. Write the letter, the text, the 2am paragraph. Nothing leaves your phone, and the coach replies instead."
+  text: "Heal gives you a chat that looks like your chat with your ex. Write the letter, the text, the 2am paragraph. Nothing leaves your phone, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks like your chat with your ex. Type the letter, the rant or the \"I miss you.\" Nothing leaves your phone, and the coach answers instead. Free to start."
+  text: "Heal has a chat that looks like your chat with your ex. Type the letter, the rant or the \"I miss you.\" Nothing leaves your phone, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
@@ -145,7 +145,7 @@ Here's the kind of thing people write in Heal at the moment it hits, usually lat
 
 > I don't even want you back. I just want you to know you hurt me and that I didn't deserve the way you left.
 
-In Heal, that goes into a chat that looks like your chat with them. It never sends. Instead, the coach answers, something like:
+In Heal, that goes into a chat that looks like your chat with them. It never sends. Instead, Heal tells you what it noticed, something like:
 
 > That sounds like it's been sitting in you for a while. You didn't deserve to be left like that. Can I ask what you'd want to happen if he did read it? Is it an apology you need, or for him to feel some of what you felt?
 

@@ -103,7 +103,7 @@ It's January 3. You're on day 19 without contact, back in your own flat after th
 
 The Today card has one task: "Write the three things you want more of this year that have nothing to do with them." Below it, the calendar shows 19 days in a row. Two weeks ago it was zero.
 
-Later, the urge hits anyway. You tap SOS, breathe for a minute, read your reasons, and then type what you wanted to send into a chat that never delivers. The coach answers instead of them. You go to bed on day 19, and wake up on day 20.
+Later, the urge hits anyway. You tap SOS, breathe for a minute, read your reasons, and then type what you wanted to send into a chat that never delivers. Heal reads it with you instead of them. You go to bed on day 19, and wake up on day 20.
 
 That's what "new year, new me" looks like in real life. Not a different person. The same person, with a few more days behind them. If you're choosing an app to start the year with, our [best breakup apps for 2027](/blog/articles/best-breakup-apps/) compares six of them honestly.
 

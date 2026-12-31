@@ -117,7 +117,7 @@ Say it's a Thursday night, five weeks since you last heard from them, and you se
 
 > So that's it? You couldn't even tell me? I thought we at least had something.
 
-It goes into a chat that looks like yours with them, and it never sends. The coach replies instead:
+It goes into a chat that looks like yours with them, and it never sends. Heal reads it with you and tells you what it noticed:
 
 > Seeing that with no warning is a real punch, and it makes sense that you're angry. You did have something. It just never got a name. What do you most want right now: an answer from them, or for the not-knowing to stop?
 

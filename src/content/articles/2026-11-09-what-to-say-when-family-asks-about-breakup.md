@@ -146,7 +146,7 @@ It's 10pm. You're in your childhood bedroom, and all you can think about is "he'
 
 > Heard you're seeing someone. Wow. That was fast. Did any of it mean anything to you?
 
-The coach replies instead of him:
+Heal reads it with you and tells you what it noticed:
 
 > That's a hard thing to hear over dessert, and it makes sense that you want an answer from him. If he replied tonight, what would you need him to say? And what's the chance this text gets you that?
 
