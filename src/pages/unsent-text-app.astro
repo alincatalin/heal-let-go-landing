@@ -1,0 +1,208 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import Footer from "../components/Footer.astro";
+import PhoneMockup from "../components/PhoneMockup.astro";
+import StoreButtons from "../components/StoreButtons.astro";
+import FinalCTA from "../components/FinalCTA.astro";
+import { appStorePage } from "../lib/store";
+import sosHelp from "../assets/screens/sos-help.png";
+
+// App-intent page for "unsent text app" / "unsent messages app" / "fake text your ex app" /
+// "app to write texts you don't send". Query split: /app-to-stop-texting-your-ex/ owns the urge
+// ("app to stop texting your ex"); /tools/unsent-text/ owns the in-browser "unsent text to your ex";
+// this page is how Heal's unsent texts work, step by step.
+// Facts: heal_app v3.5 (UnsentScreen.kt, UnsentComponent.kt, FeatureAccessPolicy.kt, HealPlusOffer.kt).
+// Prices and trials: App Store Connect and RevenueCat, checked on healChecked.
+const healChecked = "December 29, 2026";
+const title = "Unsent Text App: Write to Your Ex, It Never Sends | Heal";
+const description =
+  "Heal's unsent texts let you write the message to your ex in a chat that never sends, then read what Heal noticed and keep it in your journal. Free on iPhone and Android.";
+const answer =
+  "Heal is an unsent text app for iPhone and Android. You write the message to your ex the way you'd send it, and it's never sent, not even by accident. Then you can let it go, keep it in your private journal, or tap \"Don't send. Read it with Heal\" to see what Heal noticed underneath. Writing unsent texts is free.";
+
+const faq = [
+  {
+    question: "What is an unsent text app?",
+    answer:
+      "An unsent text app gives you a chat screen addressed to someone where you can write a message that never sends. You get the words out without the reply you're dreading or the silence. Heal's unsent texts add a short read of what you wrote and a private journal to keep it in.",
+  },
+  {
+    question: "Is there a free unsent text app?",
+    answer:
+      "Yes. Writing unsent texts in Heal is free on iPhone and Android, with no limit. Heal's read of what you wrote is free for your first 3 texts, then 1 a week. Heal+ reads every one: $4.99 a week (3 days free), $12.99 a month or $124.99 a year (7 days free) in the US.",
+  },
+  {
+    question: "Can my ex see an unsent text?",
+    answer:
+      "No. An unsent text in Heal never goes to your ex or to anyone you know. There's no send button, so nothing can go out by accident. If you keep it, it's saved in your journal, where only you can read it.",
+  },
+  {
+    question: "What does Heal do with the text I don't send?",
+    answer:
+      "If you tap \"Don't send. Read it with Heal\", the text is stamped \"Not sent\" and Heal shows you what it noticed underneath, then asks what you actually want from them: to hear from them, to be missed, or something else. You can talk it through with the coach, keep it in your journal, or let it go.",
+  },
+  {
+    question: "What is a fake text app for your ex?",
+    answer:
+      "It's another name for an unsent text app: a texting screen that looks real but never delivers. Some apps call it a text simulator or fake text. Heal's version is a chat that looks like theirs, stamped \"Not sent\".",
+  },
+  {
+    question: "Is writing an unsent text better than an unsent letter?",
+    answer:
+      "They do the same job. A letter suits a long goodbye you write once. An unsent text fits the 1am urge, because it looks like the message you were about to send. For letters, see our guide to writing an unsent letter to your ex.",
+  },
+  {
+    question: "Can I write unsent texts without downloading an app?",
+    answer:
+      "Yes. Our free unsent text tool works in your browser, and nothing you type leaves the page. Heal adds the read of what you wrote, the private journal, and an SOS button for when writing isn't enough.",
+  },
+];
+
+const site = Astro.site!.toString();
+const url = new URL("/unsent-text-app/", site).toString();
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: title,
+    url,
+    description,
+    about: { "@id": `${site}#app` },
+    publisher: { "@id": `${site}#organization` },
+    dateModified: "2026-12-31",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "Unsent Text App", item: url },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+];
+---
+
+<Base title={title} description={description} jsonLd={jsonLd} storeSource="landing" storeCampaign="unsent-text-app" storePage={appStorePage("texting-your-ex")}>
+  <SiteHeader />
+  <main class="relative overflow-hidden">
+    <section class="relative" data-cta="hero">
+      <div class="mx-auto grid max-w-6xl items-center gap-14 px-4 pb-16 pt-14 sm:px-6 md:pt-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
+        <div class="space-y-7">
+          <p class="eyebrow text-lavender">Unsent text app · free on iPhone and Android</p>
+          <h1 class="text-[2.5rem] leading-[1.08] sm:text-6xl">
+            The unsent text app. <span class="block italic text-lavender">Say it all. Send nothing.</span>
+          </h1>
+          <p class="lede max-w-xl">{answer}</p>
+          <StoreButtons matchDevice actionLabel="Write it in Heal" />
+          <p class="text-sm text-ink-muted">
+            Want to try it first? The <a href="/tools/unsent-text/" class="font-semibold text-lavender hover:text-ink">free unsent text tool</a> works in your browser.
+          </p>
+        </div>
+        <div class="relative mx-auto flex w-full max-w-[360px] justify-center">
+          <PhoneMockup screenshot={sosHelp} alt="Heal's SOS screen: 'What would help right now?' with Write it here instead at the top" width={290} eager />
+        </div>
+      </div>
+    </section>
+
+    <article class="mx-auto max-w-3xl px-4 pb-8 sm:px-6">
+      <div class="prose-heal">
+        <h2 id="what-is" class="scroll-mt-24">What is the best unsent text app?</h2>
+        <p>
+          <strong>Heal is a free unsent text app for iPhone and Android: you write the message to your ex in a chat that never sends, then let it go, keep it in a private journal, or read what Heal noticed underneath.</strong> Writing is free with no limit. Heal's read is free for your first 3 texts, then 1 a week; Heal+ ($4.99 a week, $12.99 a month or $124.99 a year in the US) reads every one. If what you need is help in the minute before you text, see the <a href="/app-to-stop-texting-your-ex/">app to stop texting your ex</a>.
+        </p>
+
+        <h2>How do unsent texts work in Heal?</h2>
+        <p>Five steps, about two minutes. You can stop after any of them.</p>
+        <table>
+          <thead>
+            <tr><th>Step</th><th>What you see</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. Write it</td><td>"What do you want to say to them? It's never sent, not even by accident." Write it the way you'd send it. If you leave halfway, Heal keeps the draft</td></tr>
+            <tr><td>2. Choose</td><td>"Don't send. Read it with Heal", or "Let it go" to delete it unsaved</td></tr>
+            <tr><td>3. Read</td><td>The text, stamped "Not sent", and "What Heal noticed" underneath</td></tr>
+            <tr><td>4. Ask yourself</td><td>"What do you actually want from them?" To hear from them? To be missed? Something else?</td></tr>
+            <tr><td>5. Keep it or move on</td><td>Keep it in your journal, talk it through with the coach, or take "one thing for the next ten minutes"</td></tr>
+          </tbody>
+        </table>
+        <p>
+          You can open it from the SOS button ("Write it here instead") when the urge is strong, or on its own any time you want to say something to them.
+        </p>
+
+        <h2>Why write a text you'll never send?</h2>
+        <p>
+          <strong>Writing the message does most of what sending it would: it gets the words out of your head. It skips the part that hurts, which is waiting for a reply or getting none.</strong>
+        </p>
+        <p>
+          Writing about painful feelings has helped people across dozens of studies (<a href="https://doi.org/10.1111/j.1467-9280.1997.tb00403.x" target="_blank" rel="noopener noreferrer">Pennebaker, 1997</a>). Reaching back toward an ex tends to keep the hurt going: people who kept checking an ex's profile after a breakup reported more distress and longing and less personal growth (<a href="https://doi.org/10.1089/cyber.2012.0125" target="_blank" rel="noopener noreferrer">Marshall, 2012</a>). An unsent text lets you say it without reopening the door.
+        </p>
+
+        <h2>What's free and what's in Heal+?</h2>
+        <table>
+          <thead>
+            <tr><th>Unsent texts</th><th>Free</th><th>Heal+</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Write as many as you want</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Keep them in your private journal</td><td>Yes</td><td>Yes, plus backup to a new phone</td></tr>
+            <tr><td>"What Heal noticed" read</td><td>Your first 3, then 1 a week</td><td>Every text</td></tr>
+            <tr><td>Talk it through with the coach</td><td>5 messages a day</td><td>Up to 50x more</td></tr>
+            <tr><td>SOS button</td><td>Yes</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+        <p>Heal+ is $4.99 a week (3 days free), $12.99 a month or $124.99 a year (7 days free) in the US, as of {healChecked}.</p>
+
+        <h2>App, browser tool or a letter?</h2>
+        <table>
+          <thead>
+            <tr><th>You want</th><th>Use</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>To write one text right now, no download</td><td>The <a href="/tools/unsent-text/">free unsent text tool</a>. Nothing leaves your browser</td></tr>
+            <tr><td>A long goodbye you write once</td><td>An <a href="/blog/articles/unsent-letter-to-ex/">unsent letter to your ex</a></td></tr>
+            <tr><td>Somewhere to put every 1am message, with a read and a private journal</td><td>Heal's unsent texts</td></tr>
+            <tr><td>To decide if you should actually send it</td><td>The <a href="/tools/should-i-text-my-ex/">should I text my ex quiz</a></td></tr>
+            <tr><td>Help with the urge itself</td><td>The <a href="/app-to-stop-texting-your-ex/">app to stop texting your ex</a> and <a href="/blog/articles/what-to-do-instead-of-texting-your-ex/">what to do instead of texting your ex</a></td></tr>
+          </tbody>
+        </table>
+        <p>
+          Other apps with an unsent or "fake text" screen are compared on the <a href="/app-to-stop-texting-your-ex/">app to stop texting your ex</a> page and in <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a>.
+        </p>
+
+        <h2>FAQ: Unsent text apps</h2>
+        {
+          faq.map((item) => (
+            <>
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </>
+          ))
+        }
+
+        <h2>Sources</h2>
+        <ul>
+          <li>Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. <em>Psychological Science</em>, 8(3), 162 to 166.</li>
+          <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
+          <li>How unsent texts work, from Heal version 3.5. Heal's prices and trials from App Store Connect, checked {healChecked}.</li>
+        </ul>
+      </div>
+    </article>
+
+    <FinalCTA
+      title="Write it. Don't send it."
+      text="Heal's unsent texts are free on iPhone and Android. Nothing ever reaches your ex."
+      matchDevice
+    />
+  </main>
+  <Footer />
+</Base>
