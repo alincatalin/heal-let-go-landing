@@ -16,7 +16,7 @@ cta:
 appBox:
   feature: unsent
   title: "Write your reply here. It never sends."
-  text: "Their name just lit up your screen. Before you answer, type your reply in Heal. It looks like your chat with them, but nothing leaves your phone, and the coach helps you check what you're hoping for. Free to start."
+  text: "Their name just lit up your screen. Before you answer, type your reply in Heal. It looks like your chat with them, but nothing goes to them, and Heal helps you check what you're hoping for. Free to start."
   button: "Write my reply in Heal"
 ---
 

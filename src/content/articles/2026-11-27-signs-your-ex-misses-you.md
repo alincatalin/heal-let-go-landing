@@ -98,7 +98,7 @@ The better question isn't "do they miss me?" It's "what do I want, whether or no
 ## What to Do When You See a Sign
 
 1. **Pause.** Don't react in the moment, especially not at night.
-2. **Write what you want to say, somewhere it can't send.** "Do you miss me?" "Why did you watch my story?" Heal's [unsent chat](https://apps.apple.com/app/id6754834593) looks like your conversation with them, but nothing leaves your phone.
+2. **Write what you want to say, somewhere it can't send.** "Do you miss me?" "Why did you watch my story?" Heal's [unsent texts](/unsent-text-app/) look like your conversation with them, but nothing goes to them.
 3. **Ask what you're hoping for.** If you want reassurance, a reply won't give it for long.
 4. **Mute or hide your stories from them** if the views keep pulling you in.
 5. **If they reach out directly**, use [my ex texted me: should I text back?](/blog/articles/my-ex-texted-me/) to decide whether and how to reply.

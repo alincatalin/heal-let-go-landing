@@ -12,11 +12,11 @@ keywords: "unsent letter to ex, unsent letter to my ex, letter to ex you never s
 cluster: "texting-your-ex"
 cta:
   title: "Write it to them. It never sends."
-  text: "Heal gives you a chat that looks like your chat with your ex. Write the letter, the text, the 2am paragraph. Nothing leaves your phone, and Heal reads it with you instead."
+  text: "Heal gives you a chat that looks like your chat with your ex. Write the letter, the text, the 2am paragraph. Nothing goes to your ex, and Heal reads it with you instead."
 appBox:
   feature: unsent
   title: "Write it here. It never sends."
-  text: "Heal has a chat that looks like your chat with your ex. Type the letter, the rant or the \"I miss you.\" Nothing leaves your phone, and Heal reads it with you instead. Free to start."
+  text: "Heal has a chat that looks like your chat with your ex. Type the letter, the rant or the \"I miss you.\" Nothing goes to your ex, and Heal reads it with you instead. Free to start."
   button: "Write my unsent text"
 ---
 
