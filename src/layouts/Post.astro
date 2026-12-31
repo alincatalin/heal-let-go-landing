@@ -9,6 +9,7 @@ import ToolBox from "../components/ToolBox.astro";
 import type { Tool } from "../lib/tools";
 import { formatDate, readTimeLabel, SITE_NAME } from "../lib/site";
 import { APP_STORE_ID, PLAY_PACKAGE } from "../lib/store";
+import { APP_BOX_TOP_TEST, appBoxHtml, type AppBoxData } from "../lib/app-box";
 import type { clusterLinks, seriesLinks } from "../lib/related";
 
 interface Related {
@@ -41,9 +42,11 @@ interface Props {
   faq?: { question: string; answer: string }[];
   storePage?: string;
   tool?: Tool;
+  appBox?: AppBoxData;
 }
 
-const { kind, title, excerpt, answer, term, category, date, updated, readTime, author, image, related, slug, cluster, cta, series, faq = [], storePage, tool } = Astro.props;
+const { kind, title, excerpt, answer, term, category, date, updated, readTime, author, image, related, slug, cluster, cta, series, faq = [], storePage, tool, appBox } = Astro.props;
+const appBoxTop = appBox && slug && APP_BOX_TOP_TEST.has(slug) ? appBoxHtml(appBox, "app-box-top") : undefined;
 const seriesPath = (href: string) => href.replace(/\/$/, "");
 const isCurrent = (href: string) => seriesPath(href) === seriesPath(Astro.url.pathname);
 const site = Astro.site!.toString();
@@ -168,6 +171,8 @@ const jsonLd = [
             </section>
           )
         }
+
+        {appBoxTop && <div class="prose-heal mb-10" set:html={appBoxTop} />}
 
         {
           series && series.length > 1 && (
