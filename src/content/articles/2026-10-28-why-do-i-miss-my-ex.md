@@ -114,7 +114,7 @@ You can try the writing part without the app on our free [unsent text tool](/too
 
 ## How Do I Stop Missing My Ex So Much?
 
-You can't make it stop on command. You can make it smaller, and you can stop feeding it.
+You can't make it stop on command. You can make it smaller, and you can stop feeding it. The short version is below; the full list is in [how to stop missing someone](/blog/articles/how-to-stop-missing-someone/).
 
 - Cut the supply. Every check of their profile is a small dose that keeps the craving topped up. Mute them, and read [how to stop checking their Instagram](/blog/articles/stop-checking-ex-instagram/) if it's a hard habit.
 - Name it. Craving, habit, rosy memory, loneliness or identity? Knowing which one it is takes some of the force out of it.
