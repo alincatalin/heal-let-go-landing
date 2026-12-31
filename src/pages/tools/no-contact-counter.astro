@@ -150,6 +150,18 @@ const inputClass =
           <p id="r-next" class="mt-3 text-[15px] text-ink-soft"></p>
         </div>
 
+        <div id="app-box" class="card-raised space-y-4 border border-[#a48bf7]/40 p-6 md:p-8" data-cta="result" data-result="counting">
+          <p id="app-milestone" class="eyebrow text-lavender">Keep the count on your phone</p>
+          <p id="app-text" class="text-[17px] leading-relaxed text-ink-soft">
+            Heal counts the same days on your phone. If you slip, it starts a new streak and keeps your total, and when
+            you want to text them there's an SOS button and a chat that never sends. Free on iPhone and Android.
+          </p>
+          <StoreButtons matchDevice actionLabel="Track it in the app" />
+          <a href="/no-contact-tracker/" data-tool-cta="result" class="inline-flex items-center gap-2 text-[15px] font-semibold text-lavender">
+            How Heal's tracker counts <ArrowRight class="h-4 w-4" />
+          </a>
+        </div>
+
         <div class="card-raised space-y-3 p-6 md:p-8">
           <p class="eyebrow text-lavender">Around now</p>
           <p id="r-feel" class="text-[17px] leading-relaxed text-ink"></p>
@@ -192,15 +204,6 @@ const inputClass =
 
         <canvas id="card" width="1080" height="1920" class="hidden" aria-hidden="true"></canvas>
 
-        <div class="card-raised space-y-4 p-6 md:p-8" data-cta="tool">
-          <p id="app-milestone" class="eyebrow text-lavender">Keep the count on your phone</p>
-          <p class="text-[17px] leading-relaxed text-ink-soft">
-            This page counts days. The hard part is the minute you want to text them. Heal keeps your count on a
-            calendar (a slip restarts the streak but keeps your total), and when the urge hits there's an SOS button
-            and a chat that looks like theirs but never sends. Free on iPhone and Android.
-          </p>
-          <StoreButtons matchDevice actionLabel="Track my milestones" />
-        </div>
       </section>
 
       <div class="prose-heal mt-16">
@@ -421,7 +424,8 @@ const inputClass =
     const next = milestones.find((m) => m.day > day);
     const prev = [...milestones].reverse().find((m) => m.day <= day);
     const stage = prev ?? milestones[0];
-    $("app-milestone").textContent = next ? `Next milestone · ${next.label}` : "Keep the count on your phone";
+    $("app-milestone").textContent =
+      day === 0 ? "Day 0 · keep it in Heal" : next ? `Day ${day} · next milestone ${next.label}` : `Day ${day} · keep it in Heal`;
 
     $("r-eyebrow").textContent = day === 0 ? "No contact starts today" : "Day of no contact";
     $("r-day").textContent = String(day);
@@ -567,7 +571,12 @@ const inputClass =
   });
 
   $("reset").addEventListener("click", () => {
-    if (current > 0) $("slip-prev").textContent = `Your last run was ${current} ${current === 1 ? "day" : "days"}. That still happened.`;
+    if (current > 0) {
+      const run = `${current} ${current === 1 ? "day" : "days"}`;
+      $("slip-prev").textContent = `Your last run was ${run}. That still happened.`;
+      $("app-text").textContent = `This page just went back to day 0. In Heal, your ${run} would still count: a slip starts a new streak and keeps your total and your milestones. Free on iPhone and Android.`;
+    }
+    $("app-box").dataset.result = "slip";
     store.clear();
     since.value = todayIso;
     time.value = "";
