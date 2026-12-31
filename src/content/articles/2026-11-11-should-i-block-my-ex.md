@@ -1,10 +1,10 @@
 ---
-title: "Should I Block My Ex? How to Decide"
+title: "Should I Block My Ex? Block, Mute or Just Ignore Them"
 slug: "should-i-block-my-ex"
 date: "2026-11-11"
 category: "No Contact"
 readTime: "4 min"
-excerpt: "Block, mute or unfollow? How to decide what to do with your ex on your phone and social media, when blocking is the right call, and when muting is enough."
+excerpt: "Should you block your ex, mute them or just ignore them? When blocking is the right call, when muting is enough, and what to do when you want to unblock them."
 answer: "Block your ex if they keep contacting you after you've asked them to stop, if they're harmful, or if you can't stop checking their profile or reaching out. Otherwise, muting and unfollowing is often enough: it removes them from your feed without starting a new conflict. Either way, the goal is the same: less of them in your day."
 author: "Heal Team"
 keywords: "should I block my ex, block or mute ex, should I unfollow my ex, blocking ex during no contact, is blocking your ex immature, should I block my ex on instagram, should I unblock my ex"
