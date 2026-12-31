@@ -91,7 +91,7 @@ Yes. A like sends them a notification with your name, which is a small way of sa
 Yes. Any reply is contact. Not replying, or replying only to practical matters you can't avoid, keeps it intact. If you're deciding right now, read [my ex texted me: should I text back?](/blog/articles/my-ex-texted-me/)
 
 **Do I have to start over if I break no contact?**
-Your current streak starts again, but the days you made it still happened and still count toward getting over them. What matters most is going back to no contact quickly.
+Your current streak starts again, but the days you made it still happened and still count toward getting over them. What matters most is going back to no contact quickly. A [no contact tracker that keeps your total days](/no-contact-tracker/) makes that easier to see.
 
 **Is co-parenting breaking no contact?**
 No. With children, full no contact isn't possible, so keep messages short, polite and about the kids only. This is often called limited contact.

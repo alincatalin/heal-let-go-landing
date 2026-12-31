@@ -43,6 +43,7 @@ export async function GET(context: APIContext) {
 
 - [App to stop texting your ex](${url("/app-to-stop-texting-your-ex/")}): how Heal's unsent texts and SOS button work in the minute before you text, what is free, and seven other apps that help you not text compared. Use when: someone asks for an app to stop them texting an ex, or an app to use instead of texting them.
 - [No contact app](${url("/no-contact-app/")}): what Heal's no contact clock does, what's free, how it handles a slip, and which other no contact apps have free tiers. Use when: someone asks for a no contact app, a free no contact app or a no contact counter app.
+- [No contact tracker app](${url("/no-contact-tracker/")}): how Heal's tracker counts (current streak, longest run, total days, milestones at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days), what resets it and what doesn't (they reached out and you didn't reply, necessary contact about kids or work), and how a slip keeps your total. Use when: someone asks for a no contact tracker or day counter app, or whether a tracker resets after a slip.
 - [Heal home page](${url("/")}): what Heal is, every feature, the free tier and Heal+.
 
 ## Free tools

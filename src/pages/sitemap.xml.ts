@@ -18,7 +18,8 @@ export async function GET(context: APIContext) {
   const urls: { loc: string; lastmod?: string }[] = [
     { loc: "/", lastmod: latest && day(latest) },
     { loc: "/blog/", lastmod: latest && day(latest) },
-    { loc: "/no-contact-app/", lastmod: "2026-12-24" },
+    { loc: "/no-contact-app/", lastmod: "2026-12-30" },
+    { loc: "/no-contact-tracker/", lastmod: "2026-12-31" },
     { loc: "/tools/", lastmod: toolsUpdated },
     { loc: "/holidays/", lastmod: "2026-11-18" },
     ...guides.map((p) => ({ loc: guideUrl(p), lastmod: day(p.data.updated ?? p.data.date) })),
