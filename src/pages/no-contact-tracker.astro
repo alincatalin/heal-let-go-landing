@@ -1,0 +1,230 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import Footer from "../components/Footer.astro";
+import PhoneMockup from "../components/PhoneMockup.astro";
+import StoreButtons from "../components/StoreButtons.astro";
+import FinalCTA from "../components/FinalCTA.astro";
+import { appStorePage } from "../lib/store";
+import today from "../assets/screens/today.png";
+import slips from "../assets/screens/progress-slips.png";
+
+// App-intent page for "no contact tracker app" / "no contact day counter app" / "no contact streak app".
+// /no-contact-app/ owns choosing an app and "free no contact app"; /tools/no-contact-counter/ owns the
+// no-download counter. This page is how Heal's tracker counts: slips, totals, limited contact, milestones.
+// Heal's tracker facts: heal_app v3.5 (NoContactClock.kt, SlipRules, Milestones.kt, RecordContactUseCase.kt,
+// ProgressScreen.kt, TodayScreen.kt, FeatureAccessPolicy.kt). Prices and trials: App Store Connect and
+// RevenueCat, checked on healChecked.
+const healChecked = "December 29, 2026";
+const title = "No Contact Tracker App That Keeps Your Total Days | Heal";
+const description =
+  "Heal is a free no contact tracker for iPhone and Android: current streak, longest run and total days, a calendar of every day, and a slip that never wipes them.";
+const answer =
+  "Heal is a free no contact tracker app for iPhone and Android. It counts the days since you last contacted your ex and shows four numbers: your current streak, your longest run, your total days and your next milestone. A slip starts a new streak but never erases your total or the milestones you reached.";
+
+const faq = [
+  {
+    question: "What is a no contact tracker?",
+    answer:
+      "A no contact tracker counts the days since you last reached out to your ex, so you can see the progress you can't feel yet. Heal's tracker also keeps your longest run and your total days without contact, marks each day on a calendar, and celebrates milestones at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days.",
+  },
+  {
+    question: "Is there a free no contact tracker app?",
+    answer:
+      "Yes. Heal's no contact tracker is free on iPhone and Android with no time limit, along with the SOS button, unsent texts, the journal and 5 AI coach messages a day. Heal+ is optional: $4.99 a week (3 days free), $12.99 a month or $124.99 a year (7 days free) in the US.",
+  },
+  {
+    question: "Does a no contact tracker reset if I text my ex?",
+    answer:
+      "In Heal, your current streak starts again from the day of the slip, but your total days, your longest run and every milestone you reached stay. Most simple counters go back to zero, and seeing Day 0 after weeks of work is often what turns one text into a week of texting.",
+  },
+  {
+    question: "Does it count if my ex texted me and I didn't reply?",
+    answer:
+      "In Heal, no reset. Log it as \"They reached out\", and if you didn't reply, your streak keeps going. Holding back when they reach out is the hardest part of no contact, so it counts as a win, not a slip.",
+  },
+  {
+    question: "Can I track no contact if we share kids or work together?",
+    answer:
+      "Yes. Tell Heal at setup that you're in limited contact. When you log contact, tick \"It was necessary (kids, work, logistics)\" and your clock keeps running. Heal also has short, calm scripts for necessary messages.",
+  },
+  {
+    question: "Can I start counting from before I downloaded the app?",
+    answer:
+      "Yes. Heal asks when you last had contact and counts from that day, so the days you already did are yours. Heal won't throw confetti for milestones you passed before you had the app, but they count.",
+  },
+  {
+    question: "What if I log contact by mistake?",
+    answer:
+      "Tap Undo right after you log it, and your streak goes back to where it was. Older history is never rewritten, so your record stays honest.",
+  },
+  {
+    question: "Is a tracker app better than counting days in my notes?",
+    answer:
+      "A note or our free browser counter tells you what day you're on. An app helps on the day you want to break it: the count is one tap from the SOS button and from a chat where you can write the text without sending it, and it keeps your total if you slip.",
+  },
+];
+
+const site = Astro.site!.toString();
+const url = new URL("/no-contact-tracker/", site).toString();
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: title,
+    url,
+    description,
+    about: { "@id": `${site}#app` },
+    publisher: { "@id": `${site}#organization` },
+    dateModified: "2026-12-31",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "No Contact Tracker App", item: url },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+];
+---
+
+<Base title={title} description={description} jsonLd={jsonLd} storeSource="landing" storeCampaign="no-contact-tracker" storePage={appStorePage("no-contact")}>
+  <SiteHeader />
+  <main class="relative overflow-hidden">
+    <section class="relative" data-cta="hero">
+      <div class="mx-auto grid max-w-6xl items-center gap-14 px-4 pb-16 pt-14 sm:px-6 md:pt-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
+        <div class="space-y-7">
+          <p class="eyebrow text-lavender">No contact tracker · free on iPhone and Android</p>
+          <h1 class="text-[2.5rem] leading-[1.08] sm:text-6xl">
+            The no contact tracker that <span class="italic text-lavender">keeps every day</span>, even after a slip.
+          </h1>
+          <p class="lede max-w-xl">{answer}</p>
+          <StoreButtons matchDevice actionLabel="Start my count" />
+          <p class="text-sm text-ink-muted">
+            Free, with no time limit. Just want a number today? Use the <a href="/tools/no-contact-counter/" class="font-semibold text-lavender hover:text-ink">free no contact counter</a> in your browser.
+          </p>
+        </div>
+        <div class="relative mx-auto flex w-full max-w-[360px] justify-center">
+          <PhoneMockup screenshot={today} alt="Heal's no contact tracker on the Today screen: 3 days, 4 days to the next milestone, longest 3, total 3, and an 'I had contact' button" width={290} eager />
+        </div>
+      </div>
+    </section>
+
+    <article class="mx-auto max-w-3xl px-4 pb-8 sm:px-6">
+      <div class="prose-heal">
+        <h2 id="what-it-tracks" class="scroll-mt-24">What does Heal's no contact tracker count?</h2>
+        <p>
+          <strong>Heal's no contact tracker counts four things: days since your last contact, your longest run, your total days without contact across every streak, and how far you are from the next milestone.</strong> It's free on iPhone and Android with no time limit. Heal+ is optional at $4.99 a week, $12.99 a month or $124.99 a year in the US. If you're still choosing between apps, see <a href="/no-contact-app/">which no contact apps are free</a>.
+        </p>
+        <table>
+          <thead>
+            <tr><th>Number</th><th>What it means</th><th>After a slip</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Current</td><td>Days since you last reached out</td><td>Starts again from the slip</td></tr>
+            <tr><td>Longest</td><td>Your best run so far</td><td>Stays</td></tr>
+            <tr><td>Total</td><td>Every day without contact, across all streaks</td><td>Stays and keeps counting</td></tr>
+            <tr><td>Next</td><td>Days to your next milestone</td><td>Counts toward the next one from the new streak; milestones you reached stay reached</td></tr>
+            <tr><td>Fresh starts</td><td>How many times you came back after a slip</td><td>Goes up by one</td></tr>
+          </tbody>
+        </table>
+
+        <h2>How does the tracker handle a slip?</h2>
+        <p>
+          <strong>A slip in Heal starts a new streak the same day. Your total keeps counting, your longest run stays, and milestones you reached stay reached.</strong> You tap "I had contact" on the Today screen, pick text, call or in person, and add a note if you want.
+        </p>
+        <p>
+          The Progress screen shows every day so far as a square: violet for a day without contact, amber for a slip. In the app's words: "Every violet day still counts, however many slips sit between them." If you just slipped, read <a href="/blog/articles/i-broke-no-contact/">I broke no contact, now what?</a>
+        </p>
+      </div>
+
+      <div class="my-12 flex justify-center">
+        <PhoneMockup screenshot={slips} alt="Heal's Progress screen: 3 days without contact, current 3, longest 3, next 7, every day so far as squares, and a note that your total keeps counting after a slip" width={280} />
+      </div>
+
+      <div class="prose-heal">
+        <h2>What counts as breaking no contact in the tracker?</h2>
+        <p>
+          <strong>In Heal, only contact you start, or a reply you send, resets your streak.</strong> Real life is messier than "any contact resets", so the tracker follows a few rules:
+        </p>
+        <table>
+          <thead>
+            <tr><th>What happened</th><th>Does the streak reset?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>You texted, called or saw them</td><td>Yes. A new streak starts that day, your total stays</td></tr>
+            <tr><td>They reached out and you didn't reply</td><td>No. "They reached out and you didn't reply. That counts."</td></tr>
+            <tr><td>They reached out and you replied</td><td>Yes</td></tr>
+            <tr><td>Necessary contact about kids, work or logistics (limited contact mode)</td><td>No. Tick "It was necessary" and the clock keeps running</td></tr>
+            <tr><td>You logged it by mistake</td><td>No. Tap Undo right away</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Not sure where your line is? <a href="/blog/articles/what-counts-as-breaking-no-contact/">What counts as breaking no contact</a> goes through likes, story views, accidental calls and more.
+        </p>
+
+        <h2>Which milestones does the tracker celebrate?</h2>
+        <p>
+          <strong>Heal marks 9 milestones: 1, 3, 7, 14, 30, 60, 90, 180 and 365 days without contact.</strong> Each one shows on Today with a line about what it means, and you can share it or just say thanks. After a slip the ladder starts again from the new streak, so you can celebrate day 7 twice. Milestones you reached before stay on your record.
+        </p>
+        <p>
+          The early ones are close together on purpose: the first week is usually the hardest. For what each stretch tends to feel like, see <a href="/blog/articles/when-does-no-contact-get-easier/">when does no contact get easier?</a> and the day guides, starting with <a href="/blog/articles/no-contact-day-1/">no contact day 1</a>.
+        </p>
+
+        <h2>Why track no contact at all?</h2>
+        <p>
+          Early on, progress is hard to feel. A number you can see on a bad night is proof that the last few weeks happened. A tracker also makes the slips visible as single days among many, instead of the whole story.
+        </p>
+        <p>
+          The goal is distance, and distance helps. People who kept checking an ex's profile after a breakup reported more distress and longing and less personal growth (<a href="https://doi.org/10.1089/cyber.2012.0125" target="_blank" rel="noopener noreferrer">Marshall, 2012</a>). Each day on the tracker is a day you didn't reopen that.
+        </p>
+
+        <h2>App, browser counter or a note on your phone?</h2>
+        <table>
+          <thead>
+            <tr><th>You want</th><th>Use</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Just the day number, no download</td><td>The <a href="/tools/no-contact-counter/">free no contact counter</a>, with a calendar and a live timer</td></tr>
+            <tr><td>A plan for the first 30 days</td><td>The <a href="/tools/no-contact-challenge/">no contact challenge</a></td></tr>
+            <tr><td>Your total kept through slips, milestones, and help when you want to text</td><td>Heal: the tracker sits one tap from SOS and from unsent texts. See the <a href="/app-to-stop-texting-your-ex/">app to stop texting your ex</a></td></tr>
+            <tr><td>To compare tracker apps and what each keeps free</td><td><a href="/no-contact-app/">No contact apps compared</a> and <a href="/blog/articles/best-breakup-apps/">the best breakup apps</a></td></tr>
+          </tbody>
+        </table>
+
+        <h2>FAQ: No contact tracker apps</h2>
+        {
+          faq.map((item) => (
+            <>
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </>
+          ))
+        }
+
+        <h2>Sources</h2>
+        <ul>
+          <li>Marshall, T. C. (2012). Facebook surveillance of former romantic partners. <em>Cyberpsychology, Behavior, and Social Networking</em>, 15(10), 521 to 526.</li>
+          <li>How the tracker counts, from Heal version 3.5. Heal's prices and trials from App Store Connect, checked {healChecked}.</li>
+        </ul>
+      </div>
+    </article>
+
+    <FinalCTA
+      title="Start counting. Keep every day."
+      text="Heal's no contact tracker is free on iPhone and Android. Next time you want to reach out, tap SOS instead."
+      matchDevice
+    />
+  </main>
+  <Footer />
+</Base>
