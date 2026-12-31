@@ -1,10 +1,10 @@
 ---
-title: "My Ex Blocked Me: What It Means and What to Do"
+title: "My Ex Blocked Me on Everything: 6 Reasons Why and What to Do"
 slug: "my-ex-blocked-me"
 date: "2026-12-04"
 category: "No Contact"
 readTime: "7 min"
-excerpt: "Your ex blocked you? What blocking usually means, why it hurts so much, what not to do (no new accounts), and how to use it as a fresh start."
+excerpt: "Blocked everywhere overnight? The 6 usual reasons people block an ex, what it says about how they feel (rarely that they never cared) and what to do this week."
 answer: "When your ex blocks you, it usually means they need distance to move on, want to stop themselves checking, or want contact to end. It rarely means they never cared. Don't make new accounts or message through friends. Treat it as no contact that's already started, and put the energy into yourself."
 author: "Heal Team"
 keywords: "my ex blocked me, why did my ex block me, ex blocked me on everything, what does it mean when your ex blocks you, ex blocked me after breakup, will my ex unblock me, ex blocked me for no reason, should I reach out after my ex blocked me"
