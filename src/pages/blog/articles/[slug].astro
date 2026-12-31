@@ -29,7 +29,7 @@ const { Content } = await render(entry);
   cluster={clusterLinks({ id: entry.id, ...entry.data }, articles)}
   faq={extractFaq(entry.body)}
   series={entry.data.seriesDay || entry.data.seriesHub ? seriesLinks(articles) : undefined}
-  storePage={appStorePage(entry.data.cluster)}
+  storePage={appStorePage(entry.data.storePage ?? entry.data.cluster)}
   tool={toolForPost(entry.data.cluster, entry.data.tool)}
 >
   <Content />

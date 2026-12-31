@@ -9,6 +9,7 @@ answer: "Self-care after a breakup means covering the basics on purpose: sleep a
 author: "Heal Team"
 keywords: "self care after a breakup, breakup self care, self care ideas after a breakup, how to take care of yourself after a breakup, breakup self care checklist, self care tips after a breakup, self love after a breakup, what to do for yourself after a breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "no-contact-challenge"
 cta:
   title: "One small step a day, with Heal"

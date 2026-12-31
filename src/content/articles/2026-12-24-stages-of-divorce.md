@@ -9,6 +9,7 @@ answer: "The emotional stages of divorce are usually described as shock and deni
 author: "Heal Team"
 keywords: "stages of divorce, emotional stages of divorce, stages of divorce grief, stages of grief divorce, stages of divorce for a woman, stages of divorce for a man, stages of divorce for the initiator, divorce grief stages, stages of divorce emotions"
 cluster: "getting-over"
+storePage: "divorce"
 cta:
   title: "Support for whichever stage you're in"
   text: "Heal gives you a coach to talk to, a chat that never sends for the messages you shouldn't, and a count of the days you kept your distance."

@@ -9,6 +9,7 @@ answer: "To get over a divorce, keep contact with your ex to what you must share
 author: "Heal Team"
 keywords: "how to get over a divorce, getting over a divorce, how to get over a divorce you didn't want, how to get over a divorce as a man, how to get over a divorce as a woman, how to get over a divorce after a long marriage, how to get over a divorce with kids, how to move on after divorce, how to cope with divorce, divorce recovery, life after divorce"
 cluster: "getting-over"
+storePage: "divorce"
 tool: "how-long-to-get-over-a-breakup"
 cta:
   title: "For the nights the house is too quiet"

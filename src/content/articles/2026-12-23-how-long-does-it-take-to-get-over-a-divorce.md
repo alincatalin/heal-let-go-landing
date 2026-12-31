@@ -9,6 +9,7 @@ answer: "Most people feel a real shift within the first year after a divorce, wi
 author: "Heal Team"
 keywords: "how long does it take to get over a divorce, how long to get over a divorce, how long does it take to get over a divorce emotionally, how long does it take to get over a divorce for a man, how long does it take to get over a divorce for a woman, how long does it take to get over a divorce after 25 years, how long does it take to get over a divorce you didn't want, how many years does it take to get over a divorce, divorce recovery timeline"
 cluster: "getting-over"
+storePage: "divorce"
 tool: "how-long-to-get-over-a-breakup"
 cta:
   title: "Count the days you can't feel yet"

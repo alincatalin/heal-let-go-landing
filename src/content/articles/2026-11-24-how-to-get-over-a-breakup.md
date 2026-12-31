@@ -9,6 +9,7 @@ answer: "To get over a breakup, cut contact and stop checking their profiles, wr
 author: "Heal Team"
 keywords: "how to get over a breakup, how to get over an ex, how to deal with a breakup, how to cope with a breakup, how to move on from an ex, how to get through a breakup, how to get over a break up, ways to get over a breakup, getting over a breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "no-contact-counter"
 cta:
   title: "Get through the hard days with Heal"

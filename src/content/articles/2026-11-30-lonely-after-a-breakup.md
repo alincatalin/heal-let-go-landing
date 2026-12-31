@@ -9,6 +9,7 @@ answer: "Loneliness after a breakup is one of the hardest parts, because you los
 author: "Heal Team"
 keywords: "lonely after breakup, loneliness after breakup, feeling lonely after a breakup, how to deal with loneliness after a breakup, so lonely after breakup, lonely after breakup at night, alone after breakup, how to not feel lonely after a breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "no-contact-challenge"
 cta:
   title: "Someone to talk to when the house is quiet"

@@ -9,6 +9,7 @@ answer: "To get over her, cut contact for at least 30 days, mute her everywhere,
 author: "Heal Team"
 keywords: "how to get over her, how to get over a girl, how to get over your ex girlfriend, how to stop thinking about her, how to move on from her, can't get over my ex girlfriend, how to get over a girl you love, how to get over a woman"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "no-contact-counter"
 cta:
   title: "Don't text her. Open Heal."

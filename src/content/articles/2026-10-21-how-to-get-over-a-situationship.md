@@ -9,6 +9,7 @@ author: "Heal Team"
 keywords: "how to get over a situationship, getting over a situationship, situationship ended, situationship breakup, how to end a situationship, why does a situationship hurt so much, grieving a situationship"
 answer: "To get over a situationship, treat it as a real loss, because it was one. Let yourself grieve it. Decide it's over yourself instead of waiting for them to say so, then cut the contact that keeps the \"maybe\" alive. Not knowing where you stood is a big part of why it hurts, and ending it is the first step."
 cluster: "getting-over"
+storePage: "situationship"
 cta:
   title: "Someone to talk to at 2am"
   text: "Heal's AI coach is there when it's late and you can't explain this to anyone else. Write the text you won't send, talk it through, and see what's normal where you are."

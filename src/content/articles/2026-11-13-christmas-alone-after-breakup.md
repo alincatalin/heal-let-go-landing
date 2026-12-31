@@ -10,6 +10,7 @@ author: "Heal Team"
 keywords: "christmas alone after breakup, alone for the holidays after a breakup, spending the holidays alone, spending christmas alone after a breakup, alone on christmas after breakup, how to spend christmas alone"
 tool: "holiday-challenge"
 cluster: "getting-over"
+storePage: "ai-coach"
 cta:
   title: "Someone to talk to on Christmas night"
   text: "Heal's AI coach is there at any hour, including 4pm on Christmas Day. Say what you'd say to them, and the coach replies instead. Nothing ever reaches them."

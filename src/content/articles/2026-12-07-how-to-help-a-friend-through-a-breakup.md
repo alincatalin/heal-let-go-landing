@@ -9,6 +9,7 @@ answer: "To help a friend through a breakup, show up and listen more than you ad
 author: "Heal Team"
 keywords: "how to help a friend through a breakup, how to comfort a friend after a breakup, what to say to a friend going through a breakup, how to support a friend after a breakup, what not to say to someone after a breakup, friend going through a breakup, how to cheer up a friend after a breakup"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "unsent-text"
 cta:
   title: "Something to send them at 2am"

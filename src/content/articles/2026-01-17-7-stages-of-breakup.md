@@ -9,6 +9,7 @@ answer: "The stages of a breakup are usually described as seven: shock, denial, 
 author: "Heal Team"
 keywords: "stages of a breakup, stages of breakup, break up stages, breakup stages, stages after a breakup, phases of a breakup, how long do the stages of a breakup last, 5 stages of a breakup, 7 stages of a breakup, 7 stages of a break up, stages of getting over a break up, breakup stages timeline, stages of heartbreak, breakup grief stages, stages of breakup recovery, stages of moving on"
 cluster: "getting-over"
+storePage: "ai-coach"
 pillar: true
 updated: "2026-12-22"
 cta:

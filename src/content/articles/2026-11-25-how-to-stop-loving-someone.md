@@ -10,6 +10,7 @@ answer: "You can't switch love off, but you can turn it down. Research on love r
 author: "Heal Team"
 keywords: "how to stop loving someone, how to unlove someone, can you ever stop loving someone, can you stop loving someone, how to stop loving your ex, stop loving someone you shouldn't, how to stop loving someone who doesn't love you, how to stop loving someone you can't have, how to stop having feelings for someone, how to stop liking someone, how do you stop loving somebody, how to stop loving your ex"
 cluster: "getting-over"
+storePage: "ai-coach"
 tool: "reasons-not-to-text"
 cta:
   title: "Say it to Heal, not to them"

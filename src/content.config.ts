@@ -22,6 +22,8 @@ const post = z.object({
   // Topic cluster: each post links to its cluster's pillar, and the pillar links to every post in it.
   cluster: z.enum(["no-contact", "texting-your-ex", "getting-over"]).optional(),
   pillar: z.boolean().default(false),
+  // App Store page for this post's store buttons, when its topic has a closer one than its cluster.
+  storePage: z.enum(["divorce", "situationship", "ai-coach"]).optional(),
   // Day number in the "No contact day by day" series.
   seriesDay: z.number().int().positive().optional(),
   // The overview page for that series, linked first in its strip.
