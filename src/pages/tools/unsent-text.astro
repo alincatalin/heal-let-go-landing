@@ -133,6 +133,15 @@ const jsonLd = [
           <button type="button" id="keep" class="btn btn-quiet">Copy it to keep</button>
         </div>
         <p id="keep-msg" class="text-sm text-ink-muted" hidden></p>
+        <div class="rounded-[1.25rem] border border-[#a48bf7]/40 bg-surface-1 p-5" data-cta="unsent-reflect" data-result="written">
+          <p class="text-[15px] font-semibold text-ink">Write it where it can't send</p>
+          <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">
+            In the Heal app, this text would be stamped "Not sent", Heal would tell you what it noticed underneath, and you
+            could keep it in a private journal instead of copying it somewhere. Writing unsent texts is free on iPhone and Android.
+          </p>
+          <StoreButtons matchDevice actionLabel="Write it in Heal" class="mt-4" />
+          <a href="/unsent-text-app/" data-tool-cta="unsent-reflect" class="mt-3 inline-flex text-[15px] font-semibold text-lavender">How Heal's unsent texts work</a>
+        </div>
       </section>
 
       <section id="after" hidden class="card-raised mt-6 space-y-5 p-6 md:p-9" aria-live="polite">
@@ -156,12 +165,12 @@ const jsonLd = [
           <a href="/tools/no-contact-counter/" class="text-lavender underline underline-offset-4">no contact counter</a>.
         </p>
         <div class="rounded-[1.25rem] border border-[#a48bf7]/25 bg-surface-1 p-5" data-cta="unsent-result">
-          <p class="text-[15px] font-semibold text-ink">Save your reasons for next time</p>
+          <p class="text-[15px] font-semibold text-ink">Next time, write it in Heal</p>
           <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">
-            Keep your own reasons for waiting in Heal, ready when the urge comes back.
-            You can write another unsent message, talk it through with Coach or open SOS.
+            The urge tends to come back at night. Heal keeps a place on your phone where the text never sends, with an
+            SOS button for when writing isn't enough. Free on iPhone and Android.
           </p>
-          <StoreButtons matchDevice actionLabel="Keep my reasons in Heal" class="mt-4" />
+          <StoreButtons matchDevice actionLabel="Write it in Heal" class="mt-4" />
         </div>
         <button type="button" data-restart class="btn btn-quiet h-10 px-3 text-sm">
           <RotateCcw /> Write another
@@ -370,6 +379,7 @@ const jsonLd = [
     }
     keepMsg.hidden = false;
     track("kept");
+    document.querySelector<HTMLElement>("[data-cta=unsent-reflect]")!.dataset.result = "kept";
   });
 
   document.querySelectorAll("[data-restart]").forEach((button) =>
