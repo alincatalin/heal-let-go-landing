@@ -1,10 +1,10 @@
 ---
-title: "Should I Text My Ex Happy Birthday?"
+title: "Should I Wish My Ex Happy Birthday? Yes or No by Situation"
 slug: "should-i-text-my-ex-happy-birthday"
 date: "2026-10-20"
 category: "Texting Your Ex"
 readTime: "3 min"
-excerpt: "Their birthday is coming and the urge to text is real. When a happy birthday text is fine, when it's better not to, and what to do with the urge on the day."
+excerpt: "Should you text your ex happy birthday, even in no contact? A yes or no for 5 situations, the one line to send if yes, and what to do with the urge if not."
 answer: "Usually not, if you're in no contact or still hoping to get back together, because a birthday text tends to restart a conversation. If you're both long past it and on friendly terms, a short \"Happy birthday, hope it's a good one\" is fine. Write it somewhere it can't send first, and decide in the morning."
 author: "Heal Team"
 keywords: "should i text my ex happy birthday, text ex happy birthday, happy birthday text to ex, should i wish my ex happy birthday, ex birthday no contact, what to text my ex on his birthday"
