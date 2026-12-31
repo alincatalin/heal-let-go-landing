@@ -1,10 +1,10 @@
 ---
-title: "What to Text Your Ex (and When Not To)"
+title: "What to Text Your Ex: Example Texts That Don't Sound Desperate"
 slug: "what-to-text-your-ex"
 date: "2026-10-20"
 category: "Texting Your Ex"
 readTime: "8 min"
-excerpt: "What to text your ex when you really need to: example texts for logistics, getting your things back and a real apology, plus the texts better left unsent."
+excerpt: "Things to text your ex, even after a long time: copy-ready texts for logistics, getting your stuff back and a real apology, plus the texts better left unsent."
 author: "Heal Team"
 keywords: "what to text your ex, what to say to your ex, texts to send your ex, how to text your ex, apology text to ex, text ex to get stuff back, what to reply to your ex"
 answer: "Text your ex only when there's a real reason: logistics, returning things, shared kids or pets, or a sincere apology after real time apart. Keep it short and easy to answer. Most other texts, especially late-night ones about missing them, are better written somewhere they won't send. Write it first, wait until morning, then decide."
