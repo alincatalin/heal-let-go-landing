@@ -151,7 +151,7 @@ In Heal, that goes into a chat that looks like your chat with them. It never sen
 
 That second question is often the one that matters. Once you know what you were hoping for, you can decide if he's really the person who can give it to you. Usually he isn't. Usually you can give some of it to yourself, which is what the letter was for in the first place.
 
-Heal can't make the hurt go away, and it isn't therapy. What it can do is catch the text before it reaches him, and give you a minute to think.
+Heal can't make the hurt go away, and it isn't therapy. What it can do is catch the text before it reaches him, and give you a minute to think. Here is [how Heal's unsent texts work, step by step](/unsent-text-app/).
 
 ## FAQ: Unsent Letters to an Ex
 
